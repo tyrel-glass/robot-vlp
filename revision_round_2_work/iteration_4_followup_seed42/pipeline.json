@@ -1,0 +1,57 @@
+{
+  "phase": "Verified",
+  "updated": 1798628123.246925,
+  "completed": [
+    {
+      "stage": "Model selection from ten held-out runs",
+      "elapsed": 6.624287128448486,
+      "log": "logs/post_comparison.log"
+    },
+    {
+      "stage": "Replay and paired bootstrap",
+      "elapsed": 52.84557104110718,
+      "log": "logs/post_extend_pairs.log"
+    },
+    {
+      "stage": "Initialization and handover",
+      "elapsed": 14.597384929656982,
+      "log": "logs/post_handover.log"
+    },
+    {
+      "stage": "Drift and model checks",
+      "elapsed": 20.6967511177063,
+      "log": "logs/post_training_drift.log"
+    },
+    {
+      "stage": "Reference sensitivity",
+      "elapsed": 200.30548191070557,
+      "log": "logs/post_reference_check_folds.log"
+    },
+    {
+      "stage": "Matched captures",
+      "elapsed": 38.30497980117798,
+      "log": "logs/post_recovery42_incremental.log"
+    },
+    {
+      "stage": "Survey grid verification",
+      "elapsed": 24.14607524871826,
+      "log": "logs/post_grid42_verify.log"
+    },
+    {
+      "stage": "Grid sensitivity",
+      "elapsed": 8.800335168838501,
+      "log": "logs/post_grid42_replay_incremental.log"
+    },
+    {
+      "stage": "Signal sensitivity",
+      "elapsed": 18.601711988449097,
+      "log": "logs/post_rss42_replay_incremental.log"
+    },
+    {
+      "stage": "Cross-checks and summary",
+      "elapsed": 0.7794721126556396,
+      "log": "logs/post_summarize.log"
+    }
+  ],
+  "error": ""
+}

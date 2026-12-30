@@ -1,0 +1,89 @@
+\documentclass[journal,twoside,web]{ieeecolor}
+\usepackage{jsen}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{wrapfig}
+\usepackage{stfloats}
+\usepackage{url}
+\usepackage{verbatim}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{siunitx}
+\sisetup{detect-weight=true,detect-family=true,table-number-alignment=center}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\hyphenation{op-tical net-works semi-conduc-tor IEEE-Xplore}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\markboth{\journalname, VOL. XX, NO. XX, XXXX 2026}%
+{Glass \MakeLowercase{\textit{et al.}}: Fusion of Visible Light Positioning and Odometry for Robot Navigation}
+\definecolor{abstractbg}{rgb}{0.89804,0.94510,0.83137}
+\setlength{\fboxrule}{0pt}
+\setlength{\fboxsep}{0pt}
+
+\title{Fusion of Visible Light Positioning and Odometry for Robot Navigation}
+
+\author{Tyrel Glass,
+Daniel Konings, \IEEEmembership{Senior Member, IEEE}, Mathew Legg, \IEEEmembership{Senior Member, IEEE}, and Fakhrul Alam, \IEEEmembership{Senior Member, IEEE}
+\thanks{(Corresponding author: Fakhrul Alam.)}
+\thanks{Tyrel Glass is with the Department of Electrical \& Electronic Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: glaty851@gmail.com).}
+\thanks{Daniel Konings is with the Department of Mechanical Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: daniel.konings@aut.ac.nz).}
+\thanks{Mathew Legg is with the School of Engineering, New Zealand Skills and Education College, Auckland 1010, New Zealand (e-mail: mathew@nzse.ac.nz).}
+\thanks{Fakhrul Alam is with the Department of Electrical \& Electronic Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: fakhrul.alam@aut.ac.nz).}}
+
+
+
+\begin{document}
+\bstctlcite{IEEEreferencecontrol}
+
+\IEEEtitleabstractindextext{%
+\fcolorbox{abstractbg}{abstractbg}{%
+\begin{minipage}{\textwidth}%
+\begin{abstract}
+Visible light positioning (VLP) provides infrastructure-referenced position estimates, while wheel encoder odometry supplies incremental motion estimates that accumulate drift. This paper combines these complementary measurements using a long short-term memory (LSTM) model for indoor robot navigation. A photodiode-based VLP receiver estimates planar position, and heading is inferred from successive position fixes during translation without an auxiliary orientation sensor. The system was evaluated against independent HTC Vive ground truth in a $1.0\times0.9$\,m testbed using stop-and-measure navigation. Across steps 201--300 of the three live-path evaluations, median LSTM errors were 0.023--0.034\,m in position and 3.4--4.4$^\circ$ in heading. A known-start offline comparison with a position-only extended Kalman filter (EKF) showed a trade-off: median position errors were 0.0178 and 0.0244\,m for the LSTM and EKF, respectively, whereas median heading errors were 1.66$^\circ$ and 1.31$^\circ$. Their 90th-percentile position errors were similar at 0.0349 and 0.0346\,m. These results demonstrate VLP--odometry fusion feasibility within the evaluated setting, with estimator performance depending on the error metric.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Indoor Localization, LSTM, Mobile Robot, Photodiode, Sensor Fusion, Visible Light Positioning, VLP.
+\end{IEEEkeywords}
+\end{minipage}}}
+
+\maketitle
+
+\input{intro.tex}
+\input{Experimental_setup}
+\input{training_data}
+\input{navigation_models}
+\input{navigation_performance}
+%\input{model_performance_on_training.tex}
+%\input{live_navigation.tex}
+%\clearpage
+\input{live_capture}
+\input{additional_analysis}
+\input{conclusion}
+
+
+\section*{Acknowledgment}
+During the preparation and revision of this manuscript, the authors used ChatGPT (OpenAI) to assist with wording, sentence structure, organization, and clarity in selected sections. The authors reviewed and edited the resulting text, checked it against the research methods and results, and take full responsibility for the content of the manuscript.
+
+
+\bibliographystyle{IEEEtran}
+\bibliography{VLP_copy_wont_update} % Path to your References.bib file
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_tyrel_glass.png}}]{Tyrel Glass} received the B.E. (Hons.) degree in electronic and computer engineering from Massey University, Auckland, in 2019. He is pursuing the Ph.D. degree at Auckland University of Technology. His research interests include visible light positioning, machine learning, and mobile robotics.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_daniel_konings.png}}]{Daniel Konings} (Senior Member, IEEE) received the B.E. (Hons.) and Ph.D. degrees in computer systems and electronics engineering from Massey University in 2014 and 2019. He is a Lecturer in mechatronics at Auckland University of Technology. His research interests include indoor localization, mobile robotics, and machine learning.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_mathew_legg.png}}]{Mathew Legg} (Senior Member, IEEE) received the B.Sc., M.Sc., and Ph.D. degrees in physics from the University of Auckland in 2003, 2007, and 2012. He is Head of the School of Engineering at New Zealand Skills and Education College. His research interests include acoustics, smart agriculture, and sensor development.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_fakhrul_alam.png}}]{Fakhrul Alam} (Senior Member, IEEE) received the B.Sc. (Hons.) degree from BUET, Dhaka, in 1996, and the M.S. and Ph.D. degrees in electrical engineering from Virginia Tech in 1999 and 2002. He is a Professor of electrical and electronic engineering at Auckland University of Technology. His research interests include indoor localization, IoT, and wireless sensor networks.
+\end{IEEEbiography}
+
+\end{document}

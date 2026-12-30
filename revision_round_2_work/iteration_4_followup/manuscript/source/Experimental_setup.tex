@@ -1,0 +1,268 @@
+
+
+
+\subsection{Navigation Environment}
+
+The experimental setup (Figure~\ref{fig:Experimental_setup}) consisted of a custom-designed robot constructed using off-the-shelf components. It operated on a common floor panel base, which provided a uniform and reproducible surface. A bespoke two-axis CNC platform was mounted onto this base and aligned using two fixed mounting points. The CNC was used to collect the VLP training dataset and to calibrate the HTC Vive system which served as the ground-truth reference.
+
+The VLP system comprises four transmitters constructed from consumer-grade LED luminaires. The luminaires and two Vive \textit{base stations} were mounted on an aluminum frame, which was suspended above the floor using four tripods. %The frame was aligned precisely to the base using two plumb-line references after adjusting its height to 1.040\,m above the floor surface.
+
+The luminaires were positioned at the corners of a rectangular configuration:
+\begin{align*}
+(0.145\,\mathrm{m},\,0.145\,\mathrm{m}),\quad
+(0.145\,\mathrm{m},\,0.925\,\mathrm{m}),\\
+(0.905\,\mathrm{m},\,0.925\,\mathrm{m}),\quad
+(0.905\,\mathrm{m},\,0.145\,\mathrm{m}),
+\end{align*}
+with all luminaires mounted at a uniform height of 1.040\,m above the floor surface. Figure~\ref{fig:operating_regions} shows the layout of the experimental setup.
+
+A two-axis belt-driven CNC platform was custom built, spanning $1.0\times0.9$\,m and actuated by NEMA 17 stepper motors. An OpenBuilds BlackBox Motion Control System (MCS) running Grbl firmware was controlled from a Python script via UART.
+% The CNC platform’s operating area matched this footprint. The robot's accessible area extended from \mbox{$-0.165$\,m to $0.925$\,m} along the x-axis and from \mbox{$-0.12$\,m to $1.045$\,m} along the y-axis. These bounds exceed the CNC's operating area due to the physical constraints introduced by frame dimensions, mounting clearances, and limit switch placements. 
+Once calibration was complete, the CNC actuator was moved out of the way, and the robot operated freely within the CNC frame.
+Our validation covers this approximately $1.0\times0.9$\,m testbed,
+whose dimensions were determined by the CNC fingerprinting footprint and the
+calibrated Vive ground-truth volume.
+
+\begin{figure*}[t] % or [h], [b] as needed
+    \centering
+\includegraphics[width=\textwidth]{figures/Experimental_Setup.png}
+    \caption{Experimental setup overview for data collection and navigation experiments; all components are labeled in the figure.}
+    \label{fig:Experimental_setup}
+\end{figure*}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{figures/methodology-where_things_are.png}
+    \caption{Geometric layout of the workspace, including LED positions, Vive Tracker calibration points, and the CNC/robot operating regions (training, live, and capture areas).}
+    \label{fig:operating_regions}
+\end{figure}
+
+\subsection{Mobile Robot Design}
+
+%Simple, lower-cost robots are useful due to their affordability and accessibility. Moreover, they are less prone to malfunction due to complexity. A common type of mobile robot design is a differential wheeled system, also known as two-wheeled robots or differential drive robot. 
+
+A simple differential-drive robot was custom-built for testing the proposed navigation strategies. Figure~\ref{fig:robot_with_tracker_VLP} shows the robot with both the onboard Vive tracker and the VLP receiver board. The robot uses two metal DC gear motors with integrated quadrature encoders, driven by a dual motor driver. An Arduino Nano V3.0 handles onboard control, while an ESP8266 module provides wireless TCP communication with a remote computer. Each motor incorporates a 34:1 metal gearbox for reliable locomotion. The robot measured 0.21\,m in length and 0.175\,m in width. The maximum distance from any corner of the robot to the midpoint between the two wheels was 0.14\,m. Since the robot rotated about this midpoint, a minimum clearance of 0.14\,m was required to rotate in place without collision.
+
+\subsubsection{Onboard Control and Odometry}
+
+The robot operates using two primary movement types:
+\begin{itemize}
+    \item \textbf{Forward motion}: Both wheels turn in the same (forward) direction for a set number of encoder counts, with the controller matching wheel velocities to maintain a straight trajectory.
+    \item \textbf{In-place rotation}: Wheels turn in opposite directions for a set number of encoder counts, with the controller matching wheel velocities to change heading without translation.
+\end{itemize}
+
+Navigation is performed by sequentially reaching predefined target points $P_1, P_2, \dots, P_n$. 
+Given physical constraints, a threshold distance $d_t$ defines successful target acquisition.
+
+We describe the axle midpoint and heading by
+\begin{equation}
+\mathbf{x} = [\,x,\; y,\; \theta\,]^{\mathsf{T}},
+\end{equation}
+where $(x, y)$ represents the robot’s position, $\theta$ is its orientation and $\mathsf{T}$ is the transpose operation. 
+
+The microcontroller implements a control system that uses encoder-based feedback and proportional speed adjustments.
+Real-time wheel rotation is measured through quadrature-encoder interrupts, and a PWM-based motor controller dynamically adjusts each wheel speed to maintain balance. The controller also minimizes the difference in accumulated rotation between the wheels. If one wheel has rotated farther than the other, its power is reduced; each wheel stops independently once it reaches the target encoder count.
+
+We used Vive to measure the rotations and translations produced by
+manually commanded encoder counts. This initial calibration gave
+5.28 counts per degree and approximately 4,450 counts per metre
+for the Vive-guided runs. Section~\ref{sec:encoder-calibration}
+describes how we refined the motion model using those runs.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{figures/Robot.png}
+    \caption{Robot platform with labeled components and a differential-drive layout (two powered wheels with a passive caster).}
+    \label{fig:robot_with_tracker_VLP}
+\end{figure}
+
+% ================================= VLP SYSTEM =========================
+\subsection{VLP System Design and Calibration}
+
+The VLP system employs a fingerprint-based approach that uses RSS as the feature vector for positioning (see Figure~\ref{fig:vlp_overview}). 
+
+The transmitters are built from consumer-grade 10\,W LED luminaires (model REX100DL WHWWDIM) \cite{alamVisibleLightPositioning2018}. Each luminaire is driven by a square-wave carrier at a unique frequency—15\,kHz, 17\,kHz, 20\,kHz, and 23\,kHz—generated via a function generator and delivered through a modulator circuit powered by a 30\,V supply. The receiver performs spectral decomposition to identify the contributing sources based on their characteristic frequency components (see Figure~\ref{fig:vlp_overview}). 
+
+
+The receiver tag consists of a photodiode, a transimpedance amplifier, and an active high-pass filter to suppress low-frequency power-line flicker and the DC component of ambient light. A final inverting amplifier scales the signal for analog-to-digital conversion (ADC), which is performed at 50\,kHz by a microcontroller. More details of the receiver tag can be found in \cite{alamIndoorVisibleLight2019}. Each VLP measurement comprises 512 samples, corresponding to a 10.24\,ms acquisition window.
+
+Samples are transferred via UART to an ESP8266 module, which transmits the data over Wi-Fi using TCP to a Python script on a host computer. On the host, signals are centered, normalized, Hann-windowed, and transformed via FFT. LED amplitudes are extracted by locating the peak magnitude within eight FFT bins of each carrier frequency. Details of recovering square-wave-modulated signals with a photodiode receiver and using them as RSS feature vectors are provided in \cite{alamAccurateVisibleLight2018}.
+
+An earlier autonomous-fingerprinting study using the same core receiver
+architecture collected 7,344 RSS fingerprints over a $6.3\times6.9$\,m area with
+11 luminaires \cite{glassAutonomousFingerprintingLarge2021}. That study
+demonstrated room-scale map acquisition with a different luminaire geometry and
+carrier allocation; navigation performance at that scale remains to be evaluated.
+
+Within the receiver's linear range, high-pass filtering and digital mean removal
+attenuate DC and low-frequency ambient components. Increased shot noise,
+saturation, and interference near a carrier can still affect the measurements.
+Section~\ref{subsec:source_gain_sensitivity} examines perturbations to the extracted
+RSS features; controlled ambient-light, physical-gain, and saturation tests remain
+future work.
+
+%------
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\linewidth]{figures/vlp_function}
+    \caption{VLP modulation and RSS extraction: each LED is driven at a distinct square-wave carrier, and the receiver separates these in the FFT to recover the per-LED RSS used for position inference.}
+    \label{fig:vlp_overview}
+\end{figure}
+%------------------
+
+
+\subsubsection*{VLP Fingerprint Dataset}
+
+Two datasets were acquired using the CNC platform by mounting the VLP receiver board on the actuator (see Figure~\ref{fig:VLP_Tacker_Platform}). 
+
+\textbf{Training Set:}
+\begin{itemize}
+    \item 1,517 fingerprint samples arranged on a regular grid with 0.025\,m
+    (25\,mm) spacing between neighbouring CNC sampling locations.
+    \item At each point, 10 measurements were collected and the resulting RSS readings were averaged.
+\end{itemize}
+
+We trained the VLP model used for navigation on all 1,517 locations.
+Section~\ref{subsec:source_gain_sensitivity} examines how downsampling
+this dense grid to 50 and 100\,mm spacing affects positioning and
+navigation. For that comparison, we reserved the same 304 locations
+for early stopping at all three spacings.
+
+\textbf{Validation Set:}
+\begin{itemize}
+    \item 528 locations derived from a 0.040\,m base grid, each displaced by a small random offset in both \(x\) and \(y\) to evaluate positions away from the regular training grid.
+    \item Edge locations were clamped to ensure the entire set remained within platform bounds.
+\end{itemize}
+
+%\begin{figure}[h!]
+   % \centering
+    %\includegraphics[width=0.9\linewidth]{figures/methodology-CNC_fingerprint}
+   % \caption{CNC-based layout of training and validation points for VLP fingerprinting.}
+    %\label{fig:vlp_cnc_layout}
+%\end{figure}
+
+%\begin{figure}[h!]
+  %  \centering
+    %\includegraphics[width=\linewidth]{figures/methodology-CNC_3d_rss_plot}
+    %\caption{Heatmap plot of RSS values from the training set for each LED.}
+    %\label{fig:vlp_rss_3d}
+%\end{figure}
+
+\subsubsection*{VLP Model Training}
+
+%The model maps 4-element RSS vectors to 2D Cartesian positions \((x, y)\). Inputs were standardized using a `StandardScaler`, and a feedforward neural network was trained using the Keras `Sequential` API. 
+The model is a feedforward neural network that maps 4-element RSS vectors to 2D Cartesian positions \((x, y)\). The model consists of two 32-unit ReLU layers with L2 regularization, batch normalization, and 0.1 dropout, followed by a linear 2D output layer. Training used the Adam optimizer with an exponentially decaying learning rate 
+\(\eta_{\text{epoch}} = 0.01 \cdot 0.995^{\text{epoch}}\).
+
+
+%\textbf{Model architecture:}
+%\begin{itemize}
+   % \item Two hidden layers with 32 neurons and ReLU activation,
+   % \item L2 regularization (\(\lambda = 0.001\)) on all dense layers,
+    %\item Batch normalization and 0.1 dropout after each hidden layer,
+    %\item Linear output layer predicting 2D position.
+%\end{itemize}
+
+For the navigation regressor, training continued for up to 10,000 epochs with a batch size of 32 and early stopping (patience = 30) to halt training when no further improvement on the validation set was observed.
+
+%\textbf{Model Selection Rationale.}
+\subsubsection*{Choice of VLP Model}
+
+The VLP front end provides a fingerprint-based position estimate for the fusion
+study. A feedforward network was chosen for its compact nonlinear RSS--position
+mapping and support in embedded deployment tools. For comparison,
+inverse-distance-weighted k-nearest neighbours (kNN) and Gaussian-process (GP)
+regressors were fitted to the same 1,517 training locations and evaluated with the
+network on the 528 validation locations. Training-only cross-validation selected
+$k=7$ for kNN. Because the validation set also guided network early stopping,
+Table~\ref{tab:fingerprint_comparison} is a descriptive comparison; an independent
+benchmark of regressor selection would require a separate final test set.
+
+\begin{table}[!t]
+\centering
+\caption{Fingerprint-regressor comparison on the 528-point CNC validation set.
+$P_{90}$ is the 90th percentile. IDW denotes inverse-distance weighting. Size is the serialized model or database artifact.\label{tab:fingerprint_comparison}}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{Xrrrr}
+\toprule
+Method & Median (m) & RMSE (m) & $P_{90}$ (m) & Size (KiB) \\
+\midrule
+Feedforward network & \textbf{0.0188} & \textbf{0.0237} & 0.0346 & \textbf{58.7} \\
+IDW kNN ($k=7$) & 0.0207 & 0.0251 & 0.0372 & 90.3 \\
+Gaussian process & 0.0224 & 0.0252 & \textbf{0.0338} & 36107.3 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+All three regressors produced errors in a similar range. The network had the
+lowest median and RMSE, while the GP had a slightly lower $P_{90}$ and a much larger
+serialized artifact.
+
+%\begin{figure}[h!]
+    %\centering
+    %\includegraphics[width=0.95\linewidth]%{figures/methodology-CNC_validation_errors}
+%\caption{CDF of localization errors for the VLP model on the validation set. The mean localization error was 0.0205\,m, with a median of 0.0188\,m and an RMSE of 0.0237\,m. The 90th percentile error remained below 0.035\,m, and the worst-case error was 0.0816\,m}
+    %\label{fig:vlp_validation_error}
+%\end{figure}
+
+
+
+%-------------------------- Vive tracking  ------------------------
+\subsection{Ground Truth Tracking with HTC Vive}
+\label{sec:ground_truth}
+Two Lighthouse base stations tracked the Vive unit. The CNC placed the
+tracker at three known points for each Vive-guided run (Figs.~\ref{fig:operating_regions}
+and~\ref{fig:VLP_Tacker_Platform}). We used all three to fit the rigid
+transformation into the room frame. The tracker then occupied a pinned mount
+70\,mm forward of the axle midpoint at the calibration height. The photodiode
+was over the midpoint.
+
+Let $\psi$ denote room-frame tracker yaw. Robot heading is
+$\theta=\operatorname{wrap}(\psi+\pi)$, measured from $+y$ toward $+x$,
+where wrapping maps an angle to $[-\pi,\pi)$. For tracker coordinates
+$(x_t,y_t)$ the axle coordinates in metres are
+\begin{align}
+x &= x_t-0.070\sin\theta, \label{eq:axlex}\\
+y &= y_t-0.070\cos\theta. \label{eq:axley}
+\end{align}
+Both trigonometric terms change sign under the half-turn. Thus the code
+adds the same arm along tracker yaw.
+
+\subsubsection{Reference sensitivity}
+We retained archived transforms for comparison with recorded predictions.
+Across the ten Vive-guided runs the root mean square (RMS) fit residuals were
+1.00--2.71\,mm in the plane and 2.74--16.77\,mm in three dimensions.
+For centered source and target columns $S,T$, the recorded product
+$ST^\top$ and column-vector application require the transpose of the
+archived rotation for least squares. With that transpose both ranges
+were 1.19--2.66\,mm. Rescoring the eight estimators in
+Section~\ref{sec:folds} under the transposed convention changed
+mean run medians by less than 0.21\,mm and $0.013^\circ$.
+The rankings by both medians were unchanged. Two methods
+exchanged places for the position $P_{90}$ (Supplement S7).
+Only the scoring reference changed.
+A separate calibration file (\texttt{exp2\_0.csv}) gave planar RMS
+residuals of 4.99 and 4.92\,mm, respectively, but we could not
+link it to the nine closed-loop trial recordings. The fit residuals from the Vive-guided runs therefore provide
+no independent bound on tracking accuracy during those trials.
+
+Across the nine closed-loop trial recordings, the median difference
+between straight-motion bearing and robot heading ranged from $-2.10^\circ$ to $-1.84^\circ$. This combines
+motion, tracking and mounting effects, so we fitted no yaw correction.
+Shifting the scoring reference by $-2^\circ$, $0^\circ$ and
+$+2^\circ$ gave mean run heading medians of $3.81^\circ$,
+$3.18^\circ$ and $3.52^\circ$ for the incremental LSTM and
+$2.35^\circ$, $1.54^\circ$ and $2.27^\circ$ for the spatial EKF.
+We held the predictions fixed in this sensitivity check.
+Dedicated studies document effects of alignment and tracking loss
+\cite{niehorsterAccuracyPrecisionPosition2017} and of reference-plane
+tilt and tracking geometry \cite{bauerVive2021}. Their accuracy estimates
+cannot be transferred to this installation.
+
+\begin{figure}
+    \centering
+\includegraphics[width=1\linewidth]{figures/CNC_Sensors.png}
+    \caption{CNC-mounted sensors used to co-locate the VLP receiver and Vive tracker on the same reference point for calibration.}
+    \label{fig:VLP_Tacker_Platform}
+\end{figure}

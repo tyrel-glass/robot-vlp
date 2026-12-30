@@ -1,0 +1,8 @@
+.mpl/
+.cache/
+**/.mpl/
+**/.cache/
+__pycache__/
+*.tmp
+training.lock
+queue.pid

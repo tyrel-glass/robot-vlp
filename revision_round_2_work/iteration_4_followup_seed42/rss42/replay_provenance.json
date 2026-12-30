@@ -1,0 +1,40 @@
+{
+  "variant": "incremental",
+  "random_seed": 42,
+  "refit_seed": 42,
+  "run": 10,
+  "initialization_row": 0,
+  "evaluation_rows_inclusive": [
+    21,
+    319
+  ],
+  "samples": 299,
+  "random_replicates_per_level": 30,
+  "calibration_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "input_sha256": {
+    "revision_round_2_work/iteration_4_followup_seed42/fits/incremental.keras": "c60be6b033319f6664362e3186915e1673e8564b86a0d2377921b388d7ccc6b6",
+    "models/vlp/CNC/CNC_vlp_models.pkl": "f5755f9585a7aa9101bc9cc6d8272dff2a6c347522a06ba35b5d8f79b994d462",
+    "models/vlp/CNC/high_acc_model.keras": "067a1fcc99bb61ee493a2cac72102cc367578cf6c3f6ac00146cc7149c0452bb",
+    "data/interim/exp_vive_navigated_paths/exp1_9_high_acc.csv": "5e5a4cc0b655033272ba34cafa428b44c8946acad6092a37019bad8e3979c467",
+    "data/interim/exp_vive_navigated_paths/exp1_0_high_acc.csv": "b7fcc99c260ab3326c81b03e72e26ceddabf05f61610c98ce93022bd482f18f4",
+    "data/interim/exp_vive_navigated_paths/exp1_1_high_acc.csv": "0c00cf7151fb63e96252ffc2b9d8f638bdc482661484a01f918bc9211d9c0a34",
+    "data/interim/exp_vive_navigated_paths/exp1_2_high_acc.csv": "bce77a184aa1198999d9af10f75d2edecaa8b881a7782dc8a81c462b0e91db8d",
+    "data/interim/exp_vive_navigated_paths/exp1_3_high_acc.csv": "35e2ef1190ed8e94e160c0b2ed48752a625d75a806009c5db5b69218baa861ce",
+    "data/interim/exp_vive_navigated_paths/exp1_4_high_acc.csv": "14ddaa46d2527222f6e75528ee3dc3a5dd781afbc7e4e9abd1ac1f399e4d6d37",
+    "data/interim/exp_vive_navigated_paths/exp1_5_high_acc.csv": "2abb32c2133657df311d897a6e854a4d2ad4954a336e129027127808015df173",
+    "data/interim/exp_vive_navigated_paths/exp1_6_high_acc.csv": "ea041c92005ca890f164e8777369214e6a82ad0069432f3ceebad9dff006c212",
+    "data/interim/exp_vive_navigated_paths/exp1_7_high_acc.csv": "9e25cfdcad216e85d4b78d4b914c21fe50b3da8c2a7f2f0bb1fdb98882c4b6ff"
+  },
+  "results_sha256": "234d9133d83ef493029390cab17c487167ff523a4105211e96617bf20acd662f",
+  "tensorflow": "2.16.2",
+  "numpy": "1.26.4"
+}

@@ -1,0 +1,469 @@
+run,metric,comparator,difference
+Hourglass / LSTM-controlled,position_mm_median,20-row LSTM,2.2245616848927483
+Hourglass / Odometry-controlled,position_mm_median,20-row LSTM,4.015913244229942
+Hourglass / VLP-controlled,position_mm_median,20-row LSTM,-0.6773033102174608
+Random / LSTM-controlled,position_mm_median,20-row LSTM,0.5690381168556016
+Random / Odometry-controlled,position_mm_median,20-row LSTM,0.15864122517413293
+Random / VLP-controlled,position_mm_median,20-row LSTM,0.024631234805905677
+Square / LSTM-controlled,position_mm_median,20-row LSTM,0.15144424660284272
+Square / Odometry-controlled,position_mm_median,20-row LSTM,1.7276384034232315
+Square / VLP-controlled,position_mm_median,20-row LSTM,0.5457881801347568
+Hourglass / LSTM-controlled,position_mm_median,20-step estimator,-13.66102679468981
+Hourglass / Odometry-controlled,position_mm_median,20-step estimator,-5.403061699081633
+Hourglass / VLP-controlled,position_mm_median,20-step estimator,-9.234387805003244
+Random / LSTM-controlled,position_mm_median,20-step estimator,-20.339962255984886
+Random / Odometry-controlled,position_mm_median,20-step estimator,-26.68652908417287
+Random / VLP-controlled,position_mm_median,20-step estimator,-12.956524326732556
+Square / LSTM-controlled,position_mm_median,20-step estimator,-21.0287538981756
+Square / Odometry-controlled,position_mm_median,20-step estimator,-19.868426329684358
+Square / VLP-controlled,position_mm_median,20-step estimator,-16.847455157291584
+Hourglass / LSTM-controlled,position_mm_median,Bias EKF,-16.11366537944405
+Hourglass / Odometry-controlled,position_mm_median,Bias EKF,-9.37463311621277
+Hourglass / VLP-controlled,position_mm_median,Bias EKF,-10.930233925102065
+Random / LSTM-controlled,position_mm_median,Bias EKF,-18.058837737080573
+Random / Odometry-controlled,position_mm_median,Bias EKF,-24.002382351513074
+Random / VLP-controlled,position_mm_median,Bias EKF,-13.096573712901531
+Square / LSTM-controlled,position_mm_median,Bias EKF,-18.026577055728104
+Square / Odometry-controlled,position_mm_median,Bias EKF,-18.977639037353132
+Square / VLP-controlled,position_mm_median,Bias EKF,-16.2828230741032
+Hourglass / LSTM-controlled,position_mm_median,Calibrated 20-step estimator,13.552151212162482
+Hourglass / Odometry-controlled,position_mm_median,Calibrated 20-step estimator,20.15251740187332
+Hourglass / VLP-controlled,position_mm_median,Calibrated 20-step estimator,16.012806815709233
+Random / LSTM-controlled,position_mm_median,Calibrated 20-step estimator,3.1785902137573174
+Random / Odometry-controlled,position_mm_median,Calibrated 20-step estimator,0.1848539570449823
+Random / VLP-controlled,position_mm_median,Calibrated 20-step estimator,11.11663311617508
+Square / LSTM-controlled,position_mm_median,Calibrated 20-step estimator,3.316071706868744
+Square / Odometry-controlled,position_mm_median,Calibrated 20-step estimator,7.265249713087382
+Square / VLP-controlled,position_mm_median,Calibrated 20-step estimator,8.77747853974023
+Hourglass / LSTM-controlled,position_mm_median,Calibrated Bias EKF,11.529785164281094
+Hourglass / Odometry-controlled,position_mm_median,Calibrated Bias EKF,17.935592208561488
+Hourglass / VLP-controlled,position_mm_median,Calibrated Bias EKF,14.745527459491552
+Random / LSTM-controlled,position_mm_median,Calibrated Bias EKF,2.5383802805646134
+Random / Odometry-controlled,position_mm_median,Calibrated Bias EKF,3.0289852617541193
+Random / VLP-controlled,position_mm_median,Calibrated Bias EKF,9.630753022977586
+Square / LSTM-controlled,position_mm_median,Calibrated Bias EKF,5.995435721295777
+Square / Odometry-controlled,position_mm_median,Calibrated Bias EKF,8.369224331789773
+Square / VLP-controlled,position_mm_median,Calibrated Bias EKF,10.096344539433318
+Hourglass / LSTM-controlled,position_mm_median,Calibrated VLP,0.20152368803940135
+Hourglass / Odometry-controlled,position_mm_median,Calibrated VLP,6.217126627843619
+Hourglass / VLP-controlled,position_mm_median,Calibrated VLP,-0.5648437836277864
+Random / LSTM-controlled,position_mm_median,Calibrated VLP,-12.851793782363991
+Random / Odometry-controlled,position_mm_median,Calibrated VLP,-12.663965065508531
+Random / VLP-controlled,position_mm_median,Calibrated VLP,-5.748053074508022
+Square / LSTM-controlled,position_mm_median,Calibrated VLP,-10.240692336453606
+Square / Odometry-controlled,position_mm_median,Calibrated VLP,-4.399096118466421
+Square / VLP-controlled,position_mm_median,Calibrated VLP,-8.34343332079279
+Hourglass / LSTM-controlled,position_mm_median,Calibrated position EKF,13.027948531243233
+Hourglass / Odometry-controlled,position_mm_median,Calibrated position EKF,19.32562232005109
+Hourglass / VLP-controlled,position_mm_median,Calibrated position EKF,16.807487940934934
+Random / LSTM-controlled,position_mm_median,Calibrated position EKF,3.1976630674559843
+Random / Odometry-controlled,position_mm_median,Calibrated position EKF,1.9943166550775189
+Random / VLP-controlled,position_mm_median,Calibrated position EKF,10.588989769398914
+Square / LSTM-controlled,position_mm_median,Calibrated position EKF,4.9920379341279855
+Square / Odometry-controlled,position_mm_median,Calibrated position EKF,8.14901335848218
+Square / VLP-controlled,position_mm_median,Calibrated position EKF,10.235183269574428
+Hourglass / LSTM-controlled,position_mm_median,Heading EKF,-15.70963756549235
+Hourglass / Odometry-controlled,position_mm_median,Heading EKF,-7.6560827620117635
+Hourglass / VLP-controlled,position_mm_median,Heading EKF,-12.076420048678195
+Random / LSTM-controlled,position_mm_median,Heading EKF,-19.84313145291909
+Random / Odometry-controlled,position_mm_median,Heading EKF,-25.906855115475725
+Random / VLP-controlled,position_mm_median,Heading EKF,-12.940005638850117
+Square / LSTM-controlled,position_mm_median,Heading EKF,-18.898179655644846
+Square / Odometry-controlled,position_mm_median,Heading EKF,-20.0907857563864
+Square / VLP-controlled,position_mm_median,Heading EKF,-16.321444667272225
+Hourglass / LSTM-controlled,position_mm_median,Logged LSTM,-2.4022887842534146e-05
+Hourglass / Odometry-controlled,position_mm_median,Logged LSTM,-4.594820722303439e-05
+Hourglass / VLP-controlled,position_mm_median,Logged LSTM,-8.205040490594229e-05
+Random / LSTM-controlled,position_mm_median,Logged LSTM,-1.3155781388718424e-05
+Random / Odometry-controlled,position_mm_median,Logged LSTM,-4.3357828356960226e-05
+Random / VLP-controlled,position_mm_median,Logged LSTM,2.9730326090771086e-05
+Square / LSTM-controlled,position_mm_median,Logged LSTM,-8.158558237880698e-06
+Square / Odometry-controlled,position_mm_median,Logged LSTM,-1.1778846936039145e-05
+Square / VLP-controlled,position_mm_median,Logged LSTM,1.7064791840937232e-05
+Hourglass / LSTM-controlled,position_mm_median,Odometry,-52.04658545415847
+Hourglass / Odometry-controlled,position_mm_median,Odometry,-43.366047122755035
+Hourglass / VLP-controlled,position_mm_median,Odometry,-120.0904570231578
+Random / LSTM-controlled,position_mm_median,Odometry,-46.75438247502394
+Random / Odometry-controlled,position_mm_median,Odometry,-14.07231346565749
+Random / VLP-controlled,position_mm_median,Odometry,-9.925484601524424
+Square / LSTM-controlled,position_mm_median,Odometry,-155.98129031003396
+Square / Odometry-controlled,position_mm_median,Odometry,-129.1840247179531
+Square / VLP-controlled,position_mm_median,Odometry,-68.54561541988818
+Hourglass / LSTM-controlled,position_mm_median,Position EKF,-14.422835812908794
+Hourglass / Odometry-controlled,position_mm_median,Position EKF,-7.391193306016092
+Hourglass / VLP-controlled,position_mm_median,Position EKF,-9.182637381757594
+Random / LSTM-controlled,position_mm_median,Position EKF,-19.392815562683104
+Random / Odometry-controlled,position_mm_median,Position EKF,-24.639416183708914
+Random / VLP-controlled,position_mm_median,Position EKF,-13.043449153132151
+Square / LSTM-controlled,position_mm_median,Position EKF,-19.34253985962045
+Square / Odometry-controlled,position_mm_median,Position EKF,-19.57163170037794
+Square / VLP-controlled,position_mm_median,Position EKF,-16.521329260526862
+Hourglass / LSTM-controlled,position_mm_median,Spatial EKF,14.595693395750391
+Hourglass / Odometry-controlled,position_mm_median,Spatial EKF,18.435451928871622
+Hourglass / VLP-controlled,position_mm_median,Spatial EKF,17.606308082437145
+Random / LSTM-controlled,position_mm_median,Spatial EKF,4.553059979011461
+Random / Odometry-controlled,position_mm_median,Spatial EKF,5.670120336233641
+Random / VLP-controlled,position_mm_median,Spatial EKF,11.123470655999771
+Square / LSTM-controlled,position_mm_median,Spatial EKF,4.905255186292365
+Square / Odometry-controlled,position_mm_median,Spatial EKF,9.416049413449725
+Square / VLP-controlled,position_mm_median,Spatial EKF,12.026468949844741
+Hourglass / LSTM-controlled,position_mm_median,VLP,-14.933421700387989
+Hourglass / Odometry-controlled,position_mm_median,VLP,-8.684474485213045
+Hourglass / VLP-controlled,position_mm_median,VLP,-9.687924436806021
+Random / LSTM-controlled,position_mm_median,VLP,-29.409470801439916
+Random / Odometry-controlled,position_mm_median,VLP,-32.3332917005382
+Random / VLP-controlled,position_mm_median,VLP,-23.235061588693135
+Square / LSTM-controlled,position_mm_median,VLP,-29.20766733762185
+Square / Odometry-controlled,position_mm_median,VLP,-25.647608747024623
+Square / VLP-controlled,position_mm_median,VLP,-25.56404206262644
+Hourglass / LSTM-controlled,position_mm_p90,20-row LSTM,2.8635053196510754
+Hourglass / Odometry-controlled,position_mm_p90,20-row LSTM,5.277341407542849
+Hourglass / VLP-controlled,position_mm_p90,20-row LSTM,0.9069061661967481
+Random / LSTM-controlled,position_mm_p90,20-row LSTM,1.099112543123553
+Random / Odometry-controlled,position_mm_p90,20-row LSTM,1.0757628895789608
+Random / VLP-controlled,position_mm_p90,20-row LSTM,2.186387460762603
+Square / LSTM-controlled,position_mm_p90,20-row LSTM,-0.41502423518273446
+Square / Odometry-controlled,position_mm_p90,20-row LSTM,-0.32075293015153505
+Square / VLP-controlled,position_mm_p90,20-row LSTM,0.5788476379097602
+Hourglass / LSTM-controlled,position_mm_p90,20-step estimator,-0.6351517734213061
+Hourglass / Odometry-controlled,position_mm_p90,20-step estimator,-0.3507085224513915
+Hourglass / VLP-controlled,position_mm_p90,20-step estimator,10.1962512515112
+Random / LSTM-controlled,position_mm_p90,20-step estimator,-15.986680086032848
+Random / Odometry-controlled,position_mm_p90,20-step estimator,-21.089292002938492
+Random / VLP-controlled,position_mm_p90,20-step estimator,3.063439635754797
+Square / LSTM-controlled,position_mm_p90,20-step estimator,-12.744159056524289
+Square / Odometry-controlled,position_mm_p90,20-step estimator,-13.970637526973796
+Square / VLP-controlled,position_mm_p90,20-step estimator,-11.173503906436935
+Hourglass / LSTM-controlled,position_mm_p90,Bias EKF,-2.6055118110429945
+Hourglass / Odometry-controlled,position_mm_p90,Bias EKF,-1.4340100900625217
+Hourglass / VLP-controlled,position_mm_p90,Bias EKF,8.451606910272744
+Random / LSTM-controlled,position_mm_p90,Bias EKF,-12.174201472877506
+Random / Odometry-controlled,position_mm_p90,Bias EKF,-17.79231623146434
+Random / VLP-controlled,position_mm_p90,Bias EKF,3.5234795242121635
+Square / LSTM-controlled,position_mm_p90,Bias EKF,-9.154306676817335
+Square / Odometry-controlled,position_mm_p90,Bias EKF,-12.099022026006665
+Square / VLP-controlled,position_mm_p90,Bias EKF,-5.042430087158877
+Hourglass / LSTM-controlled,position_mm_p90,Calibrated 20-step estimator,25.59221627567213
+Hourglass / Odometry-controlled,position_mm_p90,Calibrated 20-step estimator,25.68973837577523
+Hourglass / VLP-controlled,position_mm_p90,Calibrated 20-step estimator,35.435514173376426
+Random / LSTM-controlled,position_mm_p90,Calibrated 20-step estimator,7.231572069623155
+Random / Odometry-controlled,position_mm_p90,Calibrated 20-step estimator,7.030371834326871
+Random / VLP-controlled,position_mm_p90,Calibrated 20-step estimator,25.991105020840436
+Square / LSTM-controlled,position_mm_p90,Calibrated 20-step estimator,8.941265024634227
+Square / Odometry-controlled,position_mm_p90,Calibrated 20-step estimator,12.806343073425868
+Square / VLP-controlled,position_mm_p90,Calibrated 20-step estimator,13.51377699715637
+Hourglass / LSTM-controlled,position_mm_p90,Calibrated Bias EKF,25.38432245714244
+Hourglass / Odometry-controlled,position_mm_p90,Calibrated Bias EKF,25.436331336143336
+Hourglass / VLP-controlled,position_mm_p90,Calibrated Bias EKF,34.29267042982312
+Random / LSTM-controlled,position_mm_p90,Calibrated Bias EKF,9.377549165810205
+Random / Odometry-controlled,position_mm_p90,Calibrated Bias EKF,10.082606066422954
+Random / VLP-controlled,position_mm_p90,Calibrated Bias EKF,25.684465632460284
+Square / LSTM-controlled,position_mm_p90,Calibrated Bias EKF,13.917980146512285
+Square / Odometry-controlled,position_mm_p90,Calibrated Bias EKF,15.463476620603341
+Square / VLP-controlled,position_mm_p90,Calibrated Bias EKF,17.028115742745328
+Hourglass / LSTM-controlled,position_mm_p90,Calibrated VLP,-13.278569962383273
+Hourglass / Odometry-controlled,position_mm_p90,Calibrated VLP,-10.209404058718647
+Hourglass / VLP-controlled,position_mm_p90,Calibrated VLP,-8.516393017656597
+Random / LSTM-controlled,position_mm_p90,Calibrated VLP,-26.300793030419904
+Random / Odometry-controlled,position_mm_p90,Calibrated VLP,-32.7180195754874
+Random / VLP-controlled,position_mm_p90,Calibrated VLP,-3.984976597192734
+Square / LSTM-controlled,position_mm_p90,Calibrated VLP,-22.7394678184232
+Square / Odometry-controlled,position_mm_p90,Calibrated VLP,-26.114102862343387
+Square / VLP-controlled,position_mm_p90,Calibrated VLP,-25.357065767426462
+Hourglass / LSTM-controlled,position_mm_p90,Calibrated position EKF,26.993316410114023
+Hourglass / Odometry-controlled,position_mm_p90,Calibrated position EKF,27.11033969049332
+Hourglass / VLP-controlled,position_mm_p90,Calibrated position EKF,36.91314466499948
+Random / LSTM-controlled,position_mm_p90,Calibrated position EKF,9.974114524934777
+Random / Odometry-controlled,position_mm_p90,Calibrated position EKF,9.86908848681102
+Random / VLP-controlled,position_mm_p90,Calibrated position EKF,26.87018550336651
+Square / LSTM-controlled,position_mm_p90,Calibrated position EKF,12.362443071811946
+Square / Odometry-controlled,position_mm_p90,Calibrated position EKF,14.794934190325971
+Square / VLP-controlled,position_mm_p90,Calibrated position EKF,18.047680440970453
+Hourglass / LSTM-controlled,position_mm_p90,Heading EKF,-3.35933834818416
+Hourglass / Odometry-controlled,position_mm_p90,Heading EKF,-2.3220465824441945
+Hourglass / VLP-controlled,position_mm_p90,Heading EKF,4.354435801760999
+Random / LSTM-controlled,position_mm_p90,Heading EKF,-13.898765974100947
+Random / Odometry-controlled,position_mm_p90,Heading EKF,-18.57617811532851
+Random / VLP-controlled,position_mm_p90,Heading EKF,2.501429901585041
+Square / LSTM-controlled,position_mm_p90,Heading EKF,-11.351365849586436
+Square / Odometry-controlled,position_mm_p90,Heading EKF,-13.654726954688194
+Square / VLP-controlled,position_mm_p90,Heading EKF,-9.66164063849817
+Hourglass / LSTM-controlled,position_mm_p90,Logged LSTM,-3.2138569359574376e-05
+Hourglass / Odometry-controlled,position_mm_p90,Logged LSTM,-5.5439425246106566e-05
+Hourglass / VLP-controlled,position_mm_p90,Logged LSTM,7.962482058587739e-06
+Random / LSTM-controlled,position_mm_p90,Logged LSTM,6.982599913385457e-06
+Random / Odometry-controlled,position_mm_p90,Logged LSTM,6.375324666407778e-06
+Random / VLP-controlled,position_mm_p90,Logged LSTM,-2.4739821803620998e-05
+Square / LSTM-controlled,position_mm_p90,Logged LSTM,-3.311868412936292e-05
+Square / Odometry-controlled,position_mm_p90,Logged LSTM,-9.6577965251754e-06
+Square / VLP-controlled,position_mm_p90,Logged LSTM,-3.629168880081579e-05
+Hourglass / LSTM-controlled,position_mm_p90,Odometry,-132.0582526237231
+Hourglass / Odometry-controlled,position_mm_p90,Odometry,-126.44727760769709
+Hourglass / VLP-controlled,position_mm_p90,Odometry,-186.32800241820541
+Random / LSTM-controlled,position_mm_p90,Odometry,-130.11562273872627
+Random / Odometry-controlled,position_mm_p90,Odometry,-41.76143709215715
+Random / VLP-controlled,position_mm_p90,Odometry,-2.8052507151744237
+Square / LSTM-controlled,position_mm_p90,Odometry,-271.6831608895014
+Square / Odometry-controlled,position_mm_p90,Odometry,-211.3287766983836
+Square / VLP-controlled,position_mm_p90,Odometry,-125.1146770808868
+Hourglass / LSTM-controlled,position_mm_p90,Position EKF,-0.3265693719187297
+Hourglass / Odometry-controlled,position_mm_p90,Position EKF,0.058059970728713495
+Hourglass / VLP-controlled,position_mm_p90,Position EKF,11.115211790260254
+Random / LSTM-controlled,position_mm_p90,Position EKF,-12.495353888812431
+Random / Odometry-controlled,position_mm_p90,Position EKF,-18.459745767082843
+Random / VLP-controlled,position_mm_p90,Position EKF,3.8093614557718922
+Square / LSTM-controlled,position_mm_p90,Position EKF,-10.639543071263923
+Square / Odometry-controlled,position_mm_p90,Position EKF,-11.985562630796544
+Square / VLP-controlled,position_mm_p90,Position EKF,-5.399016358602175
+Hourglass / LSTM-controlled,position_mm_p90,Spatial EKF,29.20781367092029
+Hourglass / Odometry-controlled,position_mm_p90,Spatial EKF,28.832388234270205
+Hourglass / VLP-controlled,position_mm_p90,Spatial EKF,38.06948843075932
+Random / LSTM-controlled,position_mm_p90,Spatial EKF,11.246490478279767
+Random / Odometry-controlled,position_mm_p90,Spatial EKF,13.775886230490233
+Random / VLP-controlled,position_mm_p90,Spatial EKF,26.88558783203987
+Square / LSTM-controlled,position_mm_p90,Spatial EKF,10.600804349492698
+Square / Odometry-controlled,position_mm_p90,Spatial EKF,14.84210346876305
+Square / VLP-controlled,position_mm_p90,Spatial EKF,23.254873254974648
+Hourglass / LSTM-controlled,position_mm_p90,VLP,-34.46018162799294
+Hourglass / Odometry-controlled,position_mm_p90,VLP,-29.0989999659813
+Hourglass / VLP-controlled,position_mm_p90,VLP,-25.48066716851146
+Random / LSTM-controlled,position_mm_p90,VLP,-40.262246775720804
+Random / Odometry-controlled,position_mm_p90,VLP,-52.38590609854501
+Random / VLP-controlled,position_mm_p90,VLP,-20.140475391939383
+Square / LSTM-controlled,position_mm_p90,VLP,-39.52405792684184
+Square / Odometry-controlled,position_mm_p90,VLP,-40.930371936689056
+Square / VLP-controlled,position_mm_p90,VLP,-42.739596756972034
+Hourglass / LSTM-controlled,heading_deg_median,20-row LSTM,-0.2190059323817639
+Hourglass / Odometry-controlled,heading_deg_median,20-row LSTM,-0.07439048278525018
+Hourglass / VLP-controlled,heading_deg_median,20-row LSTM,-0.046639513748384154
+Random / LSTM-controlled,heading_deg_median,20-row LSTM,-0.028852068515140772
+Random / Odometry-controlled,heading_deg_median,20-row LSTM,0.4194270777378688
+Random / VLP-controlled,heading_deg_median,20-row LSTM,0.0790953799968257
+Square / LSTM-controlled,heading_deg_median,20-row LSTM,0.7276793737569052
+Square / Odometry-controlled,heading_deg_median,20-row LSTM,0.7051041079332157
+Square / VLP-controlled,heading_deg_median,20-row LSTM,0.06230344835804136
+Hourglass / LSTM-controlled,heading_deg_median,20-step estimator,1.3043851871917171
+Hourglass / Odometry-controlled,heading_deg_median,20-step estimator,0.5924058594628518
+Hourglass / VLP-controlled,heading_deg_median,20-step estimator,5.207591278836797
+Random / LSTM-controlled,heading_deg_median,20-step estimator,0.8360661731987618
+Random / Odometry-controlled,heading_deg_median,20-step estimator,0.9504034353461137
+Random / VLP-controlled,heading_deg_median,20-step estimator,1.2471161320670823
+Square / LSTM-controlled,heading_deg_median,20-step estimator,2.282826430522975
+Square / Odometry-controlled,heading_deg_median,20-step estimator,2.0987508684202183
+Square / VLP-controlled,heading_deg_median,20-step estimator,0.4478287407964099
+Hourglass / LSTM-controlled,heading_deg_median,Bias EKF,1.1886668610930133
+Hourglass / Odometry-controlled,heading_deg_median,Bias EKF,0.6238245592815905
+Hourglass / VLP-controlled,heading_deg_median,Bias EKF,3.7411642022260336
+Random / LSTM-controlled,heading_deg_median,Bias EKF,1.4107237386307834
+Random / Odometry-controlled,heading_deg_median,Bias EKF,0.9919678831802721
+Random / VLP-controlled,heading_deg_median,Bias EKF,0.4223274080848105
+Square / LSTM-controlled,heading_deg_median,Bias EKF,2.151154543777909
+Square / Odometry-controlled,heading_deg_median,Bias EKF,1.9216522635808746
+Square / VLP-controlled,heading_deg_median,Bias EKF,0.7628768835372277
+Hourglass / LSTM-controlled,heading_deg_median,Calibrated 20-step estimator,1.30438514635711
+Hourglass / Odometry-controlled,heading_deg_median,Calibrated 20-step estimator,0.6228608513806586
+Hourglass / VLP-controlled,heading_deg_median,Calibrated 20-step estimator,5.182683941560143
+Random / LSTM-controlled,heading_deg_median,Calibrated 20-step estimator,0.8361312549629121
+Random / Odometry-controlled,heading_deg_median,Calibrated 20-step estimator,0.9504033808299814
+Random / VLP-controlled,heading_deg_median,Calibrated 20-step estimator,1.244371832104558
+Square / LSTM-controlled,heading_deg_median,Calibrated 20-step estimator,2.283957070458009
+Square / Odometry-controlled,heading_deg_median,Calibrated 20-step estimator,2.09857434926323
+Square / VLP-controlled,heading_deg_median,Calibrated 20-step estimator,0.44767970272760893
+Hourglass / LSTM-controlled,heading_deg_median,Calibrated Bias EKF,1.188666863316259
+Hourglass / Odometry-controlled,heading_deg_median,Calibrated Bias EKF,0.6251853079349488
+Hourglass / VLP-controlled,heading_deg_median,Calibrated Bias EKF,3.7486438494222396
+Random / LSTM-controlled,heading_deg_median,Calibrated Bias EKF,1.4178837963484527
+Random / Odometry-controlled,heading_deg_median,Calibrated Bias EKF,0.9945797581260247
+Random / VLP-controlled,heading_deg_median,Calibrated Bias EKF,0.5098509183874276
+Square / LSTM-controlled,heading_deg_median,Calibrated Bias EKF,2.1506092704791504
+Square / Odometry-controlled,heading_deg_median,Calibrated Bias EKF,1.9216378313441251
+Square / VLP-controlled,heading_deg_median,Calibrated Bias EKF,0.764024808442612
+Hourglass / LSTM-controlled,heading_deg_median,Calibrated VLP,-6.602318491825177
+Hourglass / Odometry-controlled,heading_deg_median,Calibrated VLP,-7.2680651481016
+Hourglass / VLP-controlled,heading_deg_median,Calibrated VLP,-3.607778323958586
+Random / LSTM-controlled,heading_deg_median,Calibrated VLP,-5.770499925574578
+Random / Odometry-controlled,heading_deg_median,Calibrated VLP,-4.9755702830065545
+Random / VLP-controlled,heading_deg_median,Calibrated VLP,-3.6567977751673517
+Square / LSTM-controlled,heading_deg_median,Calibrated VLP,-7.088900924208586
+Square / Odometry-controlled,heading_deg_median,Calibrated VLP,-5.6503794216611105
+Square / VLP-controlled,heading_deg_median,Calibrated VLP,-9.819331275016268
+Hourglass / LSTM-controlled,heading_deg_median,Calibrated position EKF,1.311461845677629
+Hourglass / Odometry-controlled,heading_deg_median,Calibrated position EKF,0.6164479430325767
+Hourglass / VLP-controlled,heading_deg_median,Calibrated position EKF,4.844385978036699
+Random / LSTM-controlled,heading_deg_median,Calibrated position EKF,1.1831028962271852
+Random / Odometry-controlled,heading_deg_median,Calibrated position EKF,0.8925666232692322
+Random / VLP-controlled,heading_deg_median,Calibrated position EKF,1.4454141244385355
+Square / LSTM-controlled,heading_deg_median,Calibrated position EKF,2.214780815619468
+Square / Odometry-controlled,heading_deg_median,Calibrated position EKF,1.9991335946804556
+Square / VLP-controlled,heading_deg_median,Calibrated position EKF,0.2256694730158304
+Hourglass / LSTM-controlled,heading_deg_median,Heading EKF,0.8948861386682299
+Hourglass / Odometry-controlled,heading_deg_median,Heading EKF,0.1837017758424282
+Hourglass / VLP-controlled,heading_deg_median,Heading EKF,3.3538190298166004
+Random / LSTM-controlled,heading_deg_median,Heading EKF,0.6605589554988813
+Random / Odometry-controlled,heading_deg_median,Heading EKF,0.7997965193767385
+Random / VLP-controlled,heading_deg_median,Heading EKF,0.1869291136822051
+Square / LSTM-controlled,heading_deg_median,Heading EKF,2.2087710138713432
+Square / Odometry-controlled,heading_deg_median,Heading EKF,2.0053768793365028
+Square / VLP-controlled,heading_deg_median,Heading EKF,0.4622795288447712
+Hourglass / LSTM-controlled,heading_deg_median,Logged LSTM,9.458014692764749e-06
+Hourglass / Odometry-controlled,heading_deg_median,Logged LSTM,1.0547212399014683e-05
+Hourglass / VLP-controlled,heading_deg_median,Logged LSTM,1.7564293264271669e-06
+Random / LSTM-controlled,heading_deg_median,Logged LSTM,-1.475145985052606e-05
+Random / Odometry-controlled,heading_deg_median,Logged LSTM,5.41821920796437e-06
+Random / VLP-controlled,heading_deg_median,Logged LSTM,8.12528640636856e-06
+Square / LSTM-controlled,heading_deg_median,Logged LSTM,4.533984550025849e-06
+Square / Odometry-controlled,heading_deg_median,Logged LSTM,9.091588204501733e-06
+Square / VLP-controlled,heading_deg_median,Logged LSTM,1.592145006990009e-05
+Hourglass / LSTM-controlled,heading_deg_median,Odometry,-18.38506971843506
+Hourglass / Odometry-controlled,heading_deg_median,Odometry,-15.934430515606321
+Hourglass / VLP-controlled,heading_deg_median,Odometry,-30.354243612646783
+Random / LSTM-controlled,heading_deg_median,Odometry,-30.794540329214033
+Random / Odometry-controlled,heading_deg_median,Odometry,-19.76423099098489
+Random / VLP-controlled,heading_deg_median,Odometry,-1.973632106544894
+Square / LSTM-controlled,heading_deg_median,Odometry,-53.86153923501426
+Square / Odometry-controlled,heading_deg_median,Odometry,-47.06616385977365
+Square / VLP-controlled,heading_deg_median,Odometry,-21.606674066445727
+Hourglass / LSTM-controlled,heading_deg_median,Position EKF,1.2990470534161112
+Hourglass / Odometry-controlled,heading_deg_median,Position EKF,0.6240924388387592
+Hourglass / VLP-controlled,heading_deg_median,Position EKF,4.797696492963133
+Random / LSTM-controlled,heading_deg_median,Position EKF,1.145876158596879
+Random / Odometry-controlled,heading_deg_median,Position EKF,0.903733713297894
+Random / VLP-controlled,heading_deg_median,Position EKF,1.4004313932866816
+Square / LSTM-controlled,heading_deg_median,Position EKF,2.229084803046883
+Square / Odometry-controlled,heading_deg_median,Position EKF,1.9991335947080118
+Square / VLP-controlled,heading_deg_median,Position EKF,0.2256632712568245
+Hourglass / LSTM-controlled,heading_deg_median,Spatial EKF,1.3166740890258355
+Hourglass / Odometry-controlled,heading_deg_median,Spatial EKF,0.6191863558434347
+Hourglass / VLP-controlled,heading_deg_median,Spatial EKF,4.905370184866179
+Random / LSTM-controlled,heading_deg_median,Spatial EKF,1.425289734704033
+Random / Odometry-controlled,heading_deg_median,Spatial EKF,1.0025782180337575
+Random / VLP-controlled,heading_deg_median,Spatial EKF,1.2890934786896597
+Square / LSTM-controlled,heading_deg_median,Spatial EKF,2.3490629833698375
+Square / Odometry-controlled,heading_deg_median,Spatial EKF,2.289204963570877
+Square / VLP-controlled,heading_deg_median,Spatial EKF,0.9198879635667168
+Hourglass / LSTM-controlled,heading_deg_median,VLP,-6.602318491825177
+Hourglass / Odometry-controlled,heading_deg_median,VLP,-7.2680651481016
+Hourglass / VLP-controlled,heading_deg_median,VLP,-3.607778323958586
+Random / LSTM-controlled,heading_deg_median,VLP,-5.770499925574578
+Random / Odometry-controlled,heading_deg_median,VLP,-4.9755702830065545
+Random / VLP-controlled,heading_deg_median,VLP,-3.6567977751673517
+Square / LSTM-controlled,heading_deg_median,VLP,-7.088900924208586
+Square / Odometry-controlled,heading_deg_median,VLP,-5.6503794216611105
+Square / VLP-controlled,heading_deg_median,VLP,-9.819331275016268
+Hourglass / LSTM-controlled,heading_deg_p90,20-row LSTM,0.513037850589777
+Hourglass / Odometry-controlled,heading_deg_p90,20-row LSTM,0.23284037557883153
+Hourglass / VLP-controlled,heading_deg_p90,20-row LSTM,-0.7460107343238924
+Random / LSTM-controlled,heading_deg_p90,20-row LSTM,0.3596697968950062
+Random / Odometry-controlled,heading_deg_p90,20-row LSTM,0.8201298748817285
+Random / VLP-controlled,heading_deg_p90,20-row LSTM,0.5705407789613091
+Square / LSTM-controlled,heading_deg_p90,20-row LSTM,0.5690759583147154
+Square / Odometry-controlled,heading_deg_p90,20-row LSTM,0.9561855023999062
+Square / VLP-controlled,heading_deg_p90,20-row LSTM,-0.4883377569122631
+Hourglass / LSTM-controlled,heading_deg_p90,20-step estimator,3.6042100876479117
+Hourglass / Odometry-controlled,heading_deg_p90,20-step estimator,2.0919587914811433
+Hourglass / VLP-controlled,heading_deg_p90,20-step estimator,11.617835240411168
+Random / LSTM-controlled,heading_deg_p90,20-step estimator,3.089692936425484
+Random / Odometry-controlled,heading_deg_p90,20-step estimator,3.0372931984933587
+Random / VLP-controlled,heading_deg_p90,20-step estimator,3.4095181411749156
+Square / LSTM-controlled,heading_deg_p90,20-step estimator,3.64917564322909
+Square / Odometry-controlled,heading_deg_p90,20-step estimator,3.231097433851011
+Square / VLP-controlled,heading_deg_p90,20-step estimator,-3.425089445944754
+Hourglass / LSTM-controlled,heading_deg_p90,Bias EKF,3.5227568066502513
+Hourglass / Odometry-controlled,heading_deg_p90,Bias EKF,1.9661505881935875
+Hourglass / VLP-controlled,heading_deg_p90,Bias EKF,9.853416451161232
+Random / LSTM-controlled,heading_deg_p90,Bias EKF,3.5758283822399948
+Random / Odometry-controlled,heading_deg_p90,Bias EKF,2.901790739293622
+Random / VLP-controlled,heading_deg_p90,Bias EKF,2.5200234736254226
+Square / LSTM-controlled,heading_deg_p90,Bias EKF,3.0539493551329735
+Square / Odometry-controlled,heading_deg_p90,Bias EKF,2.635217106332253
+Square / VLP-controlled,heading_deg_p90,Bias EKF,-4.778178339754018
+Hourglass / LSTM-controlled,heading_deg_p90,Calibrated 20-step estimator,3.6205294868229516
+Hourglass / Odometry-controlled,heading_deg_p90,Calibrated 20-step estimator,2.0913793833350884
+Hourglass / VLP-controlled,heading_deg_p90,Calibrated 20-step estimator,11.617835228782042
+Random / LSTM-controlled,heading_deg_p90,Calibrated 20-step estimator,3.1244678869642177
+Random / Odometry-controlled,heading_deg_p90,Calibrated 20-step estimator,3.03729516554367
+Random / VLP-controlled,heading_deg_p90,Calibrated 20-step estimator,3.40946893136129
+Square / LSTM-controlled,heading_deg_p90,Calibrated 20-step estimator,3.64913189806658
+Square / Odometry-controlled,heading_deg_p90,Calibrated 20-step estimator,3.231097434284259
+Square / VLP-controlled,heading_deg_p90,Calibrated 20-step estimator,-3.425090653920612
+Hourglass / LSTM-controlled,heading_deg_p90,Calibrated Bias EKF,3.528277950785378
+Hourglass / Odometry-controlled,heading_deg_p90,Calibrated Bias EKF,1.9460773892438286
+Hourglass / VLP-controlled,heading_deg_p90,Calibrated Bias EKF,9.853416454026084
+Random / LSTM-controlled,heading_deg_p90,Calibrated Bias EKF,3.6525700951027256
+Random / Odometry-controlled,heading_deg_p90,Calibrated Bias EKF,2.9803807345008897
+Random / VLP-controlled,heading_deg_p90,Calibrated Bias EKF,2.5454744200028436
+Square / LSTM-controlled,heading_deg_p90,Calibrated Bias EKF,3.0681846529194914
+Square / Odometry-controlled,heading_deg_p90,Calibrated Bias EKF,2.635508258024685
+Square / VLP-controlled,heading_deg_p90,Calibrated Bias EKF,-4.778174598172778
+Hourglass / LSTM-controlled,heading_deg_p90,Calibrated VLP,-16.602552660238473
+Hourglass / Odometry-controlled,heading_deg_p90,Calibrated VLP,-17.25538402607125
+Hourglass / VLP-controlled,heading_deg_p90,Calibrated VLP,-6.600083089207221
+Random / LSTM-controlled,heading_deg_p90,Calibrated VLP,-14.360118419469693
+Random / Odometry-controlled,heading_deg_p90,Calibrated VLP,-12.959066178067848
+Random / VLP-controlled,heading_deg_p90,Calibrated VLP,-9.654110010614655
+Square / LSTM-controlled,heading_deg_p90,Calibrated VLP,-18.59462419846678
+Square / Odometry-controlled,heading_deg_p90,Calibrated VLP,-17.298877820508324
+Square / VLP-controlled,heading_deg_p90,Calibrated VLP,-19.60611451653554
+Hourglass / LSTM-controlled,heading_deg_p90,Calibrated position EKF,3.5921871971704964
+Hourglass / Odometry-controlled,heading_deg_p90,Calibrated position EKF,2.0699714900618025
+Hourglass / VLP-controlled,heading_deg_p90,Calibrated position EKF,11.738545502097729
+Random / LSTM-controlled,heading_deg_p90,Calibrated position EKF,2.7467299461824606
+Random / Odometry-controlled,heading_deg_p90,Calibrated position EKF,2.8874489621730905
+Random / VLP-controlled,heading_deg_p90,Calibrated position EKF,3.7667686149102195
+Square / LSTM-controlled,heading_deg_p90,Calibrated position EKF,3.2433354454022365
+Square / Odometry-controlled,heading_deg_p90,Calibrated position EKF,2.811362868591739
+Square / VLP-controlled,heading_deg_p90,Calibrated position EKF,-0.8996990466476893
+Hourglass / LSTM-controlled,heading_deg_p90,Heading EKF,2.840728239424395
+Hourglass / Odometry-controlled,heading_deg_p90,Heading EKF,0.8665443712095504
+Hourglass / VLP-controlled,heading_deg_p90,Heading EKF,8.445725319047062
+Random / LSTM-controlled,heading_deg_p90,Heading EKF,2.32736119299181
+Random / Odometry-controlled,heading_deg_p90,Heading EKF,2.28352747204927
+Random / VLP-controlled,heading_deg_p90,Heading EKF,1.5742590989920533
+Square / LSTM-controlled,heading_deg_p90,Heading EKF,3.294549110063453
+Square / Odometry-controlled,heading_deg_p90,Heading EKF,2.978287250902894
+Square / VLP-controlled,heading_deg_p90,Heading EKF,-7.1996868959422295
+Hourglass / LSTM-controlled,heading_deg_p90,Logged LSTM,1.342347923039e-05
+Hourglass / Odometry-controlled,heading_deg_p90,Logged LSTM,7.462557585213858e-07
+Hourglass / VLP-controlled,heading_deg_p90,Logged LSTM,-2.5160874557172974e-06
+Random / LSTM-controlled,heading_deg_p90,Logged LSTM,1.7222238266612067e-06
+Random / Odometry-controlled,heading_deg_p90,Logged LSTM,-2.8174944048942052e-06
+Random / VLP-controlled,heading_deg_p90,Logged LSTM,2.3974835308138154e-06
+Square / LSTM-controlled,heading_deg_p90,Logged LSTM,-7.713302697887059e-06
+Square / Odometry-controlled,heading_deg_p90,Logged LSTM,-6.997358004134924e-06
+Square / VLP-controlled,heading_deg_p90,Logged LSTM,-1.0344809676432476e-05
+Hourglass / LSTM-controlled,heading_deg_p90,Odometry,-24.577745020671973
+Hourglass / Odometry-controlled,heading_deg_p90,Odometry,-20.383470057943313
+Hourglass / VLP-controlled,heading_deg_p90,Odometry,-30.844191724419186
+Random / LSTM-controlled,heading_deg_p90,Odometry,-65.47646850917086
+Random / Odometry-controlled,heading_deg_p90,Odometry,-29.887976118563564
+Random / VLP-controlled,heading_deg_p90,Odometry,-1.5866248345556375
+Square / LSTM-controlled,heading_deg_p90,Odometry,-95.2807893721137
+Square / Odometry-controlled,heading_deg_p90,Odometry,-70.49863923265633
+Square / VLP-controlled,heading_deg_p90,Odometry,-42.864411193469884
+Hourglass / LSTM-controlled,heading_deg_p90,Position EKF,3.5924971739524363
+Hourglass / Odometry-controlled,heading_deg_p90,Position EKF,2.16409405039938
+Hourglass / VLP-controlled,heading_deg_p90,Position EKF,11.738409062283854
+Random / LSTM-controlled,heading_deg_p90,Position EKF,2.746729956986133
+Random / Odometry-controlled,heading_deg_p90,Position EKF,2.9077903839682646
+Random / VLP-controlled,heading_deg_p90,Position EKF,3.766768615048499
+Square / LSTM-controlled,heading_deg_p90,Position EKF,3.2433357116576746
+Square / Odometry-controlled,heading_deg_p90,Position EKF,2.811399736859012
+Square / VLP-controlled,heading_deg_p90,Position EKF,-0.9049246346829536
+Hourglass / LSTM-controlled,heading_deg_p90,Spatial EKF,3.7514531273678178
+Hourglass / Odometry-controlled,heading_deg_p90,Spatial EKF,2.168607691331341
+Hourglass / VLP-controlled,heading_deg_p90,Spatial EKF,11.781440680612658
+Random / LSTM-controlled,heading_deg_p90,Spatial EKF,3.4372520833568094
+Random / Odometry-controlled,heading_deg_p90,Spatial EKF,2.9632089518953784
+Random / VLP-controlled,heading_deg_p90,Spatial EKF,3.0969651487793834
+Square / LSTM-controlled,heading_deg_p90,Spatial EKF,3.8816320585691866
+Square / Odometry-controlled,heading_deg_p90,Spatial EKF,3.5410465347126086
+Square / VLP-controlled,heading_deg_p90,Spatial EKF,-1.5650559380428257
+Hourglass / LSTM-controlled,heading_deg_p90,VLP,-16.602552660238473
+Hourglass / Odometry-controlled,heading_deg_p90,VLP,-17.25538402607125
+Hourglass / VLP-controlled,heading_deg_p90,VLP,-6.600083089207221
+Random / LSTM-controlled,heading_deg_p90,VLP,-14.360118419469693
+Random / Odometry-controlled,heading_deg_p90,VLP,-12.959066178067848
+Random / VLP-controlled,heading_deg_p90,VLP,-9.654110010614655
+Square / LSTM-controlled,heading_deg_p90,VLP,-18.59462419846678
+Square / Odometry-controlled,heading_deg_p90,VLP,-17.298877820508324
+Square / VLP-controlled,heading_deg_p90,VLP,-19.60611451653554

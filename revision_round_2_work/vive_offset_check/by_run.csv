@@ -1,0 +1,91 @@
+run,method,reference,median_mm,p90_mm
+Square / LSTM-controlled,Raw VLP,Archived Vive,51.917680525831315,81.0369657585019
+Square / LSTM-controlled,Raw VLP,Shifted Vive,32.95070552466307,64.25237565008327
+Square / LSTM-controlled,Odometry,Archived Vive,178.69130349824343,313.19606872116145
+Square / LSTM-controlled,Odometry,Shifted Vive,181.06968561493431,313.94144155741725
+Square / LSTM-controlled,Logged LSTM,Archived Vive,22.710021346767704,41.512940950344195
+Square / LSTM-controlled,Logged LSTM,Shifted Vive,27.13652909750361,41.54335502324212
+Square / LSTM-controlled,Original position EKF,Archived Vive,42.05255304782992,52.15245090292399
+Square / LSTM-controlled,Original position EKF,Shifted Vive,17.717975251746395,29.150434254304063
+Square / LSTM-controlled,Calibrated position EKF,Archived Vive,17.71797525408148,29.15046475984812
+Square / LSTM-controlled,Calibrated position EKF,Shifted Vive,25.904555977621442,36.33330633771246
+Square / VLP-controlled,Raw VLP,Archived Vive,58.271029274725755,97.60112286487296
+Square / VLP-controlled,Raw VLP,Shifted Vive,41.050420532892076,80.21859187532735
+Square / VLP-controlled,Odometry,Archived Vive,101.2526026319875,179.97620318878774
+Square / VLP-controlled,Odometry,Shifted Vive,85.82007043060464,179.79807992041899
+Square / VLP-controlled,Logged LSTM,Archived Vive,32.70697014730747,54.86156239958973
+Square / VLP-controlled,Logged LSTM,Shifted Vive,20.108745372674473,39.906551118183735
+Square / VLP-controlled,Original position EKF,Archived Vive,49.228316472626176,60.260542466503104
+Square / VLP-controlled,Original position EKF,Shifted Vive,22.325717976221945,36.81930698248041
+Square / VLP-controlled,Calibrated position EKF,Archived Vive,22.471803942524886,36.813845666930476
+Square / VLP-controlled,Calibrated position EKF,Shifted Vive,19.710277696301105,33.852031771148134
+Square / Odometry-controlled,Raw VLP,Archived Vive,49.264648976381594,80.11111309903107
+Square / Odometry-controlled,Raw VLP,Shifted Vive,28.01613634782339,65.2948440246854
+Square / Odometry-controlled,Odometry,Archived Vive,152.80106494731007,250.50951786072562
+Square / Odometry-controlled,Odometry,Shifted Vive,154.1756691194886,255.8321751860885
+Square / Odometry-controlled,Logged LSTM,Archived Vive,23.617052008203906,39.18075082013854
+Square / Odometry-controlled,Logged LSTM,Shifted Vive,22.541030983844294,39.57336932368635
+Square / Odometry-controlled,Original position EKF,Archived Vive,43.18867192973491,51.16630379313856
+Square / Odometry-controlled,Original position EKF,Shifted Vive,15.419626958275545,24.278069057933386
+Square / Odometry-controlled,Calibrated position EKF,Archived Vive,15.468026870874791,24.385806972016045
+Square / Odometry-controlled,Calibrated position EKF,Shifted Vive,20.672799128889395,29.33393681871119
+Hourglass / LSTM-controlled,Raw VLP,Archived Vive,43.459256004221956,84.49333237102904
+Hourglass / LSTM-controlled,Raw VLP,Shifted Vive,28.32431061579458,63.311720705419376
+Hourglass / LSTM-controlled,Odometry,Archived Vive,80.57241975799244,182.09140336675918
+Hourglass / LSTM-controlled,Odometry,Shifted Vive,66.61194198998558,163.67584322995046
+Hourglass / LSTM-controlled,Logged LSTM,Archived Vive,28.52585832672181,50.03318288160546
+Hourglass / LSTM-controlled,Logged LSTM,Shifted Vive,16.991277890207343,33.001683895456715
+Hourglass / LSTM-controlled,Original position EKF,Archived Vive,42.94867011674276,50.35972011495483
+Hourglass / LSTM-controlled,Original position EKF,Shifted Vive,15.45978696613344,23.033578726102785
+Hourglass / LSTM-controlled,Calibrated position EKF,Archived Vive,15.497885772590735,23.03983433292208
+Hourglass / LSTM-controlled,Calibrated position EKF,Shifted Vive,19.99605026396609,28.311613600166616
+Hourglass / VLP-controlled,Raw VLP,Archived Vive,49.706370453145496,99.59021350331463
+Hourglass / VLP-controlled,Raw VLP,Shifted Vive,40.583289799967275,82.62593935245977
+Hourglass / VLP-controlled,Odometry,Archived Vive,160.10890303949728,260.43754875300857
+Hourglass / VLP-controlled,Odometry,Shifted Vive,149.73606965951723,236.17849436880465
+Hourglass / VLP-controlled,Logged LSTM,Archived Vive,40.01852806674438,74.10953837232111
+Hourglass / VLP-controlled,Logged LSTM,Shifted Vive,31.212856243641134,71.18607453957942
+Hourglass / VLP-controlled,Original position EKF,Archived Vive,49.20108339809707,62.994334544542916
+Hourglass / VLP-controlled,Original position EKF,Shifted Vive,23.199686066954456,37.1615895455495
+Hourglass / VLP-controlled,Calibrated position EKF,Archived Vive,23.21095807540454,37.19640166980369
+Hourglass / VLP-controlled,Calibrated position EKF,Shifted Vive,22.52158756802343,36.83821573675005
+Hourglass / Odometry-controlled,Raw VLP,Archived Vive,43.02448575558371,80.68699183121508
+Hourglass / Odometry-controlled,Raw VLP,Shifted Vive,28.12288464252702,61.79739592395243
+Hourglass / Odometry-controlled,Odometry,Archived Vive,77.7060583931257,178.03526947293088
+Hourglass / Odometry-controlled,Odometry,Shifted Vive,52.49544497907061,148.32733237499775
+Hourglass / Odometry-controlled,Logged LSTM,Archived Vive,34.34005721857789,51.58804730465903
+Hourglass / Odometry-controlled,Logged LSTM,Shifted Vive,20.10544872421302,33.936648420352014
+Hourglass / Odometry-controlled,Original position EKF,Archived Vive,41.73120457638676,51.52993189450507
+Hourglass / Odometry-controlled,Original position EKF,Shifted Vive,14.68027480696696,24.368571236605586
+Hourglass / Odometry-controlled,Calibrated position EKF,Archived Vive,15.014388950319578,24.477652174740463
+Hourglass / Odometry-controlled,Calibrated position EKF,Shifted Vive,21.014369376490215,35.55358496281121
+Random / LSTM-controlled,Raw VLP,Archived Vive,50.84869062608874,75.71327166255057
+Random / LSTM-controlled,Raw VLP,Shifted Vive,34.291013607012815,61.751817917249646
+Random / LSTM-controlled,Odometry,Archived Vive,68.19360229967276,165.56664762555604
+Random / LSTM-controlled,Odometry,Shifted Vive,85.68891720809489,173.0263860534655
+Random / LSTM-controlled,Logged LSTM,Archived Vive,21.439232980430212,35.45101790422985
+Random / LSTM-controlled,Logged LSTM,Shifted Vive,22.411524643290075,35.68742855010649
+Random / LSTM-controlled,Original position EKF,Archived Vive,40.83203538733193,47.946378775642195
+Random / LSTM-controlled,Original position EKF,Shifted Vive,18.086394116380948,25.435352937556935
+Random / LSTM-controlled,Calibrated position EKF,Archived Vive,18.24155675719284,25.476910361894987
+Random / LSTM-controlled,Calibrated position EKF,Shifted Vive,27.114318811857412,33.77834074160409
+Random / VLP-controlled,Raw VLP,Archived Vive,49.78293065642312,72.21233303959434
+Random / VLP-controlled,Raw VLP,Shifted Vive,32.295922142238,56.05683424484769
+Random / VLP-controlled,Odometry,Archived Vive,36.47335366925441,54.87710836282938
+Random / VLP-controlled,Odometry,Shifted Vive,63.33865913614801,79.90696209805547
+Random / VLP-controlled,Logged LSTM,Archived Vive,26.547839337403893,52.07188238747676
+Random / VLP-controlled,Logged LSTM,Shifted Vive,28.894710832071517,47.029434498221015
+Random / VLP-controlled,Original position EKF,Archived Vive,39.591318220862135,48.262496191883066
+Random / VLP-controlled,Original position EKF,Shifted Vive,16.19745201004626,25.724222383684598
+Random / VLP-controlled,Calibrated position EKF,Archived Vive,15.95887929833107,25.201672144288448
+Random / VLP-controlled,Calibrated position EKF,Shifted Vive,27.02511951407839,36.276126230743785
+Random / Odometry-controlled,Raw VLP,Archived Vive,54.123647567289254,89.6408614996004
+Random / Odometry-controlled,Raw VLP,Shifted Vive,34.45432093225959,69.9729749765428
+Random / Odometry-controlled,Odometry,Archived Vive,35.86266933240855,79.01639249321255
+Random / Odometry-controlled,Odometry,Shifted Vive,60.34023099664554,95.1980952668857
+Random / Odometry-controlled,Logged LSTM,Archived Vive,21.790399224579417,37.25494902573073
+Random / Odometry-controlled,Logged LSTM,Shifted Vive,19.054158243156774,33.06888166289885
+Random / Odometry-controlled,Original position EKF,Archived Vive,46.429772050459974,55.71470116813824
+Random / Odometry-controlled,Original position EKF,Shifted Vive,19.50264142229213,27.362239925612695
+Random / Odometry-controlled,Calibrated position EKF,Archived Vive,19.79603921167354,27.385866914244378
+Random / Odometry-controlled,Calibrated position EKF,Shifted Vive,16.74210055868656,25.5194305615583

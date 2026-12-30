@@ -1,0 +1,91 @@
+\documentclass[journal,twoside,web]{ieeecolor}
+\usepackage{jsen}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{wrapfig}
+\usepackage{stfloats}
+\usepackage{url}
+\usepackage{verbatim}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage{siunitx}
+\sisetup{detect-weight=true,detect-family=true,table-number-alignment=center}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\hyphenation{op-tical net-works semi-conduc-tor IEEE-Xplore}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\markboth{\journalname\quad Sensors-117101-2026}%
+{Glass \MakeLowercase{\textit{et al.}}\quad Sensors-117101-2026}
+\definecolor{abstractbg}{rgb}{0.89804,0.94510,0.83137}
+\setlength{\fboxrule}{0pt}
+\setlength{\fboxsep}{0pt}
+
+\title{Fusion of Visible Light Positioning and Odometry for Robot Navigation}
+
+\author{Tyrel Glass,
+Daniel Konings, \IEEEmembership{Senior Member, IEEE}, Mathew Legg, \IEEEmembership{Senior Member, IEEE}, and Fakhrul Alam, \IEEEmembership{Senior Member, IEEE}
+\thanks{(Corresponding author: Fakhrul Alam.)}
+\thanks{Tyrel Glass is with the Department of Electrical \& Electronic Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: glaty851@gmail.com).}
+\thanks{Daniel Konings is with the Department of Mechanical Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: daniel.konings@aut.ac.nz).}
+\thanks{Mathew Legg is with the School of Engineering, New Zealand Skills and Education College, Auckland 1010, New Zealand (e-mail: mathew@nzse.ac.nz).}
+\thanks{Fakhrul Alam is with the Department of Electrical \& Electronic Engineering, School of Engineering, Computer and Mathematical Sciences, Auckland University of Technology, Auckland 1010, New Zealand (e-mail: fakhrul.alam@aut.ac.nz).}}
+
+
+
+\begin{document}
+\bstctlcite{IEEEreferencecontrol}
+
+\IEEEtitleabstractindextext{%
+\fcolorbox{abstractbg}{abstractbg}{%
+\begin{minipage}{\textwidth}%
+\begin{abstract}
+A long short-term memory (LSTM) network fused photodiode visible light positioning (VLP) and wheel odometry to steer a differential-drive robot on three paths in a $1.0\times0.9$\,m stop-and-measure testbed. HTC Vive independently tracked the robot. We compared four LSTM configurations and four classical estimators by leave-one-run-out evaluation on ten Vive-guided runs. We then replayed the estimators on nine closed-loop recordings. Averaged across recordings, median position and heading errors were 27.48\,mm and $3.18^\circ$ for an incremental LSTM that omitted accumulated odometry and 17.05\,mm and $1.54^\circ$ for an extended Kalman filter (EKF) modeling spatial VLP bias. After simulated displacements, the deployed LSTM met the recovery criterion (five consecutive samples below 50\,mm and $10^\circ$) in 90 of 150 events. The incremental LSTM reached this criterion sooner than the spatial EKF (median 13 versus 24 steps), but fewer estimates were within tolerance at step~50 (129 versus 147). In this testbed, routine tracking accuracy provided little justification for the added recurrent computation.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Indoor Localization, LSTM, Mobile Robot, Photodiode, Sensor Fusion, Visible Light Positioning, VLP.
+\end{IEEEkeywords}
+\end{minipage}}}
+
+\maketitle
+
+\input{intro.tex}
+\input{Experimental_setup}
+\input{training_data}
+\input{navigation_models}
+\input{navigation_performance}
+%\input{model_performance_on_training.tex}
+%\input{live_navigation.tex}
+%\clearpage
+\input{additional_analysis}
+\input{conclusion}
+
+
+\section*{Acknowledgment}
+The authors used ChatGPT and Codex (OpenAI) to assist with
+drafting and editing, developing analysis code, summarizing
+results and checking consistency. The authors are responsible
+for the content of the manuscript.
+
+\bibliographystyle{IEEEtran}
+\bibliography{VLP_copy_wont_update} % Path to your References.bib file
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_tyrel_glass.png}}]{Tyrel Glass} received the B.E. (Hons.) degree in electronic and computer engineering from Massey University, Auckland, in 2019. He is pursuing the Ph.D. degree at Auckland University of Technology. His research interests include visible light positioning, machine learning, and mobile robotics.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_daniel_konings.png}}]{Daniel Konings} (Senior Member, IEEE) received the B.E. (Hons.) and Ph.D. degrees in computer systems and electronics engineering from Massey University in 2014 and 2019. He is a Lecturer in mechatronics at Auckland University of Technology. His research interests include indoor localization, mobile robotics, and machine learning.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_mathew_legg.png}}]{Mathew Legg} (Senior Member, IEEE) received the B.Sc., M.Sc., and Ph.D. degrees in physics from the University of Auckland in 2003, 2007, and 2012. He is Head of the School of Engineering at New Zealand Skills and Education College. His research interests include acoustics, smart agriculture, and sensor development.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{figures/bio_fakhrul_alam.png}}]{Fakhrul Alam} (Senior Member, IEEE) received the B.Sc. (Hons.) degree from BUET, Dhaka, in 1996, and the M.S. and Ph.D. degrees in electrical engineering from Virginia Tech in 1999 and 2002. He is a Professor of electrical and electronic engineering at Auckland University of Technology. His research interests include indoor localization, IoT, and wireless sensor networks.
+\end{IEEEbiography}
+
+\end{document}

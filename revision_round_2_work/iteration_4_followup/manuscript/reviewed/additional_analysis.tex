@@ -1,0 +1,232 @@
+\section{Offline Estimator and Sensitivity Analyses}
+\label{sec:additional_analysis}
+The recorded datasets support a comparison of classical and learned fusion,
+simulated robot-capture tests, and an assessment of sensitivity to RSS-feature
+perturbations. These offline analyses use the saved LSTM without retraining and
+draw on recorded trajectories.
+
+\subsection{Classical EKF and LSTM Comparison}
+\label{sec:ekf_baselines}
+The EKF comparator uses the encoder and VLP observations available to the LSTM,
+following the recursive prediction--correction formulation used in model-based
+VLP fusion \cite{amstersInDepthAnalysisUnmodulated2019}. Its state is
+\begin{equation}
+\mathbf{x}_k=\begin{bmatrix}x_k&y_k&\theta_k\end{bmatrix}^{\!\top},
+\end{equation}
+and its controls are the encoder-derived translation $d_k$ and heading change
+$\Delta\theta_k$. The prediction uses the odometry baseline's planar kinematics
+and encoder increments:
+\begin{align}
+\theta_k^- &= \operatorname{wrap}(\theta_{k-1}+\Delta\theta_k),\\
+x_k^- &= x_{k-1}+d_k\sin\theta_k^-,\\
+y_k^- &= y_{k-1}+d_k\cos\theta_k^-.
+\end{align}
+State and control Jacobians propagate uncertainty through this prediction.
+Separate control-error covariances $\boldsymbol{\Sigma}_{u,k}$ were estimated for
+straight and turning motion in datasets~1--8, using a $1^\circ$ encoder-turn
+threshold to distinguish the two. Measurement covariances were also estimated
+from datasets~1--8.
+
+The \emph{position-only EKF} treats VLP as an absolute position observation
+$\mathbf{z}_k=[x_{\mathrm{vlp},k},y_{\mathrm{vlp},k}]^\top$ with observation
+matrix $\mathbf{H}=[1\ 0\ 0;\,0\ 1\ 0]$. It applies the standard Kalman
+correction and Joseph-form covariance update. The \emph{position-and-heading EKF}
+also uses heading derived from successive VLP positions when their separation is at least 0.02\,m;
+otherwise, it retains the position-only update. Its full empirical measurement
+covariance accounts for the correlation between position and heading within an
+update. Correlations between successive updates are not explicitly modeled.
+Angular innovations and corrected headings are wrapped to $[-\pi,\pi)$.
+
+The first 20 recorded cycles filled the LSTM input window before evaluation. To
+reduce the influence of startup encoder error, constant position and heading
+offsets, calculated from the Vive and encoder poses at the window's final sample
+(raw zero-based index~19), were applied retrospectively to the encoder history.
+The LSTM then made its own prediction from the aligned encoder and VLP features.
+The EKFs started at the same Vive pose with zero covariance, so their first
+reported state is the supplied pose. This known-reference comparison focuses on
+subsequent performance; Section~\ref{subsec:initialization_errors} examines VLP
+initialization separately. No closed-loop EKF trial was recorded.
+
+\subsubsection{Offline Comparison}
+\label{subsec:lstm_ekf_comparison}
+Table~\ref{tab:ekf_sensitivity} summarizes the results on the same 300 evaluation
+samples from dataset~10.
+
+\begin{table}[H]
+\centering
+\caption{Known-start offline comparison on 300 samples from dataset~10. Boldface
+identifies the smallest observed value in each column.\label{tab:ekf_sensitivity}}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{Position error (m)} & \multicolumn{2}{c}{Heading error ($^\circ$)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Median & $P_{90}$ & Median & $P_{90}$\\
+\midrule
+LSTM & \textbf{0.0178} & 0.0349 & 1.66 & 4.03\\
+Position-only EKF & 0.0244 & \textbf{0.0346} & \textbf{1.31} & 3.08\\
+Position + heading EKF & 0.0243 & 0.0354 & 1.44 & \textbf{2.90}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[!b]
+\centering
+\caption{Simulated open-loop robot-capture analysis using nine nominal live
+recordings. Recovery and residual columns are median [interquartile range] within
+each estimator's recovered subset. The 50 events in each class reuse trajectories and are
+not independent physical repetitions.\label{tab:stress_test}}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Scenario & Estimator & $N$ & Non-recovery & Recovery (steps) & Residual position (m) & Residual heading ($^\circ$) \\
+\midrule
+Translation & LSTM & 50 & 40\% & 3.0 [0.0, 8.0] & 0.0283 [0.0241, 0.0337] & 2.88 [1.96, 4.69] \\
+ & EKF & 50 & 16\% & 16.5 [4.8, 26.0] & 0.0409 [0.0372, 0.0444] & 2.59 [1.80, 3.87] \\
+Rotation & LSTM & 50 & 54\% & 14.0 [8.5, 18.0] & 0.0281 [0.0202, 0.0365] & 3.34 [2.46, 5.74] \\
+ & EKF & 50 & 14\% & 27.0 [20.0, 31.0] & 0.0408 [0.0374, 0.0438] & 2.93 [1.66, 3.64] \\
+Combined & LSTM & 50 & 42\% & 18.0 [14.0, 23.0] & 0.0268 [0.0205, 0.0311] & 4.51 [3.62, 6.56] \\
+ & EKF & 50 & 10\% & 26.0 [21.0, 29.0] & 0.0393 [0.0377, 0.0436] & 2.77 [1.72, 4.03] \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The LSTM has the lowest median position error, 6.6\,mm below the position-only
+EKF, while their position $P_{90}$ values differ by 0.3\,mm. The position-only EKF
+has lower median heading error. The position-and-heading EKF changes these
+summaries only slightly, with the lowest heading $P_{90}$ but a higher median.
+Thus, no estimator has the lowest error across all four metrics.
+
+\subsection{Simulated Robot Capture}
+\label{subsec:simulated_robot_capture}
+The nine nominal live recordings (three paths under each of LSTM, VLP, and encoder
+control) supplied a simulated, open-loop capture analysis. Each event joined a
+later portion of a recording to an earlier point in the same record. Ground truth
+and VLP observations jumped to the later pose, while encoder integration continued
+from its pre-splice state using the subsequent recorded motion increments. VLP
+heading and heading change were recomputed across the splice.
+Translation-only events used a 0.10--0.20\,m
+displacement and less than $15^\circ$ rotation; rotation-only events used less than
+0.05\,m displacement and $60$--$120^\circ$ rotation; combined events met both
+large-displacement and large-rotation ranges. Candidate selection used only these
+geometric quantities. Fifty events per class were distributed across all nine
+recordings, with selected event locations separated by at least 10 samples within
+each recording. The trained LSTM and position-only EKF were evaluated on the
+same events without retraining or retuning; the EKF formulation is defined in
+Section~\ref{sec:ekf_baselines}.
+
+Recovery was defined before evaluation as position error below 0.05\,m and heading
+error below $10^\circ$ for five consecutive steps within a 50-step horizon. Recovery
+time is the zero-based offset of the first of those five steps from the first
+post-splice sample. These are operational analysis thresholds, not safety
+tolerances. For recovered events, residual error is the median over up to 20
+samples beginning at that first step, truncated at the end of the 50-step horizon.
+Each estimator's summaries therefore describe its own recovered subset.
+
+
+
+Table~\ref{tab:stress_test} shows that the EKF recovered a larger fraction of
+events in all three classes. Conditional
+on each estimator's recovery, the LSTM had shorter median recovery times and
+lower residual position error, while the EKF had lower residual heading error.
+These conditional summaries concern different event subsets and should be read
+alongside the non-recovery fractions. The replays characterize estimator response
+on reused motion and VLP-noise records; they introduce no new controller response
+and cannot replace repeated physical trials.
+
+Future work could incorporate simulated capture events during LSTM training, for example by skipping or perturbing trajectory segments. Because such augmentation may trade nominal-condition accuracy for recovery performance, both effects would need to be evaluated.
+
+\subsection{Offline RSS-Feature Sensitivity}
+\label{subsec:source_gain_sensitivity}
+The RSS fingerprint comprises four carrier amplitudes (L1--L4), one per LED.
+At each navigation cycle, amplitudes extracted from three normalized captures were
+averaged to form the feature vector. Feature errors propagate through the
+fingerprint model to position, derived heading, and fusion. We examined persistent
+single-carrier biases and random fluctuations redrawn at every navigation sample.
+
+\subsubsection{Perturbation Protocol}
+For each systematic condition, one of the four carrier amplitudes was increased
+or decreased by 5, 10, or 20\% throughout the recording. Each carrier was tested
+separately while the other three remained unchanged.
+
+For the random conditions, all four amplitudes were perturbed independently:
+\begin{equation}
+\widetilde r_{k,j}=r_{k,j}\max(0.01,1+\epsilon_{k,j}),\qquad
+\epsilon_{k,j}\sim\mathcal{N}(0,\sigma^2),
+\end{equation}
+where $r_{k,j}$ is carrier $j$'s amplitude at navigation sample $k$. A fresh draw
+was made for every carrier at every sample, allowing an increase in one cycle
+and a decrease in the next. Here, a sample denotes a navigation cycle, not an
+individual ADC sample. Standard deviations of 2, 5, and 10\% were tested; these
+are not hard percentage bounds. Thirty separate noise sequences were evaluated
+at each noise level. The clipping bound keeps amplitudes positive.
+
+Perturbations followed waveform normalization and FFT extraction and preceded
+standardization and the saved fingerprint model. VLP position and heading
+features were recomputed for the unchanged LSTM. Encoder histories, known-start
+initialization, model weights, and ground truth were fixed. All conditions used
+the same 300 dataset~10 samples. Median and $P_{90}$ errors were computed for
+each noise sequence, then summarized by their medians across the 30 sequences.
+
+\subsubsection{Results and Interpretation}
+Responses depend on carrier and bias direction
+(Figure~\ref{fig:single_carrier_rss_sensitivity} and
+Table~\ref{tab:source_gain_sensitivity}). Reducing L2 by 20\% gave VLP/LSTM
+median position errors of 0.0688/0.0395\,m; increasing it by 20\% gave
+0.0279/0.0327\,m. In the latter case VLP improved from its baseline while LSTM
+error increased, showing that fusion does not guarantee lower error under a
+persistent feature bias.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/single_carrier_rss_sensitivity.pdf}
+\caption{Single-carrier feature sensitivity. Each panel changes only the named
+carrier by a fixed percentage throughout the recording; the other three remain
+unchanged. Zero change is the unperturbed baseline. All curves use the same
+300 dataset~10 samples.\label{fig:single_carrier_rss_sensitivity}}
+\end{figure}
+
+\begin{table}[!t]
+\centering
+\caption{RSS-feature sensitivity on 300 dataset~10 samples. The L2 examples
+illustrate opposite persistent biases; all carriers are shown in
+Figure~\ref{fig:single_carrier_rss_sensitivity}. Random entries are medians of
+30 sequence-level metrics at each noise level.\label{tab:source_gain_sensitivity}}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/reported_sensitivity_table.tex}
+\end{table}
+
+Random fluctuations increased position and heading errors
+(Figure~\ref{fig:random_rss_sensitivity}). At 2\% noise, median position error
+changed by less than 0.4\,mm for both methods. At 10\%, VLP position median/$P_{90}$
+errors were 0.0438/0.0801\,m, versus 0.0226/0.0439\,m for the LSTM. The LSTM
+remained more accurate in absolute terms at all three levels, but its median
+position error at 10\% increased by 26.5\% from its own baseline, compared with
+23.6\% for VLP. Fusion therefore retained an accuracy advantage while remaining
+sensitive to input noise.
+
+Fluctuating position errors also affect the displacement used to derive heading.
+At 10\% noise, median heading error rose from 7.43$^\circ$ to 14.68$^\circ$ for
+VLP and from 1.66$^\circ$ to 2.85$^\circ$ for the LSTM. The smaller fused errors
+are consistent with combining VLP history and unchanged encoder information.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/random_rss_sensitivity.pdf}
+\caption{Sensitivity to independent random carrier fluctuations, redrawn at every
+navigation sample. Solid and dashed VLP/LSTM curves give median and $P_{90}$
+errors, respectively. Each nonzero-noise point is the median of that metric across
+30 noise sequences; zero noise gives the unperturbed recording. In (a), VLP
+median and LSTM $P_{90}$ nearly coincide. Grey horizontal lines show median
+odometry error on the same samples for context.
+\label{fig:random_rss_sensitivity}}
+\end{figure}
+
+These extracted-feature tests reuse one trajectory; the noise sequences are not
+independent physical trials. Physical source changes can also alter waveform
+normalization and other extracted amplitudes. Controlled ambient-light, shot-noise,
+saturation, and near-carrier-interference tests require separate receiver
+experiments.

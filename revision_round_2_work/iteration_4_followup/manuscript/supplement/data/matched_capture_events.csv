@@ -1,0 +1,601 @@
+scenario,condition,method,event,run,pre_splice_index,source_index,at_50_mm,at_50_deg,inside_at_50,first_confirmation,confirmed
+Combined,Capture,Incremental LSTM,101,Hourglass / LSTM-controlled,217,265,24.94872702636117,1.9161837518152194,True,13,True
+Combined,Capture,Incremental LSTM,102,Hourglass / Odometry-controlled,42,130,14.582949551802413,0.5685900878400629,True,9,True
+Combined,Capture,Incremental LSTM,103,Hourglass / VLP-controlled,80,289,19.54637055620436,2.382123817625805,True,14,True
+Combined,Capture,Incremental LSTM,104,Random / LSTM-controlled,125,233,44.06950310902303,6.406723726079467,True,19,True
+Combined,Capture,Incremental LSTM,105,Random / Odometry-controlled,31,239,21.30825527077571,0.6333072502552878,True,23,True
+Combined,Capture,Incremental LSTM,106,Random / VLP-controlled,325,374,10.542913096501428,8.946520915733482,True,12,True
+Combined,Capture,Incremental LSTM,107,Square / LSTM-controlled,95,217,17.290314716460163,3.2873068719302196,True,19,True
+Combined,Capture,Incremental LSTM,108,Square / Odometry-controlled,55,78,20.484170031716086,3.3514260861520513,True,12,True
+Combined,Capture,Incremental LSTM,109,Square / VLP-controlled,67,118,49.87943807059892,0.06466469893685599,True,46,True
+Combined,Capture,Incremental LSTM,110,Hourglass / LSTM-controlled,84,300,17.486473711793632,3.2901392975537793,True,19,True
+Combined,Capture,Incremental LSTM,111,Hourglass / Odometry-controlled,121,145,19.537123328998785,1.2873121915955235,True,7,True
+Combined,Capture,Incremental LSTM,112,Hourglass / VLP-controlled,59,187,27.025168798186805,3.9642591179002906,True,10,True
+Combined,Capture,Incremental LSTM,113,Random / LSTM-controlled,37,153,5.275170100233301,12.134452068249644,False,12,True
+Combined,Capture,Incremental LSTM,114,Random / Odometry-controlled,151,320,26.482527266964198,0.61374291390417,True,9,True
+Combined,Capture,Incremental LSTM,115,Random / VLP-controlled,49,348,24.02737736901886,2.3580198941752246,True,15,True
+Combined,Capture,Incremental LSTM,116,Square / LSTM-controlled,137,295,6.998675661709552,1.6563947061612685,True,11,True
+Combined,Capture,Incremental LSTM,117,Square / Odometry-controlled,250,273,14.303466820135915,4.945345336397537,True,21,True
+Combined,Capture,Incremental LSTM,118,Square / VLP-controlled,175,279,20.6636287300898,0.46059975235249917,True,37,True
+Combined,Capture,Incremental LSTM,119,Hourglass / LSTM-controlled,152,343,19.596406569183777,0.7543289152618781,True,11,True
+Combined,Capture,Incremental LSTM,120,Hourglass / Odometry-controlled,210,329,21.62694468933696,0.9640399257693513,True,17,True
+Combined,Capture,Incremental LSTM,121,Hourglass / VLP-controlled,176,334,30.310833769480098,7.258260911958964,True,21,True
+Combined,Capture,Incremental LSTM,122,Random / LSTM-controlled,225,270,30.293342737089898,0.7551313663696844,True,7,True
+Combined,Capture,Incremental LSTM,123,Random / Odometry-controlled,258,344,28.6197490459628,9.104993910653253,True,11,True
+Combined,Capture,Incremental LSTM,124,Random / VLP-controlled,116,257,60.267496502057746,12.962636143002928,False,,False
+Combined,Capture,Incremental LSTM,125,Square / LSTM-controlled,85,239,30.933555888717034,4.59312145551555,True,11,True
+Combined,Capture,Incremental LSTM,126,Square / Odometry-controlled,169,192,29.614592250154196,5.897642710796292,True,8,True
+Combined,Capture,Incremental LSTM,127,Square / VLP-controlled,201,419,37.12770105160249,0.35160833821196685,True,45,True
+Combined,Capture,Incremental LSTM,128,Hourglass / LSTM-controlled,138,218,15.839227602939127,2.4273535229886245,True,9,True
+Combined,Capture,Incremental LSTM,129,Hourglass / Odometry-controlled,102,165,8.917271787890073,3.500790914956099,True,12,True
+Combined,Capture,Incremental LSTM,130,Hourglass / VLP-controlled,95,137,27.78510995634694,5.497647447427555,True,22,True
+Combined,Capture,Incremental LSTM,131,Random / LSTM-controlled,163,300,31.389539563225593,2.996808338452509,True,10,True
+Combined,Capture,Incremental LSTM,132,Random / Odometry-controlled,45,100,61.098836148408346,1.9350837006194594,False,25,True
+Combined,Capture,Incremental LSTM,133,Random / VLP-controlled,181,207,24.98703590606387,0.9408211393640001,True,10,True
+Combined,Capture,Incremental LSTM,134,Square / LSTM-controlled,186,270,5.376845310415486,0.6532543921638699,True,14,True
+Combined,Capture,Incremental LSTM,135,Square / Odometry-controlled,37,60,18.737458473055682,0.3045644163926339,True,10,True
+Combined,Capture,Incremental LSTM,136,Square / VLP-controlled,43,331,23.33207472649774,1.8284668312357306,True,11,True
+Combined,Capture,Incremental LSTM,137,Hourglass / LSTM-controlled,47,195,25.53673616638261,4.803809555107429,True,15,True
+Combined,Capture,Incremental LSTM,138,Hourglass / Odometry-controlled,176,200,23.334596994171296,2.233202455750869,True,10,True
+Combined,Capture,Incremental LSTM,139,Hourglass / VLP-controlled,49,89,18.384250875230197,8.409156258164943,True,11,True
+Combined,Capture,Incremental LSTM,140,Random / LSTM-controlled,100,141,20.213109049818847,8.176973974578507,True,13,True
+Combined,Capture,Incremental LSTM,141,Random / Odometry-controlled,61,357,19.401310526049652,4.11498415168214,True,15,True
+Combined,Capture,Incremental LSTM,142,Random / VLP-controlled,142,224,41.453698801159405,2.228360017703214,True,23,True
+Combined,Capture,Incremental LSTM,143,Square / LSTM-controlled,23,146,29.201731025339047,4.069929386783413,True,19,True
+Combined,Capture,Incremental LSTM,144,Square / Odometry-controlled,236,263,48.51581974713263,4.4847644697788,True,14,True
+Combined,Capture,Incremental LSTM,145,Square / VLP-controlled,89,150,72.5897706348479,7.1965293452385755,False,23,True
+Combined,Capture,Incremental LSTM,146,Hourglass / LSTM-controlled,98,230,30.374421422554924,2.637203552616641,True,18,True
+Combined,Capture,Incremental LSTM,147,Hourglass / Odometry-controlled,26,117,19.430190444401607,3.4007279196830003,True,12,True
+Combined,Capture,Incremental LSTM,148,Hourglass / VLP-controlled,135,235,19.712761500019166,9.001889980017738,True,33,True
+Combined,Capture,Incremental LSTM,149,Random / LSTM-controlled,87,109,7.523655719999265,10.08561530103693,False,8,True
+Combined,Capture,Incremental LSTM,150,Random / Odometry-controlled,112,334,8.717582551276758,2.541089570584055,True,18,True
+Combined,Capture,Spatial EKF,101,Hourglass / LSTM-controlled,217,265,14.806634616526464,0.1874219772907612,True,34,True
+Combined,Capture,Spatial EKF,102,Hourglass / Odometry-controlled,42,130,11.954848478576599,0.05754569554304448,True,32,True
+Combined,Capture,Spatial EKF,103,Hourglass / VLP-controlled,80,289,32.1568911366698,3.706020172660544,True,29,True
+Combined,Capture,Spatial EKF,104,Random / LSTM-controlled,125,233,27.757125903410095,1.3172188115874166,True,30,True
+Combined,Capture,Spatial EKF,105,Random / Odometry-controlled,31,239,11.21013445857351,1.118148006866295,True,36,True
+Combined,Capture,Spatial EKF,106,Random / VLP-controlled,325,374,19.92845962203087,6.664185530541381,True,36,True
+Combined,Capture,Spatial EKF,107,Square / LSTM-controlled,95,217,8.770921355560136,2.302465636438646,True,21,True
+Combined,Capture,Spatial EKF,108,Square / Odometry-controlled,55,78,1.0315408376931936,2.330142033812664,True,24,True
+Combined,Capture,Spatial EKF,109,Square / VLP-controlled,67,118,17.578771716257663,2.223856828945773,True,22,True
+Combined,Capture,Spatial EKF,110,Hourglass / LSTM-controlled,84,300,21.285037664892428,4.599850368231681,True,31,True
+Combined,Capture,Spatial EKF,111,Hourglass / Odometry-controlled,121,145,6.588919514389956,0.17942498831378223,True,26,True
+Combined,Capture,Spatial EKF,112,Hourglass / VLP-controlled,59,187,8.744728791454728,2.002184132347422,True,21,True
+Combined,Capture,Spatial EKF,113,Random / LSTM-controlled,37,153,16.77739082287834,1.169317327055064,True,26,True
+Combined,Capture,Spatial EKF,114,Random / Odometry-controlled,151,320,18.08667963873636,5.525191757768455,True,31,True
+Combined,Capture,Spatial EKF,115,Random / VLP-controlled,49,348,12.467008153113687,1.327855343565054,True,31,True
+Combined,Capture,Spatial EKF,116,Square / LSTM-controlled,137,295,25.13055603240075,1.4378094338544263,True,27,True
+Combined,Capture,Spatial EKF,117,Square / Odometry-controlled,250,273,13.7955285267811,2.0272281963502525,True,23,True
+Combined,Capture,Spatial EKF,118,Square / VLP-controlled,175,279,3.2554012352207007,0.4433345749306266,True,32,True
+Combined,Capture,Spatial EKF,119,Hourglass / LSTM-controlled,152,343,15.161490493425305,2.0800879722025267,True,28,True
+Combined,Capture,Spatial EKF,120,Hourglass / Odometry-controlled,210,329,12.897021258654798,0.3036586826699748,True,28,True
+Combined,Capture,Spatial EKF,121,Hourglass / VLP-controlled,176,334,18.859201222774704,0.2020057856659883,True,21,True
+Combined,Capture,Spatial EKF,122,Random / LSTM-controlled,225,270,21.48900558310079,1.2328139215786225,True,29,True
+Combined,Capture,Spatial EKF,123,Random / Odometry-controlled,258,344,1.2154000408369015,0.617826882093627,True,34,True
+Combined,Capture,Spatial EKF,124,Random / VLP-controlled,116,257,18.79545602923406,5.452985248320192,True,34,True
+Combined,Capture,Spatial EKF,125,Square / LSTM-controlled,85,239,17.07437055353608,0.19251898274902718,True,27,True
+Combined,Capture,Spatial EKF,126,Square / Odometry-controlled,169,192,16.24509147424996,4.026523787198679,True,27,True
+Combined,Capture,Spatial EKF,127,Square / VLP-controlled,201,419,33.42303067239605,1.7966439074330878,True,27,True
+Combined,Capture,Spatial EKF,128,Hourglass / LSTM-controlled,138,218,7.2601004657298125,0.632559680536749,True,28,True
+Combined,Capture,Spatial EKF,129,Hourglass / Odometry-controlled,102,165,17.531159699452445,1.1005245036355094,True,27,True
+Combined,Capture,Spatial EKF,130,Hourglass / VLP-controlled,95,137,26.477851275075867,5.238265676444964,True,28,True
+Combined,Capture,Spatial EKF,131,Random / LSTM-controlled,163,300,23.13006118043111,3.706568339704145,True,34,True
+Combined,Capture,Spatial EKF,132,Random / Odometry-controlled,45,100,23.73310177503595,1.325086205558438,True,33,True
+Combined,Capture,Spatial EKF,133,Random / VLP-controlled,181,207,19.327394088405867,6.2783707215038005,True,25,True
+Combined,Capture,Spatial EKF,134,Square / LSTM-controlled,186,270,12.949224506290097,0.8862675110194338,True,24,True
+Combined,Capture,Spatial EKF,135,Square / Odometry-controlled,37,60,13.108095309256898,1.441955031318064,True,27,True
+Combined,Capture,Spatial EKF,136,Square / VLP-controlled,43,331,50.39895371397018,4.4211845350860415,False,18,True
+Combined,Capture,Spatial EKF,137,Hourglass / LSTM-controlled,47,195,10.747350213538006,3.1167651546793476,True,25,True
+Combined,Capture,Spatial EKF,138,Hourglass / Odometry-controlled,176,200,13.897632252858184,1.2632948434940374,True,26,True
+Combined,Capture,Spatial EKF,139,Hourglass / VLP-controlled,49,89,27.42766898292945,0.7965469857102884,True,20,True
+Combined,Capture,Spatial EKF,140,Random / LSTM-controlled,100,141,15.373477396054309,0.9210992285534516,True,29,True
+Combined,Capture,Spatial EKF,141,Random / Odometry-controlled,61,357,13.219707695517142,2.9542229085281133,True,29,True
+Combined,Capture,Spatial EKF,142,Random / VLP-controlled,142,224,22.363402008977676,0.2962933500591815,True,30,True
+Combined,Capture,Spatial EKF,143,Square / LSTM-controlled,23,146,2.0664785252721756,1.61484625451379,True,22,True
+Combined,Capture,Spatial EKF,144,Square / Odometry-controlled,236,263,23.039739447862267,4.439081081904456,True,30,True
+Combined,Capture,Spatial EKF,145,Square / VLP-controlled,89,150,34.30029890067138,2.9883974638666895,True,29,True
+Combined,Capture,Spatial EKF,146,Hourglass / LSTM-controlled,98,230,13.776382058670617,0.6302863923301958,True,32,True
+Combined,Capture,Spatial EKF,147,Hourglass / Odometry-controlled,26,117,6.965570030249959,2.305198842240297,True,33,True
+Combined,Capture,Spatial EKF,148,Hourglass / VLP-controlled,135,235,46.13598802562698,9.36404011906536,True,25,True
+Combined,Capture,Spatial EKF,149,Random / LSTM-controlled,87,109,16.205371529536446,2.5499476717372334,True,32,True
+Combined,Capture,Spatial EKF,150,Random / Odometry-controlled,112,334,15.520040136287033,0.4164716148857101,True,32,True
+Combined,Nominal,Incremental LSTM,101,Hourglass / LSTM-controlled,217,265,24.94872702636117,1.9161837518152194,True,5,True
+Combined,Nominal,Incremental LSTM,102,Hourglass / Odometry-controlled,42,130,14.582949551802413,0.5685900878400629,True,5,True
+Combined,Nominal,Incremental LSTM,103,Hourglass / VLP-controlled,80,289,19.54637055620436,2.382123817625805,True,5,True
+Combined,Nominal,Incremental LSTM,104,Random / LSTM-controlled,125,233,44.06950310902303,6.406723726079467,True,11,True
+Combined,Nominal,Incremental LSTM,105,Random / Odometry-controlled,31,239,21.30825527077571,0.6333072502552878,True,5,True
+Combined,Nominal,Incremental LSTM,106,Random / VLP-controlled,325,374,10.542913096501428,8.946520915733482,True,5,True
+Combined,Nominal,Incremental LSTM,107,Square / LSTM-controlled,95,217,17.290314716460163,3.2873068719302196,True,6,True
+Combined,Nominal,Incremental LSTM,108,Square / Odometry-controlled,55,78,20.484170031716086,3.3514260861520513,True,5,True
+Combined,Nominal,Incremental LSTM,109,Square / VLP-controlled,67,118,49.87943807059892,0.06466469893685599,True,5,True
+Combined,Nominal,Incremental LSTM,110,Hourglass / LSTM-controlled,84,300,17.486473711793632,3.2901392975537793,True,9,True
+Combined,Nominal,Incremental LSTM,111,Hourglass / Odometry-controlled,121,145,19.537123328998785,1.2873121915955235,True,5,True
+Combined,Nominal,Incremental LSTM,112,Hourglass / VLP-controlled,59,187,27.025168798186805,3.9642591179002906,True,14,True
+Combined,Nominal,Incremental LSTM,113,Random / LSTM-controlled,37,153,5.275170100233301,12.134452068249644,False,11,True
+Combined,Nominal,Incremental LSTM,114,Random / Odometry-controlled,151,320,26.482527266964198,0.61374291390417,True,5,True
+Combined,Nominal,Incremental LSTM,115,Random / VLP-controlled,49,348,24.02737736901886,2.3580198941752246,True,15,True
+Combined,Nominal,Incremental LSTM,116,Square / LSTM-controlled,137,295,6.998675661709552,1.6563947061612685,True,5,True
+Combined,Nominal,Incremental LSTM,117,Square / Odometry-controlled,250,273,14.303466820135915,4.945345336397537,True,5,True
+Combined,Nominal,Incremental LSTM,118,Square / VLP-controlled,175,279,20.6636287300898,0.46059975235249917,True,37,True
+Combined,Nominal,Incremental LSTM,119,Hourglass / LSTM-controlled,152,343,19.596406569183777,0.7543289152618781,True,5,True
+Combined,Nominal,Incremental LSTM,120,Hourglass / Odometry-controlled,210,329,21.62694468933696,0.9640399257693513,True,5,True
+Combined,Nominal,Incremental LSTM,121,Hourglass / VLP-controlled,176,334,30.310833769480098,7.258260911958964,True,5,True
+Combined,Nominal,Incremental LSTM,122,Random / LSTM-controlled,225,270,30.293342737089898,0.7551313663696844,True,5,True
+Combined,Nominal,Incremental LSTM,123,Random / Odometry-controlled,258,344,28.6197490459628,9.104993910653253,True,8,True
+Combined,Nominal,Incremental LSTM,124,Random / VLP-controlled,116,257,60.267496502057746,12.962636143002928,False,18,True
+Combined,Nominal,Incremental LSTM,125,Square / LSTM-controlled,85,239,30.933555888717034,4.59312145551555,True,5,True
+Combined,Nominal,Incremental LSTM,126,Square / Odometry-controlled,169,192,29.614592250154196,5.897642710796292,True,5,True
+Combined,Nominal,Incremental LSTM,127,Square / VLP-controlled,201,419,37.12770105160249,0.35160833821196685,True,45,True
+Combined,Nominal,Incremental LSTM,128,Hourglass / LSTM-controlled,138,218,15.839227602939127,2.4273535229886245,True,5,True
+Combined,Nominal,Incremental LSTM,129,Hourglass / Odometry-controlled,102,165,8.917271787890073,3.500790914956099,True,5,True
+Combined,Nominal,Incremental LSTM,130,Hourglass / VLP-controlled,95,137,27.78510995634694,5.497647447427555,True,8,True
+Combined,Nominal,Incremental LSTM,131,Random / LSTM-controlled,163,300,31.389539563225593,2.996808338452509,True,10,True
+Combined,Nominal,Incremental LSTM,132,Random / Odometry-controlled,45,100,61.098836148408346,1.9350837006194594,False,5,True
+Combined,Nominal,Incremental LSTM,133,Random / VLP-controlled,181,207,24.98703590606387,0.9408211393640001,True,11,True
+Combined,Nominal,Incremental LSTM,134,Square / LSTM-controlled,186,270,5.376845310415486,0.6532543921638699,True,5,True
+Combined,Nominal,Incremental LSTM,135,Square / Odometry-controlled,37,60,18.737458473055682,0.3045644163926339,True,5,True
+Combined,Nominal,Incremental LSTM,136,Square / VLP-controlled,43,331,23.33207472649774,1.8284668312357306,True,14,True
+Combined,Nominal,Incremental LSTM,137,Hourglass / LSTM-controlled,47,195,25.53673616638261,4.803809555107429,True,5,True
+Combined,Nominal,Incremental LSTM,138,Hourglass / Odometry-controlled,176,200,23.334596994171296,2.233202455750869,True,5,True
+Combined,Nominal,Incremental LSTM,139,Hourglass / VLP-controlled,49,89,18.384250875230197,8.409156258164943,True,5,True
+Combined,Nominal,Incremental LSTM,140,Random / LSTM-controlled,100,141,20.213109049818847,8.176973974578507,True,6,True
+Combined,Nominal,Incremental LSTM,141,Random / Odometry-controlled,61,357,19.401310526049652,4.11498415168214,True,5,True
+Combined,Nominal,Incremental LSTM,142,Random / VLP-controlled,142,224,41.453698801159405,2.228360017703214,True,5,True
+Combined,Nominal,Incremental LSTM,143,Square / LSTM-controlled,23,146,29.201731025339047,4.069929386783413,True,5,True
+Combined,Nominal,Incremental LSTM,144,Square / Odometry-controlled,236,263,48.51581974713263,4.4847644697788,True,5,True
+Combined,Nominal,Incremental LSTM,145,Square / VLP-controlled,89,150,72.5897706348479,7.1965293452385755,False,14,True
+Combined,Nominal,Incremental LSTM,146,Hourglass / LSTM-controlled,98,230,30.374421422554924,2.637203552616641,True,5,True
+Combined,Nominal,Incremental LSTM,147,Hourglass / Odometry-controlled,26,117,19.430190444401607,3.4007279196830003,True,5,True
+Combined,Nominal,Incremental LSTM,148,Hourglass / VLP-controlled,135,235,19.712761500019166,9.001889980017738,True,33,True
+Combined,Nominal,Incremental LSTM,149,Random / LSTM-controlled,87,109,7.523655719999265,10.08561530103693,False,7,True
+Combined,Nominal,Incremental LSTM,150,Random / Odometry-controlled,112,334,8.717582551276758,2.541089570584055,True,5,True
+Combined,Nominal,Spatial EKF,101,Hourglass / LSTM-controlled,217,265,15.682116799811116,0.7927960905158525,True,5,True
+Combined,Nominal,Spatial EKF,102,Hourglass / Odometry-controlled,42,130,10.704885732619053,0.8189958901556504,True,5,True
+Combined,Nominal,Spatial EKF,103,Hourglass / VLP-controlled,80,289,31.29490432816131,3.4062126881213515,True,5,True
+Combined,Nominal,Spatial EKF,104,Random / LSTM-controlled,125,233,26.147908657919324,0.5611679707979823,True,5,True
+Combined,Nominal,Spatial EKF,105,Random / Odometry-controlled,31,239,9.793336751827004,2.5665835651159616,True,5,True
+Combined,Nominal,Spatial EKF,106,Random / VLP-controlled,325,374,19.748788350255545,6.30261251494978,True,5,True
+Combined,Nominal,Spatial EKF,107,Square / LSTM-controlled,95,217,8.722455577173331,2.356589310899555,True,5,True
+Combined,Nominal,Spatial EKF,108,Square / Odometry-controlled,55,78,1.2713011026882375,2.6752737784947485,True,5,True
+Combined,Nominal,Spatial EKF,109,Square / VLP-controlled,67,118,16.934636623460584,2.1142553898512246,True,5,True
+Combined,Nominal,Spatial EKF,110,Hourglass / LSTM-controlled,84,300,21.92276165188385,4.07750223344042,True,5,True
+Combined,Nominal,Spatial EKF,111,Hourglass / Odometry-controlled,121,145,8.217748137918932,0.6408405404510208,True,5,True
+Combined,Nominal,Spatial EKF,112,Hourglass / VLP-controlled,59,187,8.76353415125913,1.9603716345713915,True,5,True
+Combined,Nominal,Spatial EKF,113,Random / LSTM-controlled,37,153,18.181284390696447,0.4670654984889143,True,5,True
+Combined,Nominal,Spatial EKF,114,Random / Odometry-controlled,151,320,17.151650835150377,4.750867413224817,True,5,True
+Combined,Nominal,Spatial EKF,115,Random / VLP-controlled,49,348,12.506101039987795,1.7892477489468797,True,5,True
+Combined,Nominal,Spatial EKF,116,Square / LSTM-controlled,137,295,25.573451834679307,1.46308337378427,True,5,True
+Combined,Nominal,Spatial EKF,117,Square / Odometry-controlled,250,273,12.799120547074345,2.301143307555643,True,5,True
+Combined,Nominal,Spatial EKF,118,Square / VLP-controlled,175,279,3.0431682670332236,0.23269444799949976,True,5,True
+Combined,Nominal,Spatial EKF,119,Hourglass / LSTM-controlled,152,343,14.487817158526735,1.4054648610460652,True,5,True
+Combined,Nominal,Spatial EKF,120,Hourglass / Odometry-controlled,210,329,10.384276985210038,0.2217156934378383,True,5,True
+Combined,Nominal,Spatial EKF,121,Hourglass / VLP-controlled,176,334,18.99868097054306,0.35729132227670407,True,5,True
+Combined,Nominal,Spatial EKF,122,Random / LSTM-controlled,225,270,19.828805653050104,0.06254680270618945,True,5,True
+Combined,Nominal,Spatial EKF,123,Random / Odometry-controlled,258,344,3.0264426391063717,1.87085096512638,True,5,True
+Combined,Nominal,Spatial EKF,124,Random / VLP-controlled,116,257,18.200008493690984,4.722600838752739,True,5,True
+Combined,Nominal,Spatial EKF,125,Square / LSTM-controlled,85,239,17.727227434439218,0.49693202479977766,True,5,True
+Combined,Nominal,Spatial EKF,126,Square / Odometry-controlled,169,192,16.409694019490278,4.1938253831924435,True,5,True
+Combined,Nominal,Spatial EKF,127,Square / VLP-controlled,201,419,32.60422527035794,1.763897797024314,True,23,True
+Combined,Nominal,Spatial EKF,128,Hourglass / LSTM-controlled,138,218,7.765116138467291,0.18278696002573672,True,5,True
+Combined,Nominal,Spatial EKF,129,Hourglass / Odometry-controlled,102,165,16.86146626032332,0.732949516145922,True,5,True
+Combined,Nominal,Spatial EKF,130,Hourglass / VLP-controlled,95,137,26.728533889760897,5.203934638666083,True,5,True
+Combined,Nominal,Spatial EKF,131,Random / LSTM-controlled,163,300,25.05804757258986,4.491232576689103,True,5,True
+Combined,Nominal,Spatial EKF,132,Random / Odometry-controlled,45,100,23.644018161487306,0.7930051528148649,True,5,True
+Combined,Nominal,Spatial EKF,133,Random / VLP-controlled,181,207,18.995756600869647,6.004039691527012,True,5,True
+Combined,Nominal,Spatial EKF,134,Square / LSTM-controlled,186,270,12.467933615362048,1.0218721206633852,True,5,True
+Combined,Nominal,Spatial EKF,135,Square / Odometry-controlled,37,60,13.186609261994223,1.5944994971509818,True,5,True
+Combined,Nominal,Spatial EKF,136,Square / VLP-controlled,43,331,50.389448764881266,4.367892059974644,False,5,True
+Combined,Nominal,Spatial EKF,137,Hourglass / LSTM-controlled,47,195,10.978961469054607,2.6347043800538565,True,5,True
+Combined,Nominal,Spatial EKF,138,Hourglass / Odometry-controlled,176,200,13.832773236467906,1.9884027712643535,True,5,True
+Combined,Nominal,Spatial EKF,139,Hourglass / VLP-controlled,49,89,26.697476953147856,0.745745392484085,True,12,True
+Combined,Nominal,Spatial EKF,140,Random / LSTM-controlled,100,141,15.56390651382136,1.551082413380823,True,5,True
+Combined,Nominal,Spatial EKF,141,Random / Odometry-controlled,61,357,13.594743985009595,3.5534688587225447,True,5,True
+Combined,Nominal,Spatial EKF,142,Random / VLP-controlled,142,224,22.753875418210228,0.7853780679441241,True,5,True
+Combined,Nominal,Spatial EKF,143,Square / LSTM-controlled,23,146,1.7839454089612858,1.721451619992503,True,5,True
+Combined,Nominal,Spatial EKF,144,Square / Odometry-controlled,236,263,21.549618797647646,4.173953127996133,True,5,True
+Combined,Nominal,Spatial EKF,145,Square / VLP-controlled,89,150,33.75152515006346,3.162663571973934,True,13,True
+Combined,Nominal,Spatial EKF,146,Hourglass / LSTM-controlled,98,230,13.688338574663732,0.2467177094518357,True,5,True
+Combined,Nominal,Spatial EKF,147,Hourglass / Odometry-controlled,26,117,7.029989861158737,3.026876112871884,True,5,True
+Combined,Nominal,Spatial EKF,148,Hourglass / VLP-controlled,135,235,44.7188969079773,9.25721910516525,True,5,True
+Combined,Nominal,Spatial EKF,149,Random / LSTM-controlled,87,109,19.911713817435952,1.6286898976620259,True,5,True
+Combined,Nominal,Spatial EKF,150,Random / Odometry-controlled,112,334,15.586121803833096,0.25749161552153854,True,5,True
+Rotation only,Capture,Incremental LSTM,51,Hourglass / LSTM-controlled,139,231,22.22359755052634,0.03523675082745196,True,11,True
+Rotation only,Capture,Incremental LSTM,52,Hourglass / Odometry-controlled,163,254,23.428916471813558,2.5250725059197654,True,11,True
+Rotation only,Capture,Incremental LSTM,53,Hourglass / VLP-controlled,74,138,36.42962732028359,1.867023718867463,True,21,True
+Rotation only,Capture,Incremental LSTM,54,Random / LSTM-controlled,300,334,25.108824585856812,7.267383964875168,True,12,True
+Rotation only,Capture,Incremental LSTM,55,Random / Odometry-controlled,280,335,16.462429365291264,0.4969970652222384,True,17,True
+Rotation only,Capture,Incremental LSTM,56,Random / VLP-controlled,58,180,27.43553288112006,0.34535364976905264,True,7,True
+Rotation only,Capture,Incremental LSTM,57,Square / LSTM-controlled,118,321,3.016602981798014,0.47819272902643606,True,12,True
+Rotation only,Capture,Incremental LSTM,58,Square / Odometry-controlled,24,287,16.54806985301045,0.24623104361722858,True,15,True
+Rotation only,Capture,Incremental LSTM,59,Square / VLP-controlled,317,369,87.1780153316883,19.340100768455173,False,20,True
+Rotation only,Capture,Incremental LSTM,60,Hourglass / LSTM-controlled,97,217,23.82481556640006,0.7604133620216577,True,16,True
+Rotation only,Capture,Incremental LSTM,61,Hourglass / Odometry-controlled,266,329,21.62694468933696,0.9640399257693513,True,16,True
+Rotation only,Capture,Incremental LSTM,62,Hourglass / VLP-controlled,137,336,24.150645451859443,15.317685396183855,False,21,True
+Rotation only,Capture,Incremental LSTM,63,Random / LSTM-controlled,25,264,23.92424289310059,7.369474369714909,True,23,True
+Rotation only,Capture,Incremental LSTM,64,Random / Odometry-controlled,26,216,22.96967111777418,2.876998256549608,True,19,True
+Rotation only,Capture,Incremental LSTM,65,Random / VLP-controlled,73,353,23.174626582160787,2.5706064905351393,True,9,True
+Rotation only,Capture,Incremental LSTM,66,Square / LSTM-controlled,21,119,27.236104711817667,2.3985758224352516,True,20,True
+Rotation only,Capture,Incremental LSTM,67,Square / Odometry-controlled,84,311,41.169950231319284,0.06065748199718336,True,14,True
+Rotation only,Capture,Incremental LSTM,68,Square / VLP-controlled,55,347,64.05039278805967,17.523139232135122,False,17,True
+Rotation only,Capture,Incremental LSTM,69,Hourglass / LSTM-controlled,69,161,12.214605948141049,0.17701835960679846,True,11,True
+Rotation only,Capture,Incremental LSTM,70,Hourglass / Odometry-controlled,46,109,28.42196747839536,4.556514768112483,True,18,True
+Rotation only,Capture,Incremental LSTM,71,Hourglass / VLP-controlled,160,226,40.58277749017331,16.8541454108569,False,10,True
+Rotation only,Capture,Incremental LSTM,72,Random / LSTM-controlled,45,158,30.89152140075047,5.961582254449597,True,14,True
+Rotation only,Capture,Incremental LSTM,73,Random / Odometry-controlled,150,191,25.264846276600096,3.002276453143634,True,13,True
+Rotation only,Capture,Incremental LSTM,74,Random / VLP-controlled,188,364,12.705948839220403,8.939507439366952,True,8,True
+Rotation only,Capture,Incremental LSTM,75,Square / Odometry-controlled,103,163,21.647331623312734,0.5069798779707541,True,9,True
+Rotation only,Capture,Incremental LSTM,76,Square / VLP-controlled,143,312,24.976877572520724,1.396645348258886,True,9,True
+Rotation only,Capture,Incremental LSTM,77,Hourglass / LSTM-controlled,188,294,20.121045858835764,1.3699661685635807,True,12,True
+Rotation only,Capture,Incremental LSTM,78,Hourglass / Odometry-controlled,101,164,21.62920935113551,0.33821768568202076,True,15,True
+Rotation only,Capture,Incremental LSTM,79,Hourglass / VLP-controlled,97,190,51.578575671283986,16.717720318384842,False,18,True
+Rotation only,Capture,Incremental LSTM,80,Random / LSTM-controlled,168,297,18.86116748464383,0.45706527734136027,True,13,True
+Rotation only,Capture,Incremental LSTM,81,Random / Odometry-controlled,240,324,16.80794387040536,1.0826546448299508,True,10,True
+Rotation only,Capture,Incremental LSTM,82,Random / VLP-controlled,154,197,23.602127974702785,1.3841118846525693,True,8,True
+Rotation only,Capture,Incremental LSTM,83,Square / Odometry-controlled,115,175,19.19590094921889,1.9799983802238075,True,13,True
+Rotation only,Capture,Incremental LSTM,84,Square / VLP-controlled,70,301,38.02102818806557,0.6899656075334203,True,9,True
+Rotation only,Capture,Incremental LSTM,85,Hourglass / LSTM-controlled,160,266,22.716716820268733,2.4872567487193016,True,17,True
+Rotation only,Capture,Incremental LSTM,86,Hourglass / Odometry-controlled,211,288,15.951748589615255,2.425766776782038,True,17,True
+Rotation only,Capture,Incremental LSTM,87,Hourglass / VLP-controlled,179,316,14.104219345235466,4.824449578092698,True,20,True
+Rotation only,Capture,Incremental LSTM,88,Random / LSTM-controlled,152,196,83.17219275874491,2.135535976462294,False,23,True
+Rotation only,Capture,Incremental LSTM,89,Random / Odometry-controlled,96,155,47.98102317285818,12.570634530913628,False,9,True
+Rotation only,Capture,Incremental LSTM,90,Random / VLP-controlled,121,394,19.56097420728327,0.2624596805599128,True,12,True
+Rotation only,Capture,Incremental LSTM,91,Square / Odometry-controlled,36,299,29.535912517448736,4.416817793379583,True,19,True
+Rotation only,Capture,Incremental LSTM,92,Square / VLP-controlled,20,194,30.181444943738196,0.49929575182221836,True,13,True
+Rotation only,Capture,Incremental LSTM,93,Hourglass / LSTM-controlled,202,365,13.090183606172204,3.4485239041577302,True,17,True
+Rotation only,Capture,Incremental LSTM,94,Hourglass / Odometry-controlled,192,266,6.439890819281043,2.1253636763824635,True,14,True
+Rotation only,Capture,Incremental LSTM,95,Hourglass / VLP-controlled,20,43,18.82635867720961,6.869972852968453,True,14,True
+Rotation only,Capture,Incremental LSTM,96,Random / LSTM-controlled,187,236,28.386476615883776,0.33940356300035013,True,8,True
+Rotation only,Capture,Incremental LSTM,97,Random / Odometry-controlled,83,172,13.84217058317353,5.074152131748519,True,18,True
+Rotation only,Capture,Incremental LSTM,98,Random / VLP-controlled,39,208,48.11056636272395,4.873648914149454,True,12,True
+Rotation only,Capture,Incremental LSTM,99,Square / Odometry-controlled,160,244,35.41276354432071,3.538169729327697,True,15,True
+Rotation only,Capture,Incremental LSTM,100,Square / VLP-controlled,327,390,101.10727755683209,9.585594514045315,False,,False
+Rotation only,Capture,Spatial EKF,51,Hourglass / LSTM-controlled,139,231,8.768909016024296,0.8484571592012433,True,28,True
+Rotation only,Capture,Spatial EKF,52,Hourglass / Odometry-controlled,163,254,5.684898507922262,1.5796606672424167,True,32,True
+Rotation only,Capture,Spatial EKF,53,Hourglass / VLP-controlled,74,138,32.92566880524537,4.834391014253326,True,21,True
+Rotation only,Capture,Spatial EKF,54,Random / LSTM-controlled,300,334,6.156632547062965,3.559912224149149,True,29,True
+Rotation only,Capture,Spatial EKF,55,Random / Odometry-controlled,280,335,6.998212829417845,2.184993039441361,True,27,True
+Rotation only,Capture,Spatial EKF,56,Random / VLP-controlled,58,180,3.858217674603387,0.30284006314089557,True,35,True
+Rotation only,Capture,Spatial EKF,57,Square / LSTM-controlled,118,321,19.200905528020588,2.846328132582425,True,24,True
+Rotation only,Capture,Spatial EKF,58,Square / Odometry-controlled,24,287,13.16201823352839,0.4291154615408854,True,23,True
+Rotation only,Capture,Spatial EKF,59,Square / VLP-controlled,317,369,5.330611577375929,9.334897137428667,True,24,True
+Rotation only,Capture,Spatial EKF,60,Hourglass / LSTM-controlled,97,217,11.051871426388265,1.4336653235428418,True,27,True
+Rotation only,Capture,Spatial EKF,61,Hourglass / Odometry-controlled,266,329,12.645235178765105,0.36723205514992646,True,28,True
+Rotation only,Capture,Spatial EKF,62,Hourglass / VLP-controlled,137,336,22.715097836556193,1.923497398176687,True,21,True
+Rotation only,Capture,Spatial EKF,63,Random / LSTM-controlled,25,264,12.803390034017967,1.9257810108373117,True,29,True
+Rotation only,Capture,Spatial EKF,64,Random / Odometry-controlled,26,216,20.540841309348387,2.921175296714492,True,34,True
+Rotation only,Capture,Spatial EKF,65,Random / VLP-controlled,73,353,17.987193108441698,4.883431511110029,True,27,True
+Rotation only,Capture,Spatial EKF,66,Square / LSTM-controlled,21,119,14.969724529373304,0.07110744066460062,True,24,True
+Rotation only,Capture,Spatial EKF,67,Square / Odometry-controlled,84,311,8.91462014492534,0.18462909777335246,True,23,True
+Rotation only,Capture,Spatial EKF,68,Square / VLP-controlled,55,347,9.12279650731299,1.127832166940581,True,18,True
+Rotation only,Capture,Spatial EKF,69,Hourglass / LSTM-controlled,69,161,9.587143888838245,0.3087171763926687,True,29,True
+Rotation only,Capture,Spatial EKF,70,Hourglass / Odometry-controlled,46,109,38.45692122096406,4.035954863448623,True,28,True
+Rotation only,Capture,Spatial EKF,71,Hourglass / VLP-controlled,160,226,5.28293271044409,7.050686613743835,True,27,True
+Rotation only,Capture,Spatial EKF,72,Random / LSTM-controlled,45,158,17.095549405127475,2.0306150923629165,True,33,True
+Rotation only,Capture,Spatial EKF,73,Random / Odometry-controlled,150,191,12.359204076721138,0.5133670404597847,True,42,True
+Rotation only,Capture,Spatial EKF,74,Random / VLP-controlled,188,364,9.473653888055175,4.611474492582091,True,24,True
+Rotation only,Capture,Spatial EKF,75,Square / Odometry-controlled,103,163,17.54754048479662,0.19254461069374645,True,23,True
+Rotation only,Capture,Spatial EKF,76,Square / VLP-controlled,143,312,27.94368782133854,1.1799921906615276,True,23,True
+Rotation only,Capture,Spatial EKF,77,Hourglass / LSTM-controlled,188,294,24.286870620226708,2.560268863635793,True,22,True
+Rotation only,Capture,Spatial EKF,78,Hourglass / Odometry-controlled,101,164,16.078931023000475,1.3626648794875569,True,27,True
+Rotation only,Capture,Spatial EKF,79,Hourglass / VLP-controlled,97,190,14.459832989658594,1.1741689788845262,True,22,True
+Rotation only,Capture,Spatial EKF,80,Random / LSTM-controlled,168,297,9.928998030141697,3.1053747275034254,True,29,True
+Rotation only,Capture,Spatial EKF,81,Random / Odometry-controlled,240,324,14.849175608961366,1.3058026336117947,True,26,True
+Rotation only,Capture,Spatial EKF,82,Random / VLP-controlled,154,197,17.418339874548064,5.775901985706741,True,28,True
+Rotation only,Capture,Spatial EKF,83,Square / Odometry-controlled,115,175,16.22960897664708,0.23240867354669173,True,24,True
+Rotation only,Capture,Spatial EKF,84,Square / VLP-controlled,70,301,23.592727545412316,0.13989884665097996,True,21,True
+Rotation only,Capture,Spatial EKF,85,Hourglass / LSTM-controlled,160,266,15.750886799012823,0.4703063173321694,True,27,True
+Rotation only,Capture,Spatial EKF,86,Hourglass / Odometry-controlled,211,288,24.025332344040688,2.1391699411315406,True,31,True
+Rotation only,Capture,Spatial EKF,87,Hourglass / VLP-controlled,179,316,15.014700348790157,1.8295057205897662,True,23,True
+Rotation only,Capture,Spatial EKF,88,Random / LSTM-controlled,152,196,22.680376696973145,3.7304506081892743,True,32,True
+Rotation only,Capture,Spatial EKF,89,Random / Odometry-controlled,96,155,16.487521366071054,3.430144337853098,True,33,True
+Rotation only,Capture,Spatial EKF,90,Random / VLP-controlled,121,394,5.666184251499306,0.5504169640483192,True,35,True
+Rotation only,Capture,Spatial EKF,91,Square / Odometry-controlled,36,299,13.155642003782711,0.41247951306757114,True,27,True
+Rotation only,Capture,Spatial EKF,92,Square / VLP-controlled,20,194,25.723289560467734,0.719295726725898,True,25,True
+Rotation only,Capture,Spatial EKF,93,Hourglass / LSTM-controlled,202,365,15.958246360604194,0.47159649483463784,True,28,True
+Rotation only,Capture,Spatial EKF,94,Hourglass / Odometry-controlled,192,266,15.983960712624143,3.949312946288843,True,31,True
+Rotation only,Capture,Spatial EKF,95,Hourglass / VLP-controlled,20,43,59.96611888802761,10.653987731773842,False,22,True
+Rotation only,Capture,Spatial EKF,96,Random / LSTM-controlled,187,236,13.457049575232157,0.5459389134512189,True,28,True
+Rotation only,Capture,Spatial EKF,97,Random / Odometry-controlled,83,172,21.126743568343397,3.2155961011242797,True,33,True
+Rotation only,Capture,Spatial EKF,98,Random / VLP-controlled,39,208,15.236053534023261,5.522146711080121,True,24,True
+Rotation only,Capture,Spatial EKF,99,Square / Odometry-controlled,160,244,3.3914453316409765,2.9668808765035157,True,23,True
+Rotation only,Capture,Spatial EKF,100,Square / VLP-controlled,327,390,38.56544673005891,3.023269496497298,True,,False
+Rotation only,Nominal,Incremental LSTM,51,Hourglass / LSTM-controlled,139,231,22.22359755052634,0.03523675082745196,True,11,True
+Rotation only,Nominal,Incremental LSTM,52,Hourglass / Odometry-controlled,163,254,23.428916471813558,2.5250725059197654,True,5,True
+Rotation only,Nominal,Incremental LSTM,53,Hourglass / VLP-controlled,74,138,36.42962732028359,1.867023718867463,True,7,True
+Rotation only,Nominal,Incremental LSTM,54,Random / LSTM-controlled,300,334,25.108824585856812,7.267383964875168,True,5,True
+Rotation only,Nominal,Incremental LSTM,55,Random / Odometry-controlled,280,335,16.462429365291264,0.4969970652222384,True,5,True
+Rotation only,Nominal,Incremental LSTM,56,Random / VLP-controlled,58,180,27.43553288112006,0.34535364976905264,True,5,True
+Rotation only,Nominal,Incremental LSTM,57,Square / LSTM-controlled,118,321,3.016602981798014,0.47819272902643606,True,5,True
+Rotation only,Nominal,Incremental LSTM,58,Square / Odometry-controlled,24,287,16.54806985301045,0.24623104361722858,True,5,True
+Rotation only,Nominal,Incremental LSTM,59,Square / VLP-controlled,317,369,87.1780153316883,19.340100768455173,False,20,True
+Rotation only,Nominal,Incremental LSTM,60,Hourglass / LSTM-controlled,97,217,23.82481556640006,0.7604133620216577,True,5,True
+Rotation only,Nominal,Incremental LSTM,61,Hourglass / Odometry-controlled,266,329,21.62694468933696,0.9640399257693513,True,5,True
+Rotation only,Nominal,Incremental LSTM,62,Hourglass / VLP-controlled,137,336,24.150645451859443,15.317685396183855,False,5,True
+Rotation only,Nominal,Incremental LSTM,63,Random / LSTM-controlled,25,264,23.92424289310059,7.369474369714909,True,5,True
+Rotation only,Nominal,Incremental LSTM,64,Random / Odometry-controlled,26,216,22.96967111777418,2.876998256549608,True,5,True
+Rotation only,Nominal,Incremental LSTM,65,Random / VLP-controlled,73,353,23.174626582160787,2.5706064905351393,True,10,True
+Rotation only,Nominal,Incremental LSTM,66,Square / LSTM-controlled,21,119,27.236104711817667,2.3985758224352516,True,11,True
+Rotation only,Nominal,Incremental LSTM,67,Square / Odometry-controlled,84,311,41.169950231319284,0.06065748199718336,True,5,True
+Rotation only,Nominal,Incremental LSTM,68,Square / VLP-controlled,55,347,64.05039278805967,17.523139232135122,False,5,True
+Rotation only,Nominal,Incremental LSTM,69,Hourglass / LSTM-controlled,69,161,12.214605948141049,0.17701835960679846,True,5,True
+Rotation only,Nominal,Incremental LSTM,70,Hourglass / Odometry-controlled,46,109,28.42196747839536,4.556514768112483,True,5,True
+Rotation only,Nominal,Incremental LSTM,71,Hourglass / VLP-controlled,160,226,40.58277749017331,16.8541454108569,False,5,True
+Rotation only,Nominal,Incremental LSTM,72,Random / LSTM-controlled,45,158,30.89152140075047,5.961582254449597,True,6,True
+Rotation only,Nominal,Incremental LSTM,73,Random / Odometry-controlled,150,191,25.264846276600096,3.002276453143634,True,5,True
+Rotation only,Nominal,Incremental LSTM,74,Random / VLP-controlled,188,364,12.705948839220403,8.939507439366952,True,5,True
+Rotation only,Nominal,Incremental LSTM,75,Square / Odometry-controlled,103,163,21.647331623312734,0.5069798779707541,True,5,True
+Rotation only,Nominal,Incremental LSTM,76,Square / VLP-controlled,143,312,24.976877572520724,1.396645348258886,True,5,True
+Rotation only,Nominal,Incremental LSTM,77,Hourglass / LSTM-controlled,188,294,20.121045858835764,1.3699661685635807,True,5,True
+Rotation only,Nominal,Incremental LSTM,78,Hourglass / Odometry-controlled,101,164,21.62920935113551,0.33821768568202076,True,5,True
+Rotation only,Nominal,Incremental LSTM,79,Hourglass / VLP-controlled,97,190,51.578575671283986,16.717720318384842,False,11,True
+Rotation only,Nominal,Incremental LSTM,80,Random / LSTM-controlled,168,297,18.86116748464383,0.45706527734136027,True,5,True
+Rotation only,Nominal,Incremental LSTM,81,Random / Odometry-controlled,240,324,16.80794387040536,1.0826546448299508,True,5,True
+Rotation only,Nominal,Incremental LSTM,82,Random / VLP-controlled,154,197,23.602127974702785,1.3841118846525693,True,8,True
+Rotation only,Nominal,Incremental LSTM,83,Square / Odometry-controlled,115,175,19.19590094921889,1.9799983802238075,True,5,True
+Rotation only,Nominal,Incremental LSTM,84,Square / VLP-controlled,70,301,38.02102818806557,0.6899656075334203,True,15,True
+Rotation only,Nominal,Incremental LSTM,85,Hourglass / LSTM-controlled,160,266,22.716716820268733,2.4872567487193016,True,10,True
+Rotation only,Nominal,Incremental LSTM,86,Hourglass / Odometry-controlled,211,288,15.951748589615255,2.425766776782038,True,5,True
+Rotation only,Nominal,Incremental LSTM,87,Hourglass / VLP-controlled,179,316,14.104219345235466,4.824449578092698,True,5,True
+Rotation only,Nominal,Incremental LSTM,88,Random / LSTM-controlled,152,196,83.17219275874491,2.135535976462294,False,6,True
+Rotation only,Nominal,Incremental LSTM,89,Random / Odometry-controlled,96,155,47.98102317285818,12.570634530913628,False,10,True
+Rotation only,Nominal,Incremental LSTM,90,Random / VLP-controlled,121,394,19.56097420728327,0.2624596805599128,True,6,True
+Rotation only,Nominal,Incremental LSTM,91,Square / Odometry-controlled,36,299,29.535912517448736,4.416817793379583,True,5,True
+Rotation only,Nominal,Incremental LSTM,92,Square / VLP-controlled,20,194,30.181444943738196,0.49929575182221836,True,13,True
+Rotation only,Nominal,Incremental LSTM,93,Hourglass / LSTM-controlled,202,365,13.090183606172204,3.4485239041577302,True,5,True
+Rotation only,Nominal,Incremental LSTM,94,Hourglass / Odometry-controlled,192,266,6.439890819281043,2.1253636763824635,True,5,True
+Rotation only,Nominal,Incremental LSTM,95,Hourglass / VLP-controlled,20,43,18.82635867720961,6.869972852968453,True,5,True
+Rotation only,Nominal,Incremental LSTM,96,Random / LSTM-controlled,187,236,28.386476615883776,0.33940356300035013,True,8,True
+Rotation only,Nominal,Incremental LSTM,97,Random / Odometry-controlled,83,172,13.84217058317353,5.074152131748519,True,5,True
+Rotation only,Nominal,Incremental LSTM,98,Random / VLP-controlled,39,208,48.11056636272395,4.873648914149454,True,10,True
+Rotation only,Nominal,Incremental LSTM,99,Square / Odometry-controlled,160,244,35.41276354432071,3.538169729327697,True,5,True
+Rotation only,Nominal,Incremental LSTM,100,Square / VLP-controlled,327,390,101.10727755683209,9.585594514045315,False,,False
+Rotation only,Nominal,Spatial EKF,51,Hourglass / LSTM-controlled,139,231,8.140714426869431,1.4864006722581165,True,5,True
+Rotation only,Nominal,Spatial EKF,52,Hourglass / Odometry-controlled,163,254,3.4211936125533335,0.8220334509923722,True,5,True
+Rotation only,Nominal,Spatial EKF,53,Hourglass / VLP-controlled,74,138,33.1373293174912,4.85607143198145,True,5,True
+Rotation only,Nominal,Spatial EKF,54,Random / LSTM-controlled,300,334,4.525276246973729,4.212788168448867,True,5,True
+Rotation only,Nominal,Spatial EKF,55,Random / Odometry-controlled,280,335,6.413825218566807,2.6692461028294523,True,5,True
+Rotation only,Nominal,Spatial EKF,56,Random / VLP-controlled,58,180,5.945872956439673,0.7624520966085387,True,5,True
+Rotation only,Nominal,Spatial EKF,57,Square / LSTM-controlled,118,321,18.387726400084475,2.76822773891297,True,5,True
+Rotation only,Nominal,Spatial EKF,58,Square / Odometry-controlled,24,287,14.13918615409206,0.2886491303717595,True,5,True
+Rotation only,Nominal,Spatial EKF,59,Square / VLP-controlled,317,369,5.902665085413759,9.452088921928159,True,5,True
+Rotation only,Nominal,Spatial EKF,60,Hourglass / LSTM-controlled,97,217,9.825509335026602,0.42554675703615474,True,5,True
+Rotation only,Nominal,Spatial EKF,61,Hourglass / Odometry-controlled,266,329,10.384276985210038,0.2217156934378383,True,5,True
+Rotation only,Nominal,Spatial EKF,62,Hourglass / VLP-controlled,137,336,23.014877151624045,1.729820566776086,True,5,True
+Rotation only,Nominal,Spatial EKF,63,Random / LSTM-controlled,25,264,11.384278249680607,0.7894494699035312,True,5,True
+Rotation only,Nominal,Spatial EKF,64,Random / Odometry-controlled,26,216,20.248472597203442,2.1721464273414433,True,5,True
+Rotation only,Nominal,Spatial EKF,65,Random / VLP-controlled,73,353,15.449949766991136,4.666850356814829,True,5,True
+Rotation only,Nominal,Spatial EKF,66,Square / LSTM-controlled,21,119,15.554593950019564,0.39563634801845265,True,5,True
+Rotation only,Nominal,Spatial EKF,67,Square / Odometry-controlled,84,311,7.9708193754127326,0.10066184778538627,True,5,True
+Rotation only,Nominal,Spatial EKF,68,Square / VLP-controlled,55,347,8.988159771012409,1.0905784369675315,True,5,True
+Rotation only,Nominal,Spatial EKF,69,Hourglass / LSTM-controlled,69,161,7.845710423084405,0.3726307862853748,True,5,True
+Rotation only,Nominal,Spatial EKF,70,Hourglass / Odometry-controlled,46,109,35.65987716281879,3.3074461607129453,True,5,True
+Rotation only,Nominal,Spatial EKF,71,Hourglass / VLP-controlled,160,226,5.063195714388423,7.285624641293031,True,5,True
+Rotation only,Nominal,Spatial EKF,72,Random / LSTM-controlled,45,158,17.737366482509643,1.4542257051914138,True,5,True
+Rotation only,Nominal,Spatial EKF,73,Random / Odometry-controlled,150,191,10.811746520314708,2.3316213020237986,True,5,True
+Rotation only,Nominal,Spatial EKF,74,Random / VLP-controlled,188,364,8.544643731438532,4.119595854003791,True,5,True
+Rotation only,Nominal,Spatial EKF,75,Square / Odometry-controlled,103,163,16.502065631951204,0.011039903428934971,True,5,True
+Rotation only,Nominal,Spatial EKF,76,Square / VLP-controlled,143,312,28.772346229065004,1.1015384837288393,True,5,True
+Rotation only,Nominal,Spatial EKF,77,Hourglass / LSTM-controlled,188,294,23.906619148039564,2.928341172304795,True,5,True
+Rotation only,Nominal,Spatial EKF,78,Hourglass / Odometry-controlled,101,164,15.223544055681918,0.9692286723629409,True,5,True
+Rotation only,Nominal,Spatial EKF,79,Hourglass / VLP-controlled,97,190,14.110787825182683,1.0481851574957344,True,5,True
+Rotation only,Nominal,Spatial EKF,80,Random / LSTM-controlled,168,297,8.460324196988289,2.285773237884232,True,5,True
+Rotation only,Nominal,Spatial EKF,81,Random / Odometry-controlled,240,324,14.88800720041598,1.7976401178261383,True,5,True
+Rotation only,Nominal,Spatial EKF,82,Random / VLP-controlled,154,197,17.89426765197783,5.748386263817269,True,5,True
+Rotation only,Nominal,Spatial EKF,83,Square / Odometry-controlled,115,175,15.335096889860544,0.4319863877649972,True,5,True
+Rotation only,Nominal,Spatial EKF,84,Square / VLP-controlled,70,301,23.9823490866262,0.14243239923354348,True,5,True
+Rotation only,Nominal,Spatial EKF,85,Hourglass / LSTM-controlled,160,266,15.585919016487615,0.8664752492273513,True,5,True
+Rotation only,Nominal,Spatial EKF,86,Hourglass / Odometry-controlled,211,288,21.78210492205199,1.4058127913968559,True,5,True
+Rotation only,Nominal,Spatial EKF,87,Hourglass / VLP-controlled,179,316,15.340881026498055,1.973206720168757,True,5,True
+Rotation only,Nominal,Spatial EKF,88,Random / LSTM-controlled,152,196,22.471328076654533,4.653404366309893,True,5,True
+Rotation only,Nominal,Spatial EKF,89,Random / Odometry-controlled,96,155,16.124150561693057,2.7272825794803195,True,5,True
+Rotation only,Nominal,Spatial EKF,90,Random / VLP-controlled,121,394,5.827671681542027,0.029954772951191602,True,5,True
+Rotation only,Nominal,Spatial EKF,91,Square / Odometry-controlled,36,299,12.964645865200783,0.24656821981905133,True,5,True
+Rotation only,Nominal,Spatial EKF,92,Square / VLP-controlled,20,194,25.602560176923113,0.7965612511717779,True,5,True
+Rotation only,Nominal,Spatial EKF,93,Hourglass / LSTM-controlled,202,365,15.996860884794739,0.8309295547714394,True,5,True
+Rotation only,Nominal,Spatial EKF,94,Hourglass / Odometry-controlled,192,266,16.011004689474177,2.9934978754630728,True,5,True
+Rotation only,Nominal,Spatial EKF,95,Hourglass / VLP-controlled,20,43,60.75239507349114,10.714650296938071,False,5,True
+Rotation only,Nominal,Spatial EKF,96,Random / LSTM-controlled,187,236,13.404903504554646,0.21021806656744116,True,5,True
+Rotation only,Nominal,Spatial EKF,97,Random / Odometry-controlled,83,172,20.043122934205396,2.450153980270127,True,5,True
+Rotation only,Nominal,Spatial EKF,98,Random / VLP-controlled,39,208,14.667720327428398,5.078885153180789,True,5,True
+Rotation only,Nominal,Spatial EKF,99,Square / Odometry-controlled,160,244,4.195521738992898,3.1247615710376837,True,5,True
+Rotation only,Nominal,Spatial EKF,100,Square / VLP-controlled,327,390,37.27767669783532,2.5219605876246884,True,5,True
+Translation only,Capture,Incremental LSTM,1,Hourglass / LSTM-controlled,63,205,31.131224931877835,0.5560507420174738,True,13,True
+Translation only,Capture,Incremental LSTM,2,Hourglass / Odometry-controlled,184,255,19.20001074066804,1.9757675826208094,True,9,True
+Translation only,Capture,Incremental LSTM,3,Hourglass / VLP-controlled,73,185,8.675840176876074,3.4297518492184285,True,16,True
+Translation only,Capture,Incremental LSTM,4,Random / LSTM-controlled,108,330,16.584074384743694,6.826281561520323,True,9,True
+Translation only,Capture,Incremental LSTM,5,Random / Odometry-controlled,56,207,48.07777601368838,2.1611720744316165,True,11,True
+Translation only,Capture,Incremental LSTM,6,Random / VLP-controlled,39,237,57.88715280023134,7.593579360888421,False,38,True
+Translation only,Capture,Incremental LSTM,7,Square / LSTM-controlled,73,278,45.8187967482051,8.964136821617496,True,10,True
+Translation only,Capture,Incremental LSTM,8,Square / Odometry-controlled,221,259,9.56144708818914,4.130842708826476,True,12,True
+Translation only,Capture,Incremental LSTM,9,Square / VLP-controlled,71,119,33.869674598754074,3.2239755221327018,True,10,True
+Translation only,Capture,Incremental LSTM,10,Hourglass / LSTM-controlled,301,343,19.596406569183777,0.7543289152618781,True,9,True
+Translation only,Capture,Incremental LSTM,11,Hourglass / Odometry-controlled,121,164,21.62920935113551,0.33821768568202076,True,11,True
+Translation only,Capture,Incremental LSTM,12,Hourglass / VLP-controlled,153,300,49.54694124263092,1.970318653157198,True,10,True
+Translation only,Capture,Incremental LSTM,13,Random / LSTM-controlled,66,203,57.833761051230695,9.555392212105277,False,12,True
+Translation only,Capture,Incremental LSTM,14,Random / Odometry-controlled,30,267,17.47830757225628,1.9729058478766337,True,18,True
+Translation only,Capture,Incremental LSTM,15,Random / VLP-controlled,229,362,30.340701957436554,0.1262957267840958,True,11,True
+Translation only,Capture,Incremental LSTM,16,Square / LSTM-controlled,23,59,61.26065290799827,4.152603058724575,False,13,True
+Translation only,Capture,Incremental LSTM,17,Square / Odometry-controlled,62,88,40.15274600502217,2.2235668921946123,True,10,True
+Translation only,Capture,Incremental LSTM,18,Square / VLP-controlled,219,338,3.8481513763424653,2.246790820192629,True,7,True
+Translation only,Capture,Incremental LSTM,19,Hourglass / LSTM-controlled,81,179,24.49982710988638,7.464444669929707,True,21,True
+Translation only,Capture,Incremental LSTM,20,Hourglass / Odometry-controlled,229,312,14.120169929429766,3.0036876152829244,True,10,True
+Translation only,Capture,Incremental LSTM,21,Hourglass / VLP-controlled,38,145,40.203500973465516,2.389296103184185,True,17,True
+Translation only,Capture,Incremental LSTM,22,Random / LSTM-controlled,25,104,46.636111277359674,1.7836262201719926,True,12,True
+Translation only,Capture,Incremental LSTM,23,Random / Odometry-controlled,89,331,24.702024801146955,1.3704531287529258,True,7,True
+Translation only,Capture,Incremental LSTM,24,Random / VLP-controlled,291,391,36.68542387587457,7.310840906778243,True,11,True
+Translation only,Capture,Incremental LSTM,25,Square / LSTM-controlled,122,267,17.047005039773065,2.375126773836429,True,17,True
+Translation only,Capture,Incremental LSTM,26,Square / Odometry-controlled,142,168,43.00984606248062,2.5558864404041155,True,12,True
+Translation only,Capture,Incremental LSTM,27,Square / VLP-controlled,127,405,68.79879202795257,27.461835576321725,False,,False
+Translation only,Capture,Incremental LSTM,28,Hourglass / LSTM-controlled,31,255,38.10009610595896,8.969109946076005,True,10,True
+Translation only,Capture,Incremental LSTM,29,Hourglass / Odometry-controlled,261,328,10.090917222932331,0.06562473635290589,True,14,True
+Translation only,Capture,Incremental LSTM,30,Hourglass / VLP-controlled,179,276,57.641524980613745,11.716591768222568,False,16,True
+Translation only,Capture,Incremental LSTM,31,Random / LSTM-controlled,49,217,14.764345264533349,0.0859597628696485,True,11,True
+Translation only,Capture,Incremental LSTM,32,Random / Odometry-controlled,200,252,16.74890890698026,0.09355412883389042,True,10,True
+Translation only,Capture,Incremental LSTM,33,Random / VLP-controlled,97,171,36.780670862201404,0.1911344657337556,True,14,True
+Translation only,Capture,Incremental LSTM,34,Square / LSTM-controlled,188,236,27.912406519993656,6.92318800830523,True,7,True
+Translation only,Capture,Incremental LSTM,35,Square / Odometry-controlled,20,58,13.871230294818135,1.2587164545812457,True,14,True
+Translation only,Capture,Incremental LSTM,36,Square / VLP-controlled,161,363,94.69979936451467,21.31312727764224,False,26,True
+Translation only,Capture,Incremental LSTM,37,Hourglass / LSTM-controlled,106,134,6.792872163155197,1.7496474126602495,True,9,True
+Translation only,Capture,Incremental LSTM,38,Hourglass / Odometry-controlled,197,240,24.564094149404283,1.0083125156068748,True,11,True
+Translation only,Capture,Incremental LSTM,39,Hourglass / VLP-controlled,128,245,55.004422929695174,0.32460254555760204,False,23,True
+Translation only,Capture,Incremental LSTM,40,Random / LSTM-controlled,252,288,19.5351981273686,2.8396669488028228,True,13,True
+Translation only,Capture,Incremental LSTM,41,Random / Odometry-controlled,122,240,19.622855446216324,3.6560675677103314,True,22,True
+Translation only,Capture,Incremental LSTM,42,Random / VLP-controlled,23,409,19.623657009274186,5.417165126357234,True,9,True
+Translation only,Capture,Incremental LSTM,43,Square / LSTM-controlled,109,314,30.045674319531333,4.1890695316811914,True,19,True
+Translation only,Capture,Incremental LSTM,44,Square / Odometry-controlled,91,117,25.770104903350354,1.3104244551408528,True,8,True
+Translation only,Capture,Incremental LSTM,45,Square / VLP-controlled,253,393,69.16228796957883,13.359533082086955,False,,False
+Translation only,Capture,Incremental LSTM,46,Hourglass / LSTM-controlled,315,371,29.93651071704409,2.9010602621387376,True,8,True
+Translation only,Capture,Incremental LSTM,47,Hourglass / Odometry-controlled,49,148,32.549137434332316,4.133350258328073,True,8,True
+Translation only,Capture,Incremental LSTM,48,Hourglass / VLP-controlled,228,288,29.754376496976903,4.857647502716704,True,12,True
+Translation only,Capture,Incremental LSTM,49,Random / LSTM-controlled,285,308,35.88610124535498,3.0063334284018564,True,12,True
+Translation only,Capture,Incremental LSTM,50,Random / Odometry-controlled,217,295,46.61735384282719,2.593619666404118,True,8,True
+Translation only,Capture,Spatial EKF,1,Hourglass / LSTM-controlled,63,205,11.898885295400765,0.407807134351724,True,16,True
+Translation only,Capture,Spatial EKF,2,Hourglass / Odometry-controlled,184,255,6.824052998439797,0.5304690980629023,True,16,True
+Translation only,Capture,Spatial EKF,3,Hourglass / VLP-controlled,73,185,5.224261364568666,0.9674781301838108,True,13,True
+Translation only,Capture,Spatial EKF,4,Random / LSTM-controlled,108,330,11.438258439249188,2.83829331326481,True,21,True
+Translation only,Capture,Spatial EKF,5,Random / Odometry-controlled,56,207,24.364718464691563,0.34633271046897524,True,21,True
+Translation only,Capture,Spatial EKF,6,Random / VLP-controlled,39,237,22.65874765014467,2.5925592262902657,True,17,True
+Translation only,Capture,Spatial EKF,7,Square / LSTM-controlled,73,278,8.265334008394815,1.872677751605895,True,15,True
+Translation only,Capture,Spatial EKF,8,Square / Odometry-controlled,221,259,9.660071884193256,1.1840517199936547,True,14,True
+Translation only,Capture,Spatial EKF,9,Square / VLP-controlled,71,119,18.2957343027581,2.225535431716373,True,10,True
+Translation only,Capture,Spatial EKF,10,Hourglass / LSTM-controlled,301,343,14.048494028340837,1.2396507318889025,True,14,True
+Translation only,Capture,Spatial EKF,11,Hourglass / Odometry-controlled,121,164,15.42148031952348,0.8722863856141418,True,16,True
+Translation only,Capture,Spatial EKF,12,Hourglass / VLP-controlled,153,300,20.036588725709294,1.041078795729566,True,14,True
+Translation only,Capture,Spatial EKF,13,Random / LSTM-controlled,66,203,21.33609039994746,3.514935945766898,True,18,True
+Translation only,Capture,Spatial EKF,14,Random / Odometry-controlled,30,267,12.588465839504492,0.6025368457790198,True,21,True
+Translation only,Capture,Spatial EKF,15,Random / VLP-controlled,229,362,25.956114073005836,4.352199831123265,True,15,True
+Translation only,Capture,Spatial EKF,16,Square / LSTM-controlled,23,59,26.616187630162425,1.6720424433202719,True,19,True
+Translation only,Capture,Spatial EKF,17,Square / Odometry-controlled,62,88,14.84783849386828,3.2432306374855724,True,14,True
+Translation only,Capture,Spatial EKF,18,Square / VLP-controlled,219,338,9.471891586978293,0.5217614300517138,True,13,True
+Translation only,Capture,Spatial EKF,19,Hourglass / LSTM-controlled,81,179,13.732470541271153,4.108390093632419,True,16,True
+Translation only,Capture,Spatial EKF,20,Hourglass / Odometry-controlled,229,312,28.217412947233463,2.3104770292006083,True,17,True
+Translation only,Capture,Spatial EKF,21,Hourglass / VLP-controlled,38,145,17.240758681391075,0.23763374303735751,True,19,True
+Translation only,Capture,Spatial EKF,22,Random / LSTM-controlled,25,104,30.301834184613707,0.2957840011083371,True,20,True
+Translation only,Capture,Spatial EKF,23,Random / Odometry-controlled,89,331,13.246194713330281,3.6385570157802296,True,12,True
+Translation only,Capture,Spatial EKF,24,Random / VLP-controlled,291,391,10.896172429693964,0.09901601798684699,True,20,True
+Translation only,Capture,Spatial EKF,25,Square / LSTM-controlled,122,267,3.8926541555751744,3.7390155546665182,True,15,True
+Translation only,Capture,Spatial EKF,26,Square / Odometry-controlled,142,168,17.267152093872145,1.4199665367204661,True,14,True
+Translation only,Capture,Spatial EKF,27,Square / VLP-controlled,127,405,33.56021867811175,7.842232904834823,True,37,True
+Translation only,Capture,Spatial EKF,28,Hourglass / LSTM-controlled,31,255,7.684602441510692,3.0716537106470154,True,12,True
+Translation only,Capture,Spatial EKF,29,Hourglass / Odometry-controlled,261,328,11.595256982297492,0.7750304371583804,True,18,True
+Translation only,Capture,Spatial EKF,30,Hourglass / VLP-controlled,179,276,6.904293762352705,1.4868034836430466,True,13,True
+Translation only,Capture,Spatial EKF,31,Random / LSTM-controlled,49,217,6.106115201021258,2.6223981012819966,True,15,True
+Translation only,Capture,Spatial EKF,32,Random / Odometry-controlled,200,252,6.625522279465716,1.1372160528339135,True,14,True
+Translation only,Capture,Spatial EKF,33,Random / VLP-controlled,97,171,9.758480247636774,1.8829639877670779,True,21,True
+Translation only,Capture,Spatial EKF,34,Square / LSTM-controlled,188,236,25.84466903096664,0.563550621654534,True,19,True
+Translation only,Capture,Spatial EKF,35,Square / Odometry-controlled,20,58,15.54361740019194,0.5636985126608179,True,14,True
+Translation only,Capture,Spatial EKF,36,Square / VLP-controlled,161,363,10.850895466978207,16.649410918841323,False,24,True
+Translation only,Capture,Spatial EKF,37,Hourglass / LSTM-controlled,106,134,7.911362139994726,0.9713857047678363,True,13,True
+Translation only,Capture,Spatial EKF,38,Hourglass / Odometry-controlled,197,240,6.132679757663157,2.60379503194774,True,18,True
+Translation only,Capture,Spatial EKF,39,Hourglass / VLP-controlled,128,245,3.446760423753315,3.141872933758572,True,17,True
+Translation only,Capture,Spatial EKF,40,Random / LSTM-controlled,252,288,17.201014632813365,6.382611934981633,True,14,True
+Translation only,Capture,Spatial EKF,41,Random / Odometry-controlled,122,240,10.790363503574888,2.5029724137967473,True,16,True
+Translation only,Capture,Spatial EKF,42,Random / VLP-controlled,23,409,20.26186235269582,1.9502976573534383,True,20,True
+Translation only,Capture,Spatial EKF,43,Square / LSTM-controlled,109,314,17.57176552195101,2.313468069580162,True,15,True
+Translation only,Capture,Spatial EKF,44,Square / Odometry-controlled,91,117,20.445637037145175,0.6276863922251603,True,15,True
+Translation only,Capture,Spatial EKF,45,Square / VLP-controlled,253,393,21.22858810859732,0.6676652684958745,True,49,True
+Translation only,Capture,Spatial EKF,46,Hourglass / LSTM-controlled,315,371,19.982013357804483,2.523703803021415,True,14,True
+Translation only,Capture,Spatial EKF,47,Hourglass / Odometry-controlled,49,148,16.512362159567825,0.20977158529022452,True,11,True
+Translation only,Capture,Spatial EKF,48,Hourglass / VLP-controlled,228,288,29.944559114138208,5.744887445192605,True,12,True
+Translation only,Capture,Spatial EKF,49,Random / LSTM-controlled,285,308,25.176859091779026,2.800304763662461,True,19,True
+Translation only,Capture,Spatial EKF,50,Random / Odometry-controlled,217,295,17.376224533431586,1.6375229604673356,True,18,True
+Translation only,Nominal,Incremental LSTM,1,Hourglass / LSTM-controlled,63,205,31.131224931877835,0.5560507420174738,True,5,True
+Translation only,Nominal,Incremental LSTM,2,Hourglass / Odometry-controlled,184,255,19.20001074066804,1.9757675826208094,True,5,True
+Translation only,Nominal,Incremental LSTM,3,Hourglass / VLP-controlled,73,185,8.675840176876074,3.4297518492184285,True,5,True
+Translation only,Nominal,Incremental LSTM,4,Random / LSTM-controlled,108,330,16.584074384743694,6.826281561520323,True,5,True
+Translation only,Nominal,Incremental LSTM,5,Random / Odometry-controlled,56,207,48.07777601368838,2.1611720744316165,True,12,True
+Translation only,Nominal,Incremental LSTM,6,Random / VLP-controlled,39,237,57.88715280023134,7.593579360888421,False,10,True
+Translation only,Nominal,Incremental LSTM,7,Square / LSTM-controlled,73,278,45.8187967482051,8.964136821617496,True,5,True
+Translation only,Nominal,Incremental LSTM,8,Square / Odometry-controlled,221,259,9.56144708818914,4.130842708826476,True,5,True
+Translation only,Nominal,Incremental LSTM,9,Square / VLP-controlled,71,119,33.869674598754074,3.2239755221327018,True,5,True
+Translation only,Nominal,Incremental LSTM,10,Hourglass / LSTM-controlled,301,343,19.596406569183777,0.7543289152618781,True,5,True
+Translation only,Nominal,Incremental LSTM,11,Hourglass / Odometry-controlled,121,164,21.62920935113551,0.33821768568202076,True,5,True
+Translation only,Nominal,Incremental LSTM,12,Hourglass / VLP-controlled,153,300,49.54694124263092,1.970318653157198,True,5,True
+Translation only,Nominal,Incremental LSTM,13,Random / LSTM-controlled,66,203,57.833761051230695,9.555392212105277,False,5,True
+Translation only,Nominal,Incremental LSTM,14,Random / Odometry-controlled,30,267,17.47830757225628,1.9729058478766337,True,5,True
+Translation only,Nominal,Incremental LSTM,15,Random / VLP-controlled,229,362,30.340701957436554,0.1262957267840958,True,5,True
+Translation only,Nominal,Incremental LSTM,16,Square / LSTM-controlled,23,59,61.26065290799827,4.152603058724575,False,5,True
+Translation only,Nominal,Incremental LSTM,17,Square / Odometry-controlled,62,88,40.15274600502217,2.2235668921946123,True,5,True
+Translation only,Nominal,Incremental LSTM,18,Square / VLP-controlled,219,338,3.8481513763424653,2.246790820192629,True,7,True
+Translation only,Nominal,Incremental LSTM,19,Hourglass / LSTM-controlled,81,179,24.49982710988638,7.464444669929707,True,5,True
+Translation only,Nominal,Incremental LSTM,20,Hourglass / Odometry-controlled,229,312,14.120169929429766,3.0036876152829244,True,5,True
+Translation only,Nominal,Incremental LSTM,21,Hourglass / VLP-controlled,38,145,40.203500973465516,2.389296103184185,True,14,True
+Translation only,Nominal,Incremental LSTM,22,Random / LSTM-controlled,25,104,46.636111277359674,1.7836262201719926,True,12,True
+Translation only,Nominal,Incremental LSTM,23,Random / Odometry-controlled,89,331,24.702024801146955,1.3704531287529258,True,5,True
+Translation only,Nominal,Incremental LSTM,24,Random / VLP-controlled,291,391,36.68542387587457,7.310840906778243,True,9,True
+Translation only,Nominal,Incremental LSTM,25,Square / LSTM-controlled,122,267,17.047005039773065,2.375126773836429,True,5,True
+Translation only,Nominal,Incremental LSTM,26,Square / Odometry-controlled,142,168,43.00984606248062,2.5558864404041155,True,5,True
+Translation only,Nominal,Incremental LSTM,27,Square / VLP-controlled,127,405,68.79879202795257,27.461835576321725,False,,False
+Translation only,Nominal,Incremental LSTM,28,Hourglass / LSTM-controlled,31,255,38.10009610595896,8.969109946076005,True,5,True
+Translation only,Nominal,Incremental LSTM,29,Hourglass / Odometry-controlled,261,328,10.090917222932331,0.06562473635290589,True,5,True
+Translation only,Nominal,Incremental LSTM,30,Hourglass / VLP-controlled,179,276,57.641524980613745,11.716591768222568,False,16,True
+Translation only,Nominal,Incremental LSTM,31,Random / LSTM-controlled,49,217,14.764345264533349,0.0859597628696485,True,5,True
+Translation only,Nominal,Incremental LSTM,32,Random / Odometry-controlled,200,252,16.74890890698026,0.09355412883389042,True,9,True
+Translation only,Nominal,Incremental LSTM,33,Random / VLP-controlled,97,171,36.780670862201404,0.1911344657337556,True,14,True
+Translation only,Nominal,Incremental LSTM,34,Square / LSTM-controlled,188,236,27.912406519993656,6.92318800830523,True,5,True
+Translation only,Nominal,Incremental LSTM,35,Square / Odometry-controlled,20,58,13.871230294818135,1.2587164545812457,True,5,True
+Translation only,Nominal,Incremental LSTM,36,Square / VLP-controlled,161,363,94.69979936451467,21.31312727764224,False,26,True
+Translation only,Nominal,Incremental LSTM,37,Hourglass / LSTM-controlled,106,134,6.792872163155197,1.7496474126602495,True,5,True
+Translation only,Nominal,Incremental LSTM,38,Hourglass / Odometry-controlled,197,240,24.564094149404283,1.0083125156068748,True,5,True
+Translation only,Nominal,Incremental LSTM,39,Hourglass / VLP-controlled,128,245,55.004422929695174,0.32460254555760204,False,23,True
+Translation only,Nominal,Incremental LSTM,40,Random / LSTM-controlled,252,288,19.5351981273686,2.8396669488028228,True,5,True
+Translation only,Nominal,Incremental LSTM,41,Random / Odometry-controlled,122,240,19.622855446216324,3.6560675677103314,True,5,True
+Translation only,Nominal,Incremental LSTM,42,Random / VLP-controlled,23,409,19.623657009274186,5.417165126357234,True,5,True
+Translation only,Nominal,Incremental LSTM,43,Square / LSTM-controlled,109,314,30.045674319531333,4.1890695316811914,True,5,True
+Translation only,Nominal,Incremental LSTM,44,Square / Odometry-controlled,91,117,25.770104903350354,1.3104244551408528,True,5,True
+Translation only,Nominal,Incremental LSTM,45,Square / VLP-controlled,253,393,69.16228796957883,13.359533082086955,False,,False
+Translation only,Nominal,Incremental LSTM,46,Hourglass / LSTM-controlled,315,371,29.93651071704409,2.9010602621387376,True,5,True
+Translation only,Nominal,Incremental LSTM,47,Hourglass / Odometry-controlled,49,148,32.549137434332316,4.133350258328073,True,5,True
+Translation only,Nominal,Incremental LSTM,48,Hourglass / VLP-controlled,228,288,29.754376496976903,4.857647502716704,True,5,True
+Translation only,Nominal,Incremental LSTM,49,Random / LSTM-controlled,285,308,35.88610124535498,3.0063334284018564,True,5,True
+Translation only,Nominal,Incremental LSTM,50,Random / Odometry-controlled,217,295,46.61735384282719,2.593619666404118,True,5,True
+Translation only,Nominal,Spatial EKF,1,Hourglass / LSTM-controlled,63,205,11.899561519551051,0.4058716178160896,True,5,True
+Translation only,Nominal,Spatial EKF,2,Hourglass / Odometry-controlled,184,255,6.51727464873989,0.4515939904567738,True,5,True
+Translation only,Nominal,Spatial EKF,3,Hourglass / VLP-controlled,73,185,5.7673089836683324,0.8684895337739958,True,5,True
+Translation only,Nominal,Spatial EKF,4,Random / LSTM-controlled,108,330,10.094207265264135,3.1198827910236444,True,5,True
+Translation only,Nominal,Spatial EKF,5,Random / Odometry-controlled,56,207,23.017400122489377,0.3081687211118086,True,5,True
+Translation only,Nominal,Spatial EKF,6,Random / VLP-controlled,39,237,23.026606126259896,2.415986323514173,True,5,True
+Translation only,Nominal,Spatial EKF,7,Square / LSTM-controlled,73,278,8.6834529447111,1.9217706958050207,True,5,True
+Translation only,Nominal,Spatial EKF,8,Square / Odometry-controlled,221,259,9.423931299994381,1.1254200600486566,True,5,True
+Translation only,Nominal,Spatial EKF,9,Square / VLP-controlled,71,119,18.233188108592152,2.3031653800441028,True,5,True
+Translation only,Nominal,Spatial EKF,10,Hourglass / LSTM-controlled,301,343,14.487817158526735,1.4054648610460652,True,5,True
+Translation only,Nominal,Spatial EKF,11,Hourglass / Odometry-controlled,121,164,15.223544055681918,0.9692286723629409,True,5,True
+Translation only,Nominal,Spatial EKF,12,Hourglass / VLP-controlled,153,300,19.890646966888614,1.0556711616804106,True,5,True
+Translation only,Nominal,Spatial EKF,13,Random / LSTM-controlled,66,203,20.360770226406906,3.4978253645560797,True,5,True
+Translation only,Nominal,Spatial EKF,14,Random / Odometry-controlled,30,267,12.3968726070985,0.4395212847404425,True,5,True
+Translation only,Nominal,Spatial EKF,15,Random / VLP-controlled,229,362,25.326954013550907,4.4629234869115315,True,5,True
+Translation only,Nominal,Spatial EKF,16,Square / LSTM-controlled,23,59,26.199810433032447,1.6595498317776898,True,5,True
+Translation only,Nominal,Spatial EKF,17,Square / Odometry-controlled,62,88,15.107419499921285,3.2159066436782884,True,5,True
+Translation only,Nominal,Spatial EKF,18,Square / VLP-controlled,219,338,9.246367013798565,0.3967217648822184,True,5,True
+Translation only,Nominal,Spatial EKF,19,Hourglass / LSTM-controlled,81,179,13.718703531416514,4.1491677008194845,True,5,True
+Translation only,Nominal,Spatial EKF,20,Hourglass / Odometry-controlled,229,312,28.746197363844995,2.3671016855353493,True,5,True
+Translation only,Nominal,Spatial EKF,21,Hourglass / VLP-controlled,38,145,17.367091590593382,0.26346751919318967,True,5,True
+Translation only,Nominal,Spatial EKF,22,Random / LSTM-controlled,25,104,30.390464137132234,0.47085809347251195,True,5,True
+Translation only,Nominal,Spatial EKF,23,Random / Odometry-controlled,89,331,14.440902871943473,3.8847921398562457,True,5,True
+Translation only,Nominal,Spatial EKF,24,Random / VLP-controlled,291,391,11.519215544012129,0.012482965396960125,True,5,True
+Translation only,Nominal,Spatial EKF,25,Square / LSTM-controlled,122,267,4.068677813949865,3.7283204463943562,True,5,True
+Translation only,Nominal,Spatial EKF,26,Square / Odometry-controlled,142,168,17.481684564866786,1.342500282914441,True,5,True
+Translation only,Nominal,Spatial EKF,27,Square / VLP-controlled,127,405,32.86016911416886,7.92919473066133,True,5,True
+Translation only,Nominal,Spatial EKF,28,Hourglass / LSTM-controlled,31,255,8.185874303933852,2.8100404274436834,True,5,True
+Translation only,Nominal,Spatial EKF,29,Hourglass / Odometry-controlled,261,328,12.251925662432523,0.6883569417932539,True,5,True
+Translation only,Nominal,Spatial EKF,30,Hourglass / VLP-controlled,179,276,6.795717682105969,1.5304653444834735,True,5,True
+Translation only,Nominal,Spatial EKF,31,Random / LSTM-controlled,49,217,7.318278606434688,2.6649078481977533,True,5,True
+Translation only,Nominal,Spatial EKF,32,Random / Odometry-controlled,200,252,7.1689041218430924,1.1671291444522696,True,5,True
+Translation only,Nominal,Spatial EKF,33,Random / VLP-controlled,97,171,9.883018886226832,1.7477521843527453,True,5,True
+Translation only,Nominal,Spatial EKF,34,Square / LSTM-controlled,188,236,26.0373869810639,0.5009233115144974,True,5,True
+Translation only,Nominal,Spatial EKF,35,Square / Odometry-controlled,20,58,15.304083758395162,0.5170593830931476,True,5,True
+Translation only,Nominal,Spatial EKF,36,Square / VLP-controlled,161,363,10.245365485942282,16.68736639405978,False,5,True
+Translation only,Nominal,Spatial EKF,37,Hourglass / LSTM-controlled,106,134,7.651143010020893,0.9598826903129649,True,5,True
+Translation only,Nominal,Spatial EKF,38,Hourglass / Odometry-controlled,197,240,5.832609194099291,2.5841636486146284,True,5,True
+Translation only,Nominal,Spatial EKF,39,Hourglass / VLP-controlled,128,245,4.091373554113502,3.0852897021999968,True,5,True
+Translation only,Nominal,Spatial EKF,40,Random / LSTM-controlled,252,288,18.655703303963243,6.290336246185971,True,5,True
+Translation only,Nominal,Spatial EKF,41,Random / Odometry-controlled,122,240,10.631978531697195,2.5812957898849267,True,5,True
+Translation only,Nominal,Spatial EKF,42,Random / VLP-controlled,23,409,20.60936359037898,1.880453205029847,True,5,True
+Translation only,Nominal,Spatial EKF,43,Square / LSTM-controlled,109,314,17.7009522808986,2.391576385424503,True,5,True
+Translation only,Nominal,Spatial EKF,44,Square / Odometry-controlled,91,117,20.948684199704008,0.7553514353999644,True,5,True
+Translation only,Nominal,Spatial EKF,45,Square / VLP-controlled,253,393,22.528818156363247,0.7000886410428816,True,5,True
+Translation only,Nominal,Spatial EKF,46,Hourglass / LSTM-controlled,315,371,19.97508584001612,2.5668910345203306,True,5,True
+Translation only,Nominal,Spatial EKF,47,Hourglass / Odometry-controlled,49,148,16.581639542362986,0.3235139039079951,True,5,True
+Translation only,Nominal,Spatial EKF,48,Hourglass / VLP-controlled,228,288,29.78878730510268,5.663909153978632,True,5,True
+Translation only,Nominal,Spatial EKF,49,Random / LSTM-controlled,285,308,25.10694512397051,2.5504427746566476,True,5,True
+Translation only,Nominal,Spatial EKF,50,Random / Odometry-controlled,217,295,16.540465977720384,1.4543493349343481,True,5,True

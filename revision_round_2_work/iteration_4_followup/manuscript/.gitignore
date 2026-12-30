@@ -1,0 +1,6 @@
+/tmp/
+/build/clean/
+/build/response/
+/build/supplement/
+__pycache__/
+.DS_Store

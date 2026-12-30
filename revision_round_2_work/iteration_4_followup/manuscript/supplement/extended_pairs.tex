@@ -1,0 +1,71 @@
+\topline{S3\quad Extended replay of the nine trial recordings}
+\sub{Equal-weight means of recording summaries}
+We scored rows 21--319 (299 endpoints) of each recording against Vive.
+For each method we averaged the nine medians and the nine 90th percentiles
+($P_{90}$) separately. Position error is Euclidean distance and heading
+error is the absolute wrapped angle.
+
+\begin{center}\small
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Position (mm)} & \multicolumn{2}{c}{Heading ($^\circ$)}\\
+Method & Median & $P_{90}$ & Median & $P_{90}$\\\midrule
+Full LSTM & 29.17 & 49.83 & 3.39 & 8.31 \\
+Incremental LSTM & 27.48 & 53.28 & 3.18 & 9.36 \\
+No-course LSTM & 32.16 & 60.92 & 4.19 & 9.10 \\
+VLP-only LSTM & 31.25 & 60.35 & 7.07 & 19.10 \\
+\midrule
+Position EKF & 43.94 & 53.39 & 1.71 & 4.75 \\
+20-step solve & 44.18 & 55.30 & 1.67 & 4.94 \\
+Spatial EKF & 17.05 & 26.60 & 1.54 & 4.64 \\
+Spatial 20-step solve & 17.81 & 28.94 & 1.62 & 5.04 \\
+\midrule
+Heading EKF & 44.59 & 55.81 & 2.14 & 6.37 \\
+\midrule
+Deployed LSTM & 27.97 & 48.47 & 3.33 & 8.32 \\
+VLP & 50.12 & 84.58 & 9.39 & 23.10 \\
+Odometry & 99.39 & 185.06 & 30.07 & 50.70 \\
+\bottomrule
+\end{tabular*}
+\end{center}
+The first eight rows cover the variants evaluated on the Vive-guided folds.
+For replay we froze four separate 20-sample LSTM refits (seed 42,
+runs 1--8, stopping on run~9). Runs 1--8 also supplied the filter covariances and spatial map.
+We chose the spatial bandwidth by leaving out each fit run in turn.
+We retained the recorded controls and the assigned zero start.
+The heading EKF also observes course when consecutive VLP fixes are at least 20\,mm apart.
+The deployed LSTM retains its original weights and growing history
+(up to 25 samples). Replay did not change the fold selection.
+
+\sub{Paired differences in error}
+Each entry is the mean of nine within-recording differences (LSTM minus EKF)
+with a 95\% percentile interval. Negative values favor the LSTM.
+We drew nine whole recordings with replacement 10,000 times (seed 42),
+keeping the estimates paired. We computed differences before rounding.
+The intervals describe these recorded
+trajectories and do not measure controller repeatability.
+
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Difference in medians} & \multicolumn{2}{c}{Difference in $P_{90}$ values}\\
+LSTM & EKF & Mean & 95\% interval & Mean & 95\% interval\\
+\midrule\multicolumn{6}{@{}l}{\textit{Position (mm)}}\\
+Deployed & Position & $-15.97$ & $[-19.30, -12.57]$ & $-4.92$ & $[-10.49, 1.03]$ \\
+Deployed & Heading & $-16.62$ & $[-19.96, -13.30]$ & $-7.33$ & $[-12.10, -2.40]$ \\
+Deployed & Spatial & $10.92$ & $[7.80, 14.19]$ & $21.87$ & $[16.09, 27.88]$ \\
+\addlinespace[2pt]
+Incremental & Position & $-16.47$ & $[-20.17, -11.81]$ & $-0.11$ & $[-9.22, 10.21]$ \\
+Incremental & Heading & $-17.11$ & $[-21.18, -12.13]$ & $-2.52$ & $[-11.22, 7.59]$ \\
+Incremental & Spatial & $10.42$ & $[7.38, 14.40]$ & $26.69$ & $[18.11, 36.42]$ \\
+\midrule\multicolumn{6}{@{}l}{\textit{Heading ($^\circ$)}}\\
+Deployed & Position & $1.63$ & $[0.93, 2.56]$ & $3.57$ & $[1.81, 5.94]$ \\
+Deployed & Heading & $1.19$ & $[0.57, 1.94]$ & $1.94$ & $[-0.83, 4.23]$ \\
+Deployed & Spatial & $1.79$ & $[1.12, 2.70]$ & $3.68$ & $[1.71, 6.09]$ \\
+\addlinespace[2pt]
+Incremental & Position & $1.48$ & $[1.03, 1.96]$ & $4.62$ & $[2.88, 6.48]$ \\
+Incremental & Heading & $1.04$ & $[0.65, 1.60]$ & $2.99$ & $[2.04, 4.08]$ \\
+Incremental & Spatial & $1.64$ & $[1.15, 2.21]$ & $4.73$ & $[3.24, 6.28]$ \\
+\bottomrule
+\end{tabular*}
+\end{center}

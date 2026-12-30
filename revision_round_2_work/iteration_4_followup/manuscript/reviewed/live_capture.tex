@@ -1,0 +1,123 @@
+\section{Robot Capture and Initialization}
+
+
+\label{sec:captured_robot}
+This section examines LSTM-controlled navigation under unexpected displacement
+and sensitivity to errors in the starting pose. Section~\ref{subsec:simulated_robot_capture}
+complements the physical demonstrations with an offline comparison of LSTM and
+EKF responses to simulated captures.
+
+\subsection{Physical Capture Demonstrations}
+Physical capture experiments examined the estimator and controller response when
+the robot was displaced during live navigation without updating its internal pose
+history. Three interventions were applied:
+\begin{enumerate}
+    \item \textbf{Translation-only}: a lateral displacement of approximately 0.15\,m.
+    \item \textbf{Rotation-only}: an in-place rotation of about $90^{\circ}$ without translation.
+    \item \textbf{Combined}: both 0.15\,m translation and $90^{\circ}$ rotation.
+\end{enumerate}
+One LSTM-controlled run was completed per intervention ($n=1$ per type; three
+trials in total). These demonstrations show individual closed-loop responses,
+without establishing repeatability or a recovery-time distribution. Robust
+performance comparisons require repeated closed-loop trials and remain future
+work. Before each
+intervention, the robot followed a square trajectory and accumulated at least
+20 navigation steps of LSTM history.
+A smaller navigation square than in standard testing (see Figure~\ref{fig:operating_regions}) was adopted to provide sufficient recovery space, and the corner targets were adjusted to match the expected post-perturbation headings.
+\IEEEtriggercmd{\enlargethispage{-1\baselineskip}}
+
+\begin{figure*}[!t]
+    \centering
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_translate_errors.png}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_rotate_errors.png}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_translate_ang_rotate_errors.png}
+    \end{minipage}
+    \caption{Position and heading errors in the single-trial physical capture
+    demonstrations ($n=1$ per type): translation, rotation, and combined
+    perturbations (left to right). The vertical marker indicates the intervention.}
+    \label{fig:capture_errors}
+\end{figure*}
+
+\subsubsection{Translation-Only Perturbation}
+\label{sec:capture_translate}
+
+
+At the top-left corner, the robot was displaced diagonally by approximately
+0.15\,m without changing its heading. Position error rose immediately and then
+decreased, while heading error remained comparatively stable (Figure~\ref{fig:capture_errors}).
+Position and heading are separate model outputs, so the reported heading need not
+equal the direction between successive predicted positions.
+
+%\setlength{\textfloatsep}{6pt}
+
+
+\subsubsection{Rotation-Only Perturbation}
+\label{sec:capture_rotate}
+After an approximately $90^{\circ}$ rotation, heading error rose to about
+$80^{\circ}$ and position error increased before falling below 0.05\,m in this
+trial (Figure~\ref{fig:capture_errors}).
+
+
+
+%\begin{figure}[h]
+%    \centering
+%    \includegraphics[width=1\linewidth]{figures/live_navigation-capture_rotate_rnn.png}
+%    \caption{LSTM model trajectory during the 90° rotation capture event. Despite the sudden state mismatch, the LSTM shows realignment over time.}
+%    \label{fig:capture_rotate_lstm}
+%\end{figure}
+%
+%\begin{figure}[h]
+%    \centering
+%    \includegraphics[width=1\linewidth]{figures/live_navigation-capture_rotate_ekf.png}
+%    \caption{EKF model trajectory following a 90° rotation capture event. Without awareness of the rotation, the filter diverges rapidly and fails to reestablish alignment.}
+%    \label{fig:capture_rotate_ekf}
+%\end{figure}
+
+
+
+\subsubsection{Combined Translation and Rotation Perturbation}
+\label{sec:capture_translate_rotate}
+
+Under simultaneous 0.15\,m translation and $90^{\circ}$ rotation, heading error
+exceeded 60$^{\circ}$ and position error reached approximately 0.25\,m before
+decreasing over subsequent steps (Figure~\ref{fig:capture_errors}).
+
+\subsection{Initialization Errors}
+\label{subsec:initialization_errors}
+Navigation from a known starting location depends on how accurately its initial
+position and heading are specified. Error in that pose creates a mismatch similar
+to an unobserved displacement.
+Initial position error translates the integrated encoder trajectory, while initial
+heading error rotates subsequent integrated displacements. Both alter the absolute
+encoder history supplied to the LSTM, so later VLP observations need not produce
+immediate correction.
+
+We replayed the unchanged LSTM over 50 non-overlapping 70-sample segments from
+nine live recordings, some extending beyond the 300-sample evaluation intervals.
+Both replays start at the second of two VLP fixes, separated
+by at least 0.02\,m, using either the Vive pose or the VLP position and
+displacement-derived heading. The initial VLP heading change is zero because no
+previous heading is available. Each segment supplies 50 predictions starting with
+its first complete 20-sample window. Under VLP initialization, the median of segment-level median position errors increased from
+0.0243 to 0.0283\,m; the corresponding heading statistic increased from
+2.63$^\circ$ to 2.94$^\circ$. These paired replays do not represent independent
+physical restarts or new closed-loop responses.
+
+%\begin{figure}[h]
+%    \centering
+%    \includegraphics[width=1\linewidth]{figures/live_navigation-capture_translate_and_rotate_rnn.png}
+%    \caption{LSTM trajectory under combined rotation and translation.}
+%    \label{fig:capture_translate_rotate_lstm}
+%\end{figure}
+%
+%\begin{figure}[h]
+%    \centering
+%    \includegraphics[width=1\linewidth]{figures/live_navigation-capture_translate_and_rotate_ekf.png}
+%    \caption{EKF trajectory under combined perturbation. }
+%    \label{fig:capture_translate_rotate_ekf}
+%\end{figure}

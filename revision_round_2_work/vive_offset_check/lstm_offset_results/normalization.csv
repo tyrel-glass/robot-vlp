@@ -1,0 +1,19 @@
+run,missing_vlp_coordinates,max_normalized_difference
+1,0,5.9604645e-06
+2,0,5.9604645e-06
+3,0,5.9604645e-06
+4,0,5.9604645e-06
+5,0,5.841255e-06
+6,0,5.841255e-06
+7,0,5.9604645e-06
+8,0,5.9604645e-06
+9,0,5.841255e-06
+Square / LSTM-controlled,0,5.6028366e-06
+Square / VLP-controlled,0,5.6028366e-06
+Square / Odometry-controlled,0,5.5730343e-06
+Hourglass / LSTM-controlled,0,5.6028366e-06
+Hourglass / VLP-controlled,0,5.6028366e-06
+Hourglass / Odometry-controlled,0,5.722046e-06
+Random / LSTM-controlled,0,5.6028366e-06
+Random / VLP-controlled,0,5.5730343e-06
+Random / Odometry-controlled,0,5.5730343e-06

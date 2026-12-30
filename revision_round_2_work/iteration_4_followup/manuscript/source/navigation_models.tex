@@ -1,0 +1,138 @@
+\section{Single-Modality Navigation Models}
+\subsection{Encoder odometry}
+Odometry updates the robot pose in two stages. First, we add the
+turn $\Delta\theta_k$ to the previous heading. We then advance
+from the previous position by $d_k$ along the new heading to
+obtain $\mathbf p_k=(x_k,y_k)^\top$. With zero heading along $+y$, the
+forward direction is $\mathbf u(\theta)=(\sin\theta,\cos\theta)^\top$,
+so the update is
+\begin{align}
+\theta_k &= \operatorname{wrap}(\theta_{k-1}+\Delta\theta_k),\\
+\mathbf p_k &= \mathbf p_{k-1}+d_k\mathbf u(\theta_k).
+\end{align}
+We use metres for distance and radians for angles. For the
+Vive-guided runs, we converted encoder commands to distances and
+turns using the calibration in Section~\ref{sec:encoder-calibration}.
+In the closed-loop
+trials, we used the nominal step length and requested heading change.
+Each update builds on the previous pose, so errors can accumulate
+throughout a run.
+
+\subsection{Course from successive VLP fixes}
+With zero heading along $+y$, the course over ground is
+\begin{equation}
+c_k=\operatorname{atan2}(x_{{\rm vlp},k}-x_{{\rm vlp},k-1},
+                         y_{{\rm vlp},k}-y_{{\rm vlp},k-1}).
+\end{equation}
+For forward translation without lateral slip this approximates
+heading. It gives no orientation at rest or during pure rotation.
+
+This motion-derived heading depends on the displacement baseline. If two
+independent position fixes have isotropic per-axis standard deviation
+$\sigma_{xy}$ and are separated by displacement $d$, first-order propagation gives
+\begin{equation}
+\sigma_\theta \simeq
+\frac{\sqrt{2}\,\sigma_{xy}}{d},
+\end{equation}
+with $\sigma_\theta$ in radians.
+Table~\ref{tab:heading_baseline_neighbours} compares absolute heading errors from
+pairs of CNC validation locations in three separation bins around the
+approximately 0.11\,m navigation step. The median and $P_{90}$ decrease as the
+baseline increases.
+
+\begin{table}[!t]
+\centering
+\caption{VLP-derived heading error versus true separation between paired CNC
+validation locations.\label{tab:heading_baseline_neighbours}}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrr}
+\toprule
+Separation (m) & Median ($^\circ$) & $P_{90}$ ($^\circ$)\\
+\midrule
+0.05--0.10 & 7.43 & 22.81\\
+0.10--0.15 & 4.83 & 13.46\\
+0.15--0.20 & 3.57 & 9.99\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The estimate is therefore coarse at the navigation step length and becomes less
+reliable for shorter movements. Heading cannot be recovered from stationary VLP
+fixes. A deployed system would need to retain the last valid heading, propagate
+encoder rotation during in-place turns, or use an independent orientation sensor.
+
+\section{Learned Fusion}
+\subsection{Feature engineering and sequential windows}
+We chose an LSTM to learn how recent optical fixes and motion
+commands constrain pose without specifying a noise model for
+each sensor. The deployed network combines four
+VLP inputs with the commanded turn and the integrated encoder pose
+(Table~\ref{tab:targets_inputs}). The encoder pose carries the
+effects of motion before the start of each input window.
+At the start of each Vive-guided run, the first VLP fix provided
+a position. Computing the course required a second fix and computing
+the change in course required a third. For the deployed model, we
+therefore filled the missing course at row~0 and the missing course
+changes at rows~0 and~1 with zeros before normalization. Without
+a mask these entries were indistinguishable from genuine zeros.
+We wrapped course changes and heading errors to $[-\pi,\pi)$
+in replay and retained commanded turns at their recorded magnitudes.
+
+\begin{table}[!t]
+\caption{Inputs to the deployed LSTM. The distance estimate enters through the integrated pose.\label{tab:targets_inputs}}
+\centering\footnotesize
+\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Channels & Full model\\\midrule
+1--4 & VLP $x,y$, course and course change\\
+5 & Commanded turn\\
+6--8 & Integrated encoder heading, $x,y$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We generated overlapping windows of 25 samples by advancing one
+sample at a time within each Vive-guided run. During hyperparameter
+tuning, we used the last 5, 10, 15, 20 or 25 samples of each window
+to predict the pose at the same endpoint. We selected the final
+20 samples, giving a $20\times8$ input for training.
+
+\subsection{Output and training objective}
+A linear head estimates $(x,y)$ and a hyperbolic-tangent head
+estimates $(\hat s,\hat c)$, targeting $(\sin\theta,\cos\theta)$.
+We minimize the sum of the heads' mean squared errors with equal
+weight, decoding $\hat\theta=\operatorname{atan2}(\hat s,\hat c)$.
+These are point estimates without calibrated predictive uncertainty.
+
+\subsection{Hyperparameter tuning and final training}
+During hyperparameter tuning, we reserved the final 20\% of windows
+from Vive-guided runs~1--8 for internal validation. This split fell
+within run~7, so adjacent training and validation windows shared
+samples. We estimated normalization parameters from all eight runs
+before this split.
+
+We ran four successive random searches with Keras Tuner, using
+200 trials each for architecture, regularization and optimization
+and five for history length. Fixing each stage before the next
+can miss interactions, for example between depth and dropout. The selected network had two LSTM
+layers with 32 and 8 units. The first used recurrent dropout of
+0.025 followed by layer normalization. The second used dropout of
+0.01 and recurrent dropout of 0.05. We trained the final model on
+all eight runs using Nadam with a fixed learning rate of
+$3.37\times10^{-3}$ and a batch size of 32. We allowed up to
+500 epochs and restored the weights with the lowest loss on
+run~9 after 50 epochs without improvement. Training stopped
+at epoch 222. We held out run~10 for testing.
+
+\subsection{Performance on Vive-guided navigation}
+On held-out run~10, Vive guided the robot while we evaluated
+the trained LSTM on the recorded measurements. We aligned
+the encoder history to the Vive pose at the end of the first
+20-sample window (row~19) and scored 300 successive predictions.
+In the first and last 100 samples, median LSTM position errors
+were 18 and 19\,mm, compared with 35 and 34\,mm for VLP and
+42 and 87\,mm for odometry (Table~\ref{tab:all_path_performance_grid}).
+Median LSTM heading error remained below $2^\circ$ in both
+intervals. The live trials then tested whether these estimates
+could guide the robot.

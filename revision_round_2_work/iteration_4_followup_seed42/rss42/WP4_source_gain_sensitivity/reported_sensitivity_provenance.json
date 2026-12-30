@@ -1,0 +1,39 @@
+{
+  "random_seed": 42,
+  "previous_seed": 20260930,
+  "evaluation_rows_inclusive": [
+    19,
+    318
+  ],
+  "model_or_noise_generation_rerun": true,
+  "random_aggregation": "Median across 30 realization-level metrics at each sigma",
+  "odometry_reference": {
+    "scope": "Median only in the random-noise figure, over the same 300 samples and known-start alignment",
+    "position_median_m": 0.0607248305918721,
+    "heading_median_deg": 9.911145825929218,
+    "source": "WP1_ekf_comparison/held_out_metrics.csv",
+    "source_sha256": "5e09b486a88a326e2621ed00b455cd5066841d2c846215a789935467a7ab9e25"
+  },
+  "excluded_from_paper": "Common scaling of all four extracted features",
+  "source_sha256": {
+    "systematic_gain_results.csv": "24be284cb2b9bcd6824956a4b3d32f5ded0bb9fbf596d9d203d96a4016bfcc54",
+    "random_gain_summary.csv": "451c3c425dc5f545cad0ef3c99a1846bf4ed8e0ddbfebc1216e696c9ab05924f",
+    "random_gain_replicates.csv": "2a9a507f8a78f04a302ac8f9afd9ecbcf1584a0bd37dfdd3e9a4e7c2d13ffd81"
+  },
+  "script_sha256": {
+    "reviewer_revision_work_packages.py": "512e48312542689d1339031096cac9e52897e038d8546dc87a9cfff15eeb9c68",
+    "plot_rss_sensitivity.py": "b9caeb6fe867dfa5cc4eb0f3b5eaea90155cd2ee05df6e227b62fff740a5361d"
+  },
+  "systematic_max_abs_difference": {
+    "gain_factor": 0.0,
+    "samples": 0.0,
+    "position_median_m": 0.0,
+    "position_rmse_m": 0.0,
+    "position_p90_m": 0.0,
+    "position_max_m": 0.0,
+    "heading_median_deg": 0.0,
+    "heading_p90_deg": 0.0
+  },
+  "tensorflow": "2.16.2",
+  "numpy": "1.26.4"
+}

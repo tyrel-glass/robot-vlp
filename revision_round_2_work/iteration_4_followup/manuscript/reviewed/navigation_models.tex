@@ -1,0 +1,273 @@
+\section{Single-Modality Navigation Models}
+
+These models estimate the robot’s position and heading using only one sensing modality. Two methods are considered: encoder odometry (Enc. Odom.) and Visible Light Positioning (VLP).
+
+
+\subsection{Encoder Odometry}
+Encoder odometry integrates incremental motion updates from wheel encoders, starting from a known initial pose.
+
+The robot state vector at time step \(n\) is defined as:
+\begin{equation}
+\mathbf{x}_{\text{enc},n}
+= \begin{bmatrix}
+x_{\text{enc},n} \; y_{\text{enc},n} \; \theta_{\text{enc},n}
+\end{bmatrix}^{\!\top},
+\end{equation}
+where \(x_{\text{enc}, n}\) and \(y_{\text{enc}, n}\) represent the estimated position in the plane, and \(\theta_{\text{enc}, n}\) is the estimated heading angle.
+
+The initial state is set from a known starting pose:
+\[
+\mathbf{x}_{\text{enc},0}
+= \begin{bmatrix}
+x_{0} \; y_{0} \; \theta_{0}
+\end{bmatrix}^{\!\top}.
+\]
+At each time step \(k = 1, 2, \ldots, n\), incremental motion updates are computed from the wheel encoder measurements. The coordinate frame is defined with \(x\) increasing left-to-right, \(y\) increasing forward, and \(\theta = 0\) aligned with the positive \(y\)-axis:
+\begin{align}
+\Delta x_k &= d_k \sin\theta_{\text{enc}, k}, \\
+\Delta y_k &= d_k \cos\theta_{\text{enc}, k}, \\
+\theta_{\text{enc}, k} &= \theta_{\text{enc}, k-1} + \Delta\theta_k,
+\end{align}
+where \(d_k\) is the distance traveled and \(\Delta\theta_k\) is the heading change during the step.
+
+The position at time step \(n\) is obtained by integrating these displacements:
+\begin{align}
+x_{\text{enc}, n} &= x_0 + \sum_{k=1}^{n} d_k \sin\theta_{\text{enc}, k}, \\
+y_{\text{enc}, n} &= y_0 + \sum_{k=1}^{n} d_k \cos\theta_{\text{enc}, k},\\
+\theta_{\text{enc}, n} &= \theta_0 + \sum_{k=1}^{n} \Delta\theta_k.
+\end{align}
+The offline encoder history was aligned retrospectively with the Vive pose at the
+first evaluated sample (Section~\ref{sec:ekf_baselines}). For live trials, the
+robot was placed at the known reference pose $[0,0,0]^{\top}$, which initialized
+its navigation state; Vive provided
+evaluation ground truth. Section~\ref{subsec:initialization_errors} examines how
+initial pose error propagates through the encoder history and affects LSTM
+estimates.
+
+\subsection{VLP}
+VLP provides absolute position estimates. For the forward movements used here,
+the direction between successive estimates is used as the robot's heading.
+
+
+The robot state vector at time step \(n\) is defined as:
+\begin{equation}
+\mathbf{x}_{\text{vlp},n}
+= \begin{bmatrix}
+x_{\text{vlp},n} \; y_{\text{vlp},n} \; \theta_{\text{vlp},n}
+\end{bmatrix}^{\!\top}
+,
+\end{equation}
+where \(x_{\text{vlp}, n}\) and \(y_{\text{vlp}, n}\) are the VLP location estimates, and \(\theta_{\text{vlp}, n}\) is the heading angle, computed from the displacement between consecutive estimates:
+\begin{equation}
+\theta_{\text{vlp}, n} = \operatorname{atan2}\!\left(
+    x_{\text{vlp}, n} - x_{\text{vlp}, n-1},\,
+    y_{\text{vlp}, n} - y_{\text{vlp}, n-1}
+\right).
+\end{equation}
+
+This motion-derived heading depends on the displacement baseline. If two
+independent position fixes have isotropic per-axis standard deviation
+$\sigma_{xy}$ and are separated by displacement $d$, first-order propagation gives
+\begin{equation}
+\sigma_\theta \simeq
+\frac{\sqrt{2}\,\sigma_{xy}}{d},
+\end{equation}
+with $\sigma_\theta$ in radians.
+Table~\ref{tab:heading_baseline_neighbours} compares absolute heading errors from
+pairs of CNC validation locations in three separation bins around the
+approximately 0.11\,m navigation step. The median and $P_{90}$ decrease as the
+baseline increases.
+
+\begin{table}[H]
+\centering
+\caption{VLP-derived heading error versus true separation between paired CNC
+validation locations.\label{tab:heading_baseline_neighbours}}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrr}
+\toprule
+Separation (m) & Median ($^\circ$) & $P_{90}$ ($^\circ$)\\
+\midrule
+0.05--0.10 & 7.43 & 22.81\\
+0.10--0.15 & 4.83 & 13.46\\
+0.15--0.20 & 3.57 & 9.99\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The estimate is therefore coarse at the navigation step length and becomes less
+reliable for shorter movements. Heading cannot be recovered from stationary VLP
+fixes. A deployed system would need to retain the last valid heading, propagate
+encoder rotation during in-place turns, or use an independent orientation sensor.
+
+\section{LSTM Fusion Model}
+An LSTM was selected as a practical sequence model for combining VLP and encoder
+odometry. The sequential pose and heading-change features allow it to learn
+relationships associated with spatial fingerprint errors, accumulated odometry
+error, and uncertainty in VLP-derived heading. The objective was to evaluate
+fusion feasibility; comparison with a classical estimator is reported in
+Section~\ref{sec:ekf_baselines}.
+
+\subsection{Feature Engineering}
+The raw dataset (Table~\ref{tab:groundtruth_inputs}) was expanded into eight input
+features: encoder-derived position, heading, and heading change, together with VLP
+position, motion-derived heading, and heading change (Table~\ref{tab:targets_inputs}).
+Step length was omitted because the protocol used a fixed forward command.
+Adaptations for variable step lengths and continuous motion are discussed in
+Section~\ref{sec:conclusion}.
+
+\begin{table*}[!t]
+\caption{Expanded LSTM features from encoder odometry and VLP. Step length is omitted because the forward command was fixed.\label{tab:targets_inputs}}
+\centering
+\footnotesize
+\begin{tabular}{l|lll|cccc|cccc}
+\hline
+Point \# & \multicolumn{3}{c|}{Targets} & \multicolumn{4}{c|}{Encoder Input} & \multicolumn{4}{c}{VLP Input} \\
+\hline
+         & $\mathbf{x}$ & $\mathbf{y}$ & $\boldsymbol{\theta}$ & $\mathbf{x_e}$ & $\mathbf{y_e}$ & $\boldsymbol{\theta_e}$ & $\Delta\boldsymbol{\theta_e}$ & $\mathbf{x_{vlp}}$ & $\mathbf{y_{vlp}}$ & $\boldsymbol{\theta_{vlp}}$ & $\Delta\boldsymbol{\theta_{vlp}}$ \\
+\hline
+$1$      & $x_n$      & $y_n$      & $\theta_n$            & $x_{e,n}$      & $y_{e,n}$      & $\theta_{e,n}$         & $\Delta\theta_{e,n}$     & $x_{vlp,n}$      & $y_{vlp,n}$      & $\theta_{vlp,n}$         & $\Delta\theta_{vlp,n}$ \\
+$2$      & $x_{n-1}$  & $y_{n-1}$  & $\theta_{n-1}$        & $x_{e,n-1}$      & $y_{e,n-1}$      & $\theta_{e,n-1}$         & $\Delta\theta_{e,n-1}$     & $x_{vlp,n-1}$      & $y_{vlp,n-1}$      & $\theta_{vlp,n-1}$         & $\Delta\theta_{vlp,n-1}$ \\
+\hline
+$\vdots$ & \multicolumn{3}{c|}{$\vdots$}          & \multicolumn{4}{c|}{$\vdots$}         & \multicolumn{4}{c}{$\vdots$} \\
+\hline
+$n$      & $x_1$      & $y_1$      & $\theta_1$            & $x_{e,1}$      & $y_{e,1}$      & $\theta_{e,1}$         & $\Delta\theta_{e,1}$     & $x_{vlp,1}$      & $y_{vlp,1}$      & $\theta_{vlp,1}$         & $\Delta\theta_{vlp,1}$ \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Data Preparation and Sequential Windowing}
+Each LSTM input sample is:
+\begin{equation}
+\mathbf{X} \in \mathbb{R}^{T \times d},
+\end{equation}
+where \(T\) is the sequence length and \(d = 8\) is the number of synchronized features. The corresponding physical state is
+\begin{equation}
+\mathbf{y} = \begin{bmatrix} x \; y \; \theta \end{bmatrix}^{\!\top}.
+\end{equation}
+For network training, heading is encoded as
+\begin{equation}
+\begin{bmatrix}
+\sin(\theta) \; \cos(\theta)
+\end{bmatrix}^{\!\top}
+\end{equation}
+to ensure continuity across the wraparound at \(\pm \pi\), giving a four-component target \([x,y,\sin\theta,\cos\theta]^{\top}\).
+
+Sequences are generated using a sliding-window approach: from a time series \(\{\mathbf{x}_t\}_{t=1}^{N}\), overlapping windows of \(T = 25\) samples are extracted with stride 1:
+\begin{equation}
+\mathbf{X}^{(i)} = \left[ \mathbf{x}_i,\, \mathbf{x}_{i+1},\, \dots,\, \mathbf{x}_{i+24} \right].
+\end{equation}
+Each window predicts the state at its final sample. During hyperparameter tuning,
+only the most recent \(n\) steps were retained, with \(n\) ranging from 5 to 25;
+the final model used \(n = 20\). For the offline evaluation, 20-sample windows
+were formed directly from the recorded sequence, beginning at its first sample.
+
+The dataset was split into training (datasets~1--8), validation (dataset~9), and test (dataset~10), resulting in:
+\[
+\begin{aligned}
+X_{\text{train}} &\in \mathbb{R}^{(11958,\, 25,\, 8)}, \\
+X_{\text{valid}} &\in \mathbb{R}^{(658,\, 25,\, 8)}, \\
+X_{\text{test}} &\in \mathbb{R}^{(330,\, 25,\, 8)}.
+\end{aligned}
+\]
+Missing values are zero-filled, and all inputs are normalized by a \texttt{Normalization} layer whose statistics were adapted on the training data.
+
+\subsection{Output and Loss Function}
+The LSTM is a sequence-to-vector model with two output heads. A linear position
+head predicts \((x,y)\), and a \texttt{tanh} heading head estimates the sine and
+cosine components, denoted by \(\hat{s}\) and \(\hat{c}\). Accordingly,
+\[
+\mathbf{y}_{\text{pred}}
+= \begin{bmatrix}
+x_{\text{pred}} \; y_{\text{pred}} \; \hat{s} \; \hat{c}
+\end{bmatrix}^{\!\top},
+\]
+which is compared to the ground truth target
+\[
+\mathbf{y}_{\text{true}}
+= \begin{bmatrix}
+x_{\text{true}} \; y_{\text{true}} \; \sin(\theta_{\text{true}}) \; \cos(\theta_{\text{true}})
+\end{bmatrix}^{\!\top}.
+\]
+The total training loss is the sum of mean-squared errors from the two heads (equal weighting):
+\[
+\begin{aligned}
+\mathcal{L} &= \mathrm{MSE}\big([x,y]_{\text{pred}}, [x,y]_{\text{true}}\big) \\
+&\quad + \mathrm{MSE}\big([\hat{s},\hat{c}], [\sin\theta,\cos\theta]_{\text{true}}\big).
+\end{aligned}
+\]
+During evaluation, the heading is recovered as
+\begin{equation}
+\hat{\theta} = \operatorname{atan2}(\hat{s},\hat{c}).
+\end{equation}
+The average positional error is computed as
+\begin{equation}
+\epsilon_{\text{pos}}^{\text{LSTM}} = \frac{1}{N} \sum_{i=1}^{N} \sqrt{(x_{\text{pred}}^{(i)} - x_{\text{true}}^{(i)})^2 + (y_{\text{pred}}^{(i)} - y_{\text{true}}^{(i)})^2}.
+\end{equation}
+
+
+\subsection{Hyperparameter Tuning}
+Model selection used four sequential Keras Tuner \texttt{RandomSearch} stages,
+minimizing loss on internal validation splits of datasets~1--8:
+
+\paragraph{Neurons and Layers}
+Search over \(N \in [1,4]\) LSTM layers and \(U_i \in \{8, 16, 32, 64, 128\}\) units per layer.  
+Best: \(N = 2,\ U_0 = 32,\ U_1 = 8\).
+
+\paragraph{Regularization}
+Dropout and recurrent dropout \(\in \{0.0, 0.01, 0.025, 0.05\}\); optional batch and layer normalization.  
+Best:  
+\[
+\begin{aligned}
+&\text{Layer 1:}\ \text{dropout}=0.0,\ \text{recurrent}=0.025, \\
+&\text{layer norm}=\text{True}, \\
+&\text{Layer 2:}\ \text{dropout}=0.01,\ \text{recurrent}=0.05, \\
+&\text{no normalization}.
+\end{aligned}
+\]
+
+\paragraph{Optimization}
+Learning rate \(\eta \in [10^{-4}, 10^{-2}]\), schedulers (none, cosine, exponential), optimizers (Adam, RMSprop, SGD, Nadam).  
+Best: \(\eta \approx 3.37 \times 10^{-3}\), no scheduler, Nadam optimizer.
+
+\paragraph{Sequence Length}
+Effective sequence length \(L \in \{5, 10, 15, 20, 25\}\).  
+Best: \(L = 20\).
+
+The search comprised 605 completed trials: 200 each for architecture,
+regularization, and optimization, and five for sequence length. Fixing earlier
+choices kept the search tractable but could miss interactions between stages.
+The selected configuration is therefore the best found within this staged
+procedure; joint optimization and nested resampling could provide a more thorough
+search and assessment of selection uncertainty.
+
+\subsection{Final Model Summary}
+The final model was fitted to datasets~1--8, with dataset~9 used for validation and
+early stopping, and evaluated on dataset~10, which was excluded from LSTM training
+and validation. It is a two-layer LSTM with:
+\begin{itemize}
+    \item Input: \((20, 8)\) — last 20 steps of each 25-sample window,
+    \item LSTM~1: 32 units, recurrent dropout 0.025, layer normalization,
+    \item LSTM~2: 8 units, dropout 0.01, recurrent dropout 0.05, no normalization.
+\end{itemize}
+Outputs:
+\begin{itemize}
+    \item 2D position — dense, linear activation,
+    \item Heading \((\sin\theta, \cos\theta)\) — dense, \texttt{tanh} activation.
+\end{itemize}
+Trained with Nadam optimizer (\(\eta \approx 3.37 \times 10^{-3}\)), using equal-weight mean squared error loss for both outputs.
+
+The final CPU-only fit used a batch size of 32 and stopped after 222 epochs.
+Logged epoch durations sum to approximately 7.5\,min, and trial records indicate
+approximately 20 active hours for hyperparameter search. The retained records in
+datasets~1--8 represent approximately 20\,h of collection, about half in programmed
+pauses and communication. These reconstructed or protocol-derived estimates
+describe unoptimized workflows, not complete wall-clock measurements. Training-set
+size was not varied, so the minimum data volume needed to retain accuracy is unknown. Earlier
+room-scale fingerprint collection \cite{glassAutonomousFingerprintingLarge2021}
+shows that automated mapping can scale, but does not determine the data needed
+for fusion training. Fine-tuning and repeatable collection under regular LED
+layouts may reduce that requirement and warrant evaluation. Because the model
+predicts absolute coordinates, a materially different environment would require
+adaptation.
+

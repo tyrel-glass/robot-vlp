@@ -1,0 +1,87 @@
+\section{Navigation Data Collection and Encoder Calibration}
+\label{sec:Training}
+
+\subsection{Recording protocol}
+We collected ten Vive-guided runs to calibrate the encoders and
+develop the navigation models. We drew targets uniformly over
+$x\in[0.05,0.70]$\,m and $y\in[0.05,0.85]$\,m, with at least
+0.10\,m between successive targets. Before each step, the controller
+used the Vive position and heading to calculate the bearing correction.
+We set the turn threshold to $20^\circ$ and the target tolerance to
+0.07\,m (Fig.~\ref{fig:navigation_demonstration}).
+
+Each row corresponds to one forward step and includes any preceding
+turn command. The runs contained 354--1,757 rows each, for a total of
+13,186. We number runs from 1 and rows from 0. The first Vive pose in
+each run initialized odometry, leaving 13,176 transitions between
+successive poses. After each step we averaged three VLP readings,
+except at row~508 of run~3, row~1030 of run~4 and row~1215 of run~6,
+where only two readings were available.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{figures/methodology-robot_nav_points_exa.png}
+    \caption{The robot turns and takes fixed-length steps toward each target during the Vive-guided runs. Dashed circles indicate the target tolerance.}
+    \label{fig:navigation_demonstration}
+\end{figure}
+
+
+\subsection{Encoder calibration}\label{sec:encoder-calibration}
+
+
+\subsubsection{Step calibration}
+Based on the initial calibration, we requested a nominal 445 encoder
+counts per forward step. We measured the displacement between
+successive Vive positions in runs~1--9. We retained 12,732 of 12,823
+displacements after removing values more than three interquartile
+ranges below the first quartile or above the third quartile.
+The mean was 111.763566\,mm (sample standard deviation 1.404\,mm).
+Dividing 445 by the mean distance in centimetres gave 39.8162 counts/cm.
+
+\subsubsection{Turn calibration}
+Using Vive-guided runs~1--9, we fitted separate linear models for
+clockwise and anticlockwise turns. For each direction, we first
+regressed the change in Vive heading on the signed encoder count.
+We computed the standard deviation $\sigma$ of the residuals for
+that direction, removed observations with absolute residuals of
+$2\sigma$ or more and fitted a second line to the remaining data.
+The clockwise fit
+(positive counts) had a slope of 0.18951681 degrees/count and an
+intercept of $1.00878798^\circ$. The anticlockwise fit (negative
+counts) gave 0.18816057 degrees/count and $-0.82087375^\circ$.
+
+\subsection{Raw observations and split}
+Table~\ref{tab:groundtruth_inputs} shows how we used the observations
+from each step. We integrated the commanded turn and step distance
+to estimate the robot pose and converted the four photodiode
+amplitudes into a VLP position fix. The Vive pose at the end of
+the step provided the training target and the reference for scoring.
+Figure~\ref{fig:data_overview} shows which Vive-guided runs we used
+for training, early stopping and testing before the closed-loop trials.
+
+\begin{table}[!t]
+\caption{Observations and commands for step $k$.}
+\label{tab:groundtruth_inputs}
+\centering\footnotesize
+\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+Source & Quantity and role\\\midrule
+Motion & Nominal distance $d_k$ and commanded turn $\Delta\theta_k$ for propagation\\
+Photodiode & Fix $\mathbf z_k=(x_{\rm vlp},y_{\rm vlp})^\top$ from four averaged amplitudes\\
+Vive & Reference axle pose $(x,y,\theta)$ for training and scoring\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\setlength{\fboxsep}{5pt}
+\newcommand{\splitrow}[2]{\colorbox{abstractbg}{\parbox{.29\linewidth}{\centering\bfseries #1}}\enspace$\rightarrow$\enspace\parbox{.56\linewidth}{#2}\par\smallskip}
+\small\sffamily
+\splitrow{Runs 1--8}{Fit LSTM weights and normalization}
+\splitrow{Run 9}{Select the stopping epoch}
+\splitrow{Run 10}{Test the trained LSTM}
+\splitrow{Closed-loop trials}{Follow three paths with each of the three navigation models}
+\caption{Use of the ten Vive-guided runs for LSTM development and testing, followed by the closed-loop trials.}
+\label{fig:data_overview}
+\end{figure}

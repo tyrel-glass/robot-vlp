@@ -1,0 +1,32 @@
+{
+  "job": "42_7_full",
+  "seed": 42,
+  "fold": 7,
+  "variant": "full",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+  ],
+  "stop_run": 8,
+  "train_n": 10102,
+  "valid_n": 1736,
+  "started": 1798622805.0813591,
+  "epoch": 271,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798623628.036791,
+  "best_epoch": 221,
+  "best_val_loss": 0.0022335401736199856,
+  "val_loss": 0.0026193270459771156,
+  "restored_loss": 0.0022335401736199856,
+  "elapsed": 822.9553987979889,
+  "model": "folds/42/models/loro_b32_e500_fold_07_full.keras",
+  "history": "folds/42/results/loro_b32_e500_fold_07_full_history.csv",
+  "results": "folds/42/results/loro_b32_e500_fold_07_full_trace.csv"
+}

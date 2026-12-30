@@ -1,0 +1,295 @@
+\section{Navigation Performance}
+The models were evaluated on recorded data and in live trials in which their
+estimates controlled the robot. Datasets~1--8 supplied LSTM training, encoder
+calibration, and EKF covariance estimation; dataset~9 supplied LSTM validation and
+early stopping. Dataset~10 was used for offline evaluation, with 300 predictions
+from the 20-sample input window
+(raw zero-based indices 19--318). Section~\ref{sec:ekf_baselines} reports the EKF
+comparison.
+The saved VLP fingerprint model was used without navigation-specific tuning.
+
+Live runs varied in length; each method controlled a separate run per path. The
+comparison uses 300 samples per run, beginning after LSTM startup where applicable.
+Initialization replays use the longer recordings (Section~\ref{subsec:initialization_errors}).
+The square path used four repeated targets
+forming a loop; the hourglass path reordered those targets to alternate clockwise
+and counterclockwise turns. Random-path targets followed the training-data
+sampling procedure, with a minimum spacing of 0.112\,m. These comparisons therefore
+include the motion resulting from each estimator's control decisions.
+
+
+\subsection{Temporal Error Analysis}
+\label{subsec:temporal_error_analysis}
+
+Figure~\ref{fig:temp-error} presents heading and position error over the selected 300-sample evaluation intervals for all scenarios.
+
+\subsubsection{Offline Evaluation}
+VLP-only estimates show short-term noise but maintain long-term consistency.
+In the known-start, Vive-aligned evaluation shown in Fig.~\ref{fig:temp-error}, encoder
+odometry performs well initially but accumulates position and heading error, whereas
+the LSTM maintains low error.
+
+\subsubsection{Square Path}
+The square-path results highlight rapid drift in encoder odometry. 
+Heading error exceeds \(80^\circ\) and position error reaches \(0.3\,\text{m}\). 
+VLP shows irregular fluctuations but no cumulative drift. 
+The LSTM remains stable across the run, with a slight increase in error near the end.
+
+\subsubsection{Hourglass Path}
+Encoder drift grows until approximately 200 steps and then stabilizes. 
+Drift remains lower than in the square path but is still substantial. 
+The LSTM maintains low heading error, while encoder position error is initially
+competitive before accumulating drift.
+
+\subsubsection{Random Path}
+The random path produces moderate and variable errors. 
+Encoder heading error remains low for the first 100 steps and then rises. 
+Encoder position drift is smaller than on the square and hourglass paths.
+The LSTM generally outperforms the single-modality baselines.
+
+
+% All temporal error analysis Figures
+\begin{figure*}[!t]
+    \centering
+    \vspace{-\baselineskip} % optional, trims the space above
+    \includegraphics[width=\textwidth]{revision_round_1/analysis/outputs/WP9_figure8/temporal_error_logscale.png}
+    \caption{Temporal position (left) and absolute heading (right) errors over 300 samples. Rows show the offline evaluation and the square, hourglass, and random live paths. Dashed vertical markers identify the retrospective, sustained LSTM--odometry crossovers defined in Section~\ref{subsec:crossover_horizon}; labels give their one-based evaluation steps. Vertical axes are logarithmic, with display floors of $10^{-3}$\,m and $10^{-1}$ degrees, respectively.}
+    \label{fig:temp-error}
+\end{figure*}
+% \begin{figure*}[t]
+%     \centering
+
+%     % ---- Row 1 ----
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figures/model_training_performance_all_errs.png}
+%         \begin{minipage}[t][2.8cm][t]{\linewidth}
+%             \caption{Heading and position errors for EKF- and LSTM-based sensor fusion over the 300-step test split. Both fusion methods effectively suppress the cumulative drift present in encoder-only dead reckoning. 
+% The LSTM generally maintains lower errors, while the EKF shows a drop in heading accuracy between steps 100 and 200.
+% }
+%             \label{fig:temp-error-training-a}
+%         \end{minipage}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figures/live_navigation-all_square_errs.png}
+%         \begin{minipage}[t][2.8cm][t]{\linewidth}
+%             \caption{Heading and position error for all four navigation methods on the square path. LSTM and EKF show markedly lower error than baseline methods; VLP and Encoder curves are shown with reduced opacity for context.}
+%             \label{fig:temp-error-square-b}
+%         \end{minipage}
+%     \end{subfigure}
+
+%     % ---- Row 2 ----
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figures/live_navigation-all_hourglass_errs.png}
+%         \begin{minipage}[t][2.8cm][t]{\linewidth}
+%             \caption{Comparison of heading and position error over time for all four models navigating the hourglass path. Model-based approaches (LSTM and EKF) maintain significantly lower and more stable error distributions.}
+%             \label{fig:temp-error-hourglass-c}
+%         \end{minipage}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{figures/live_navigation-all_random_errs.png}
+%         \begin{minipage}[t][2.8cm][t]{\linewidth}
+%             \caption{Comparison of heading and position error over time for all navigation models on the random path. LSTM and EKF maintain lower error profiles throughout the trajectory, while encoder and VLP methods show early divergence.}
+%             \label{fig:temp-error-random-d}
+%         \end{minipage}
+%     \end{subfigure}
+
+%     \caption{Temporal Error Analysis for All Four Scenarios}
+%     \label{fig:temp-error}
+% \end{figure*}
+% %%%%%%%%%%%%%%%%%%
+
+\subsection{Quantitative Error Analysis}
+
+Table~\ref{tab:all_path_performance_grid} reports median and 90th-percentile
+(\(P_{90}\)) errors over the first and last 100 samples of each evaluation interval. These summaries distinguish
+typical error from the upper tail and show how performance changes during a run.
+
+
+\subsubsection{Offline}
+In the known-start offline evaluation, encoder odometry accuracy degrades sharply
+over time, VLP remains steady, and LSTM fusion maintains low heading and position
+errors. The comparison of LSTM and EKF estimates on the same observations is reported in
+Section~\ref{subsec:lstm_ekf_comparison}.
+
+\subsubsection{Square Path}
+LSTM median heading error increases from \(2.68^\circ\) to \(4.36^\circ\), with
+a small increase in median position error. Encoder median heading error rises
+from \(14.4^\circ\) to \(68.9^\circ\), and median position error from
+\(0.037\,\text{m}\) to \(0.212\,\text{m}\). VLP shows no comparable accumulation
+but has higher errors than the LSTM.
+
+\subsubsection{Hourglass Path}
+The LSTM has the lowest median heading error among the three live methods,
+increasing from \(2.3^\circ\) to \(3.7^\circ\). Encoder median position error is
+initially lower than the LSTM's (\(0.021\) versus \(0.024\,\text{m}\)), but
+reaches \(0.13\,\text{m}\) in the final segment. VLP median position error remains
+near \(0.05\,\text{m}\), with larger heading errors than the LSTM.
+
+\subsubsection{Random Path}
+The LSTM has the lowest median and \(P_{90}\) errors in both segments. VLP errors
+remain relatively stable, whereas encoder median heading error increases from
+\(4.62^\circ\) to \(32.03^\circ\).
+
+% Compiled Table
+
+\begin{table*}[t]
+\centering
+\caption{Median and 90th percentile ($P_{90}$) heading and position errors for the first (steps 1--100) and last (steps 201--300) segments of each 300-sample evaluation interval. The offline panel uses Vive-aligned known-pose initialization; live trials began at the known physical reference pose. Boldface indicates the lowest (best) displayed method in each scenario, based on unrounded values.}
+\label{tab:all_path_performance_grid}
+\small
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabular}{p{0.48\textwidth} p{0.48\textwidth}}
+\toprule
+\multicolumn{1}{c}{\textbf{Offline evaluation}} &
+\multicolumn{1}{c}{\textbf{Square path}} \\
+\midrule
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  \textbf{1.4} &  \textbf{3.3} &  \textbf{1.7} &  \textbf{4.1} \\
+VLP     &  5.8 & 20.6 &  8.9 & 20.6 \\
+Enc. Odom. &  1.6 &  9.6 & 14.5 & 16.8 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (meters)}} \\
+LSTM     & \textbf{0.018} & \textbf{0.034} & \textbf{0.019} & \textbf{0.040} \\
+VLP     & 0.035 & 0.058 & 0.034 & 0.055 \\
+Enc. Odom. & 0.042 & 0.076 & 0.087 & 0.165 \\
+\bottomrule
+\end{tabular}
+&
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  \textbf{2.7} &  \textbf{4.8} &  \textbf{4.4} &  \textbf{9.0} \\
+VLP     & 13.0 & 26.5 & 12.8 & 27.2 \\
+Enc. Odom. & 14.4 & 21.6 & 68.9 & 77.6 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (meters)}} \\
+LSTM     & \textbf{0.021} & \textbf{0.036} & \textbf{0.025} & \textbf{0.043} \\
+VLP     & 0.063 & 0.101 & 0.049 & 0.092 \\
+Enc. Odom. & 0.037 & 0.068 & 0.212 & 0.281 \\
+\bottomrule
+\end{tabular}
+\\[1.0em]
+\toprule
+\multicolumn{1}{c}{\textbf{Hourglass path}} &
+\multicolumn{1}{c}{\textbf{Random path}} \\
+\midrule
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  \textbf{2.3} &  \textbf{4.9} &  \textbf{3.7} &  \textbf{8.3} \\
+VLP     &  9.9 & 24.0 & 11.0 & 27.9 \\
+Enc. Odom. &  7.9 & 10.3 & 23.5 & 25.5 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (meters)}} \\
+LSTM     & 0.024 & \textbf{0.047} & \textbf{0.034} & \textbf{0.054} \\
+VLP     & 0.049 & 0.111 & 0.056 & 0.092 \\
+Enc. Odom. & \textbf{0.021} & 0.053 & 0.131 & 0.201 \\
+\bottomrule
+\end{tabular}
+&
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     & \textbf{2.2} & \textbf{5.8} & \textbf{3.4} & \textbf{9.7} \\
+VLP     &  6.4 & 18.3 &  6.6 & 19.0 \\
+Enc. Odom. &  4.6 & 10.3 & 32.0 & 39.4 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (meters)}} \\
+LSTM     & \textbf{0.019} & \textbf{0.029} & \textbf{0.023} & \textbf{0.036} \\
+VLP     & 0.051 & 0.080 & 0.048 & 0.066 \\
+Enc. Odom. & 0.029 & 0.041 & 0.051 & 0.090 \\
+\bottomrule
+\end{tabular}
+\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\subsection{Model-Wide Comparison}
+
+Figure~\ref{fig:modelwide_cdf} compares the offline evaluation and the three live
+paths using the last 100 samples of each evaluation interval. Across the live paths, the LSTM is more
+consistent than either single-modality baseline. This figure does not include the
+offline-only EKF comparison reported in Table~\ref{tab:ekf_sensitivity}.
+
+VLP provides position estimates without accumulated odometric drift and a coarse,
+motion-derived heading. Its path-dependent accuracy may reflect spatial
+fingerprint bias: structured trajectories repeatedly visit particular regions,
+whereas the random path samples the workspace more diffusely.
+
+Encoder drift is greatest on the square path and smallest on the random path,
+with position and heading affected differently by each trajectory. The live
+results show that the evaluated LSTM can combine PD-based VLP and odometry to
+maintain lower long-run errors than either input alone. The offline comparison
+in Section~\ref{sec:ekf_baselines} shows how this performance compares with a
+classical fusion estimator.
+
+% Figures 
+
+\begingroup
+\renewcommand{\floatpagefraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\setlength{\textfloatsep}{6pt}
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=1\linewidth]{revision_round_1/analysis/outputs/WP9_figure8/final_segment_error_cdfs.png}
+    \caption{CDFs of position (top row) and heading (bottom row) errors over the final 100 samples of each evaluation interval. Columns show LSTM, VLP, and encoder odometry; curves show the offline evaluation and three live trajectories. The LSTM has the lowest median errors among these methods in every final segment. Display ranges focus on 0--0.15\,m and 0--40$^\circ$; some encoder errors exceed these limits.}
+    \label{fig:modelwide_cdf}
+\end{figure}
+\endgroup
+
+\subsection{Path-Dependent LSTM--Odometry Crossover}
+\label{subsec:crossover_horizon}
+The temporal records also indicate when LSTM error became persistently lower than
+odometry error. A trailing 20-step median was applied separately to position and
+heading error. The sustained crossover is the first evaluation step at which the
+LSTM median became lower and remained lower through step~300. A complete window
+is required, making step~20 the earliest eligible crossover.
+
+Across the live paths, position crossovers occurred at steps 41--139 (4.58--15.54\,m)
+and heading crossovers at steps 20--37 (2.24--4.14\,m). The offline evaluation
+crossed at steps 20 and 55, respectively. Figure~\ref{fig:temp-error} marks these
+steps; distances are approximate equivalents based on the mean 0.1118\,m step.
+The crossovers are retrospective descriptions of these finite records, including
+separate estimator-controlled live runs, and do not define universal switching
+thresholds.
+
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=1\linewidth]{figures/live_navigation-cdf_by_model_heading_last100_plus_training.png}
+%     \caption{CDF of heading errors for the last 100 steps of each run. The encoder on the square path is not shown as it lies outside the plot bounds. The LSTM demonstrates consistent performance across paths, whereas the EKF performs well only on the training and random test paths, indicating limited generalization to structured trajectories.}
+%     \label{fig:heading comparison}
+% \end{figure}
+
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=1\linewidth]{figures/live_navigation-cdf_by_model_position_last100_plus_training.png}
+%     \caption{CDF of position errors for the last 100 steps of each run. The LSTM shows consistent performance across paths, while the EKF performs well only on the training and random paths. The encoder exhibits the least drift on the random trajectory but accumulates substantial error on structured paths.}
+%     \label{fig:position comparison}
+% \end{figure}

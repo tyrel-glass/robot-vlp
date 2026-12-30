@@ -1,0 +1,32 @@
+{
+  "job": "42_0_vlp_only",
+  "seed": 42,
+  "fold": 0,
+  "variant": "vlp_only",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stop_run": 9,
+  "train_n": 11982,
+  "valid_n": 661,
+  "started": 1798627466.9579341,
+  "epoch": 94,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798627736.638935,
+  "best_epoch": 44,
+  "best_val_loss": 0.01017017662525177,
+  "val_loss": 0.011872401461005211,
+  "restored_loss": 0.01017017662525177,
+  "elapsed": 269.68097472190857,
+  "model": "fits/vlp_only.keras",
+  "history": "fits/vlp_only_history.csv",
+  "results": "fits/vlp_only_replay.csv"
+}

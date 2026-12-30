@@ -1,0 +1,6 @@
+group,n,turns,percent
+Archived LSTM fit runs 1–8,12142,3561,29.32795256135727
+Live scored rows,2700,1485,55.0
+LSTM-controlled,900,377,41.888888888888886
+VLP-controlled,900,747,83.0
+Odometry-controlled,900,361,40.111111111111114

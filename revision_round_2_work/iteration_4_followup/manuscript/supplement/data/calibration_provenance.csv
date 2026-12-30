@@ -1,0 +1,23 @@
+source,file,transform,points,held_out_points,planar_rms_mm,rms_3d_mm,live_linkage,sha256
+Offline run 1,data/raw/experiments/Robot/exp1_0.csv,Archived,3,0,2.5245628315395847,4.754946575576088,offline source log,099ab721082dd3250dc86648bc2ead028d16c22dc90603705aabc2c3b81aee81
+Offline run 1,data/raw/experiments/Robot/exp1_0.csv,Transposed,3,0,2.5464133631358754,2.5464133631359807,offline source log,099ab721082dd3250dc86648bc2ead028d16c22dc90603705aabc2c3b81aee81
+Offline run 2,data/raw/experiments/Robot/exp1_1.csv,Archived,3,0,2.6613839140832907,2.739219895175144,offline source log,2c82473b97c393039a467c09052cd6b669ba75fe45e4870d9c18921cb67b4f99
+Offline run 2,data/raw/experiments/Robot/exp1_1.csv,Transposed,3,0,2.661724684454405,2.6617246844544593,offline source log,2c82473b97c393039a467c09052cd6b669ba75fe45e4870d9c18921cb67b4f99
+Offline run 3,data/raw/experiments/Robot/exp1_2.csv,Archived,3,0,2.712217457328951,14.863916226506527,offline source log,b48631380a7513482ca906d0d5d0a3e971ff423be23d942b1560762b10f525af
+Offline run 3,data/raw/experiments/Robot/exp1_2.csv,Transposed,3,0,2.6406601931930522,2.6406601931931104,offline source log,b48631380a7513482ca906d0d5d0a3e971ff423be23d942b1560762b10f525af
+Offline run 4,data/raw/experiments/Robot/exp1_3.csv,Archived,3,0,2.4260133228861864,14.377475533445422,offline source log,14a90017f8bc0ad8f38062969f85352ba173315c5275cbeab5db28cac60884cf
+Offline run 4,data/raw/experiments/Robot/exp1_3.csv,Transposed,3,0,2.4150649797491845,2.415064980074381,offline source log,14a90017f8bc0ad8f38062969f85352ba173315c5275cbeab5db28cac60884cf
+Offline run 5,data/raw/experiments/Robot/exp1_4.csv,Archived,3,0,2.6172295983597618,5.2810805889978,offline source log,6b45bec1c6875e2f8bd315030f52e85f90a2444344eb1e22fd648397f5d7ac5f
+Offline run 5,data/raw/experiments/Robot/exp1_4.csv,Transposed,3,0,2.6134205855425363,2.613420585542541,offline source log,6b45bec1c6875e2f8bd315030f52e85f90a2444344eb1e22fd648397f5d7ac5f
+Offline run 6,data/raw/experiments/Robot/exp1_5.csv,Archived,3,0,2.4943363838739545,5.506435885192588,offline source log,e5b7c1e8ce5116caa1af09d37182146a9abcc630ef62af7fab2979c5b115ec1e
+Offline run 6,data/raw/experiments/Robot/exp1_5.csv,Transposed,3,0,2.4920624542411267,2.4920624543183174,offline source log,e5b7c1e8ce5116caa1af09d37182146a9abcc630ef62af7fab2979c5b115ec1e
+Offline run 7,data/raw/experiments/Robot/exp1_6.csv,Archived,3,0,1.0023383686068472,16.7686315386144,offline source log,d3274cc05923efefef7af2cc781dd353d42057f65532dc836d10719792d63472
+Offline run 7,data/raw/experiments/Robot/exp1_6.csv,Transposed,3,0,1.2819181113437088,1.2819181126757924,offline source log,d3274cc05923efefef7af2cc781dd353d42057f65532dc836d10719792d63472
+Offline run 8,data/raw/experiments/Robot/exp1_7.csv,Archived,3,0,1.3799656231581006,10.405416115080133,offline source log,dfce55f9664c161fcccedbd9e63c562de8483c0bfa1fe813378a52623682b1c9
+Offline run 8,data/raw/experiments/Robot/exp1_7.csv,Transposed,3,0,1.1902430190652802,1.190243019215594,offline source log,dfce55f9664c161fcccedbd9e63c562de8483c0bfa1fe813378a52623682b1c9
+Offline run 9,data/raw/experiments/Robot/exp1_8.csv,Archived,3,0,1.9212500361940033,6.507039232250956,offline source log,137c4c3fe80579605ca8661a70565a631235c92ca495518c880bdf52ff38420a
+Offline run 9,data/raw/experiments/Robot/exp1_8.csv,Transposed,3,0,1.9740780142937642,1.9740780142938097,offline source log,137c4c3fe80579605ca8661a70565a631235c92ca495518c880bdf52ff38420a
+Offline run 10,data/raw/experiments/Robot/exp1_9.csv,Archived,3,0,2.1244530176526113,6.1834908827121335,offline source log,f5f2f3f51a4971869ecde80bba5e0ea249d1fc93682ec9694085f67687a079c2
+Offline run 10,data/raw/experiments/Robot/exp1_9.csv,Transposed,3,0,2.171406986165595,2.171406986528152,offline source log,f5f2f3f51a4971869ecde80bba5e0ea249d1fc93682ec9694085f67687a079c2
+Unlinked live calibration candidate,notebooks/exploratory/exp2_0.csv,Archived,3,0,4.994475169365011,10.220027844471213,unverified,62cef21c05cf4dc372e90dd68d9d1c9a0c5634a421d35379f448a9e865c526cd
+Unlinked live calibration candidate,notebooks/exploratory/exp2_0.csv,Transposed,3,0,4.920891225620585,4.92089122562059,unverified,62cef21c05cf4dc372e90dd68d9d1c9a0c5634a421d35379f448a9e865c526cd

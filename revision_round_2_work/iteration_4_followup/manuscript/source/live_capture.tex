@@ -1,0 +1,32 @@
+\subsubsection{Physical capture demonstrations}
+\label{sec:captured_robot}
+To illustrate the response of the physical controller, we applied
+the three types of displacement on a smaller square path with
+room for recovery. The deployed LSTM controlled the robot.
+After at least 20 steps we translated the robot by about 150\,mm,
+rotated it by about $90^\circ$, or applied both changes. Each
+intervention occurred once (Fig.~\ref{fig:capture_errors}).
+Translation primarily affected position. In the rotation example
+the peak heading error was $76.89^\circ$ at step 8 of the center panel.
+The combined disturbance produced about 250\,mm of position
+error and over $60^\circ$ of heading error. These individual
+responses give no physical recovery rate.
+
+\begin{figure*}[!t]
+    \centering
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_translate_errors.png}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_rotate_errors.png}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.32\textwidth}\centering
+        \includegraphics[width=\linewidth]{figures/live_navigation-capture_translate_ang_rotate_errors.png}
+    \end{minipage}
+    \caption{Position and heading errors in the single-trial physical capture
+    demonstrations ($n=1$ per type): translation, rotation, and combined
+    perturbations (left to right). The vertical marker indicates the intervention.}
+    \label{fig:capture_errors}
+\end{figure*}
+
+

@@ -1,0 +1,125 @@
+\section{Edge Implementation Considerations}
+The prototype streamed VLP captures to a host PC for signal processing, positioning,
+and fusion. A calculation from the acquisition, transfer, programmed delays, and
+host computation gives approximately 2.2\,s per localization update, excluding
+unmeasured network round trips, scheduling, and command handling. Because the
+robot stopped during sensing, this delay reduced step throughput. The prototype
+was not optimized for host-based latency because onboard sensing and processing
+were envisaged for deployment. Moving the pipeline onto the robot would reduce
+communication overhead.
+
+ST Edge AI Developer Cloud was used to estimate the inference workload for
+resource-constrained microcontrollers. The feedforward VLP network, odometry
+model, and final LSTM were combined in MATLAB for validation and exported to
+ONNX format. Table~\ref{tab:board_comparison} reports estimated inference time and
+memory requirements for three targets. With float32 precision and inference-time
+optimization, the graph requires 8,282 multiply-accumulate operations (MACC).
+\begin{table}[htbp]
+\centering
+\caption{ST Edge AI performance and memory estimates for three development-board targets.}
+\label{tab:board_comparison}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+\textbf{Board} & \textbf{Time} & \textbf{Clock} & \textbf{Flash} & \textbf{RAM} \\
+ & (ms) & (MHz) & (B) & (B) \\
+\hline
+NUCLEO-F401RE & 1.427 & 84 & 47502 & 3008 \\
+NUCLEO-G474RE & 0.962 & 170 & 47502 & 3008 \\
+NUCLEO-H743ZI2 & 0.203 & 480 & 47422 & 3104 \\
+\hline
+\end{tabular}
+\par\smallskip
+\raggedright\scriptsize All targets use float32 and time optimization, with
+33,236\,B of weights. Activation storage is 1,056\,B for the F401RE and G474RE,
+and 1,152\,B for the H743ZI2.
+\end{table}
+
+The estimated 0.203--1.427\,ms inference times support the feasibility of the
+neural workload on these targets. The complete onboard update also requires
+30.72\,ms for three ADC captures, plus FFT processing and
+command/control execution; its rate must be measured on the target hardware.
+
+
+
+
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+The system combines photodiode VLP, encoder odometry, and LSTM fusion for
+closed-loop robot navigation, evaluated against independent ground truth and
+supplemented by an offline EKF comparison.
+
+\subsection{Key Findings}
+Across steps 201--300 of the three live-path evaluations, LSTM median errors were
+0.023--0.034\,m in position and 3.4--4.4$^\circ$ in heading. In the common
+known-start offline comparison, the LSTM had lower median position error than the
+position-only EKF (0.0178 versus 0.0244\,m), while their position $P_{90}$ values
+were similar (0.0349 versus 0.0346\,m) and the EKF had lower median heading error
+(1.31$^\circ$ versus 1.66$^\circ$). These results demonstrate fusion feasibility
+and a metric-dependent trade-off; they do not establish a universally superior
+estimator.
+
+\subsection{Limitations and Future Directions}
+\paragraph{Limitations}
+The evaluation covers one $1.0\times0.9$\,m environment, planar motion, fixed
+forward commands, and constant receiver height. The absolute-coordinate LSTM is
+environment-specific, and transfer to other layouts or continuous motion has not
+been established. Motion-derived VLP heading is unavailable while stationary.
+The principal comparisons assume a known start: a Vive-aligned pose offline and
+the physical reference pose in live navigation.
+
+Physical capture results comprise one demonstration per event type. The simulated
+capture and initialization analyses reuse recordings and cannot establish
+independent restart or closed-loop recovery distributions. The EKF comparison is
+offline. Controlled illumination, saturation, and near-carrier
+interference were not tested, and the latency budget was calculated rather than
+measured end to end. Minimum training volume and fingerprint density also remain
+unknown.
+
+\paragraph{Future Work}
+Earlier room-scale fingerprint acquisition
+\cite{glassAutonomousFingerprintingLarge2021} provides a basis for extending
+mapping, while navigation at that scale still requires validation. Larger layouts
+would need additional carrier frequencies, different allocations in neighbouring
+cells, and reuse in sufficiently separated regions. Inter-cell transitions,
+sparser maps, and adaptation to new absolute-coordinate frames require evaluation.
+
+For variable discrete movements, step length and elapsed time should be explicit
+inputs. Continuous operation requires timestamp synchronization and fixed-time
+windows containing translational and angular velocity, or distance-triggered
+windows, with training that covers the intended motion and sampling regimes.
+An IMU could complement motion-derived heading during in-place turns. Further work
+should establish data requirements, repeat physical perturbations,
+test controlled illumination, and measure the complete onboard pipeline.
+Broader comparisons of classical and learned estimators should assess both
+accuracy and computational cost.
+
+
+% Several limitations bound the scope of these findings. First, experiments were conducted in a single, controlled environment with fixed LED geometry and a constant receiver height; performance may degrade under different lighting layouts, occlusions, or highly reflective settings. Second, the robot motion was planar and the photodiode orientation was not actively estimated or corrected, so tilt sensitivity and 3D effects remain unaddressed. Third, the controller used a fixed step size, so the results do not characterize behavior under variable or continuous step-length commands. Fourth, the LSTM parameters were tuned using data from the same environment, so cross-environment generalization is not established. Fifth, robustness testing used a limited number of perturbation trials and a single robot platform, so variability across hardware and operating conditions remains unknown. Finally, the HTC Vive system provides strong ground truth for evaluation but is not deployable in real-world settings. Alternative laboratory-grade ground-truth systems (e.g., optical motion capture) could further improve reference accuracy in future studies without changing the core methodology. We used ST Edge AI Developer Cloud for inference latency comparison as we didn't have access to the native boards. The accuracy of running the models is presumed to be the same as on the pc as the embedded boards as full float32 precision was used without quantization, but this should be verified in future work.
+
+
+% Future work should extend the evaluation to larger and more diverse environments, including cluttered settings with occlusions and variable lighting. Incorporating orientation sensing (e.g., multi-PD arrays or IMU fusion) could improve heading robustness, while higher-speed trials would clarify real-time limits. Variable step-size control should be explored, including discrete step sets or continuous step commands to assess how fusion performance scales with motion magnitude. Robustness could also be improved by injecting capture events into the training data so the LSTM learns explicit recovery behavior. Alternative estimators and sequence models—such as Extended Kalman Filter (EKF) and its variants, the Unscented Kalman Filter (UKF), factor-graph optimizers, 1D CNNs, temporal convolutional networks (TCNs), Transformers, or GRU-based networks—should be evaluated for accuracy and compute trade-offs. The impact and tradeoffs of network quantization should be explored on embedded hardware directly.
+
+% Additional studies could quantify the impact of the turn-threshold choice, test transfer across LED layouts, and assess generalization to different robot platforms. It would also be valuable to test the method under varied odometry quality, including cases where timing-based motor control or lower-cost encoders are the only available sources of motion feedback. Finally, the VLP subsystem could be varied in fidelity: testing lower-accuracy configurations or model-based VLP (e.g., trilateration or calibrated propagation models) would clarify the trade-off between implementation simplicity and navigation performance. \textbf{On-board implementation and real-time inference remain important steps toward deployment.}
+
+\section*{Funding}
+This work received no external funding.
+
+\section*{Conflicts of Interest}
+The authors declare no conflicts of interest.
+
+\section*{Data Availability}
+Recorded datasets, trained models, and analysis scripts and outputs are available
+at \url{https://github.com/tyrel-glass/VLP-Odometry-Fusion.git}.
+
+\section*{Author Contributions}
+\textbf{Tyrel Glass}: Conceptualization; methodology; data collection; software; validation; formal analysis; visualization; writing --- original draft; writing --- review and editing.
+
+\textbf{Fakhrul Alam}: Primary supervision; methodology guidance; writing --- review and editing.
+
+\textbf{Daniel Konings}: Secondary supervision; guidance on research direction; embedded feasibility; writing --- review and editing.
+
+\textbf{Mathew Legg}: Secondary supervision; guidance on research direction; writing --- review and editing.

@@ -1,0 +1,259 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=19mm,headheight=14pt]{geometry}
+\usepackage{graphicx,booktabs,amsmath,mathptmx,helvet,fancyhdr,xcolor,tabularx}
+\definecolor{deep}{HTML}{144665}
+\definecolor{teal}{HTML}{006D64}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\color{deep}Sensors-117101-2026\quad Supplementary material}
+\fancyhead[R]{\sffamily\color{teal}Fusion of VLP and odometry}
+\fancyfoot[L]{\small\sffamily Glass et al.\quad Fusion of Visible Light Positioning and Odometry for Robot Navigation}
+\fancyfoot[R]{\sffamily Page \thepage}
+\newcommand{\topline}[1]{\clearpage{\Large\bfseries\sffamily\color{deep}#1\par}\medskip}
+\newcommand{\sub}[1]{\par\medskip{\large\sffamily\bfseries\color{teal}#1\par}}
+\newcommand{\plot}[2][1]{\par\begin{center}\includegraphics[width=#1\linewidth]{#2}\end{center}}
+\makeatletter\let\rowinput\@@input\makeatother
+\newcommand{\rows}[3]{\begin{center}\small\begin{tabular}{@{}#1@{}}\toprule #2\\\midrule\rowinput #3.tex \bottomrule\end{tabular}\end{center}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{document}
+\topline{S1\quad Descriptive trajectories}
+Vive-guided run~10 uses aligned rows 19--318. In the closed-loop trial recordings we use rows 20--319 for the deployed LSTM and rows 0--299 for VLP and odometry, including the assigned zero. Each path and controller uses one selected recording. S2 uses common rows 21--319. The notebook checks saved errors and provides numerical tables.
+\plot{revision_round_1/analysis/outputs/WP9_figure8/temporal_error_logscale.png}
+\sub{Reading the temporal plots}
+Position and absolute heading errors use logarithmic scales with display floors of $10^{-3}$\,m and $0.1^\circ$. Dashed markers denote the first complete trailing 20-step LSTM median below odometry that remained lower through step 300. The earliest eligible step is 20. The criterion uses the remainder of the record and cannot serve as an online trigger.
+
+Closed-loop position crossovers occurred at steps 41--139 and heading crossovers at steps 20--37. The corresponding historical steps were 20 and 55. These timings depend on the path, start and evaluation horizon.
+\topline{S1\quad Final-segment distributions}
+\plot[.92]{revision_round_1/analysis/outputs/WP9_figure8/final_segment_error_cdfs.png}
+Cumulative error distributions for the last 100 samples of each 300-sample interval. Some encoder errors lie outside the displayed ranges. Each curve represents one trajectory.
+\sub{Recording selection and exploratory feedback}
+We used one recording per path and controller for all comparisons. S2 identifies each selected recording by path and controller. Alternate square and random LSTM files also contain distinct complete intervals. The manifest uses the second file for each. We could not recover a documented choice between them or verify protocol equivalence, so we excluded the alternates from these analyses and did not pool them as repetitions.
+
+The exploratory files \texttt{final\_ekf\_square\_m3.csv} and \texttt{final\_ekf\_hourglass\_m3.csv} support EKF feedback: the preceding EKF pose reproduced requested nonzero turns to a listed target within $0.0001^\circ$ in 100/100 and 85/85 cases (rows 20--319). The three exploratory EKF capture logs matched in 26/26, 28/28 and 19/19 cases. Code version, covariance, correction settings and trial conditions are unverified. These logs supply no matched comparison with the replay filters.
+\topline{S2\quad Paired replay of nine closed-loop trial recordings}
+Rows 21--319 are common to all methods. S3 gives the complete comparison, including the position EKF. Values below give median position (mm) and heading (degrees).
+\rows{llrr}{Method & Recording & Position & Heading}{followup_live}
+
+\topline{S3\quad Paired differences and LSTM inputs}
+We selected the incremental LSTM and spatial EKF within their
+respective families by the lowest mean of the ten held-out position
+medians (S4). For each closed-loop trial recording, we subtracted the spatial EKF
+error statistic from the incremental LSTM statistic. Positive values
+favor the spatial EKF. Position differences are in millimeters and
+heading differences in degrees. The controller identifies the feedback
+used to generate the recorded trajectory.
+\rows{llrrrr}{Path & Controller & Pos. median & Pos. $P_{90}$ & Head. median & Head. $P_{90}$}{paired_differences}
+\sub{LSTM inputs}
+Incremental retains VLP position, course, course change and commanded
+turn. No-course drops both VLP angular channels. VLP-only drops all
+encoder channels. All refits omit the first two rows of each Vive-guided run.
+The original preprocessing filled the first missing course and first
+two missing course changes with zeros before normalization.
+\sub{History in the trial recordings}
+The deployed LSTM first predicted at row~19. Its available input grew
+from 20 to 25 samples and then advanced by one sample per move.
+The incremental model uses 20 samples throughout. The paired comparison
+starts at row~21 so that its first incremental window starts at row~2.
+We kept the same recorded controls for all methods.
+\sub{Constant-offset comparison}
+We subtracted the average VLP-minus-Vive position residual of the eight
+fit runs in each fold from the held-out fixes. The table compares median
+position errors (mm) with and without this correction and with the spatial
+EKF. Each row uses the same calibration and held-out samples across methods.
+\rows{rrrrrr}{Test run & Offset $x$ & Offset $y$ & Position EKF & Corrected & Spatial EKF}{bias_by_run}
+
+\sub{Spatial association of VLP errors}
+To separate local variation from a common offset, we centered VLP
+minus Vive position errors within each of runs 1--8. For each of the
+28 pairs of distinct runs, we grouped pairs of observations by their
+Vive separation. In each band we computed
+$\sum\mathbf u_i^\top\mathbf v_j/
+\sqrt{\sum\|\mathbf u_i\|^2\sum\|\mathbf v_j\|^2}$
+over matched pairs of centered errors and averaged the resulting
+scores equally across run pairs.
+Mean scores were 0.107, 0.091, 0.060, 0.009 and $-0.064$ at
+0--50, 50--100, 100--200, 200--400 and at least 400\,mm, respectively.
+Nearby errors tended to align weakly. Pairs share observations, so
+these are descriptive scores. The spatial EKF estimates the local
+mean bias and assumes independent residuals after correction.
+\input{extended_pairs}
+\topline{S4\quad Encoder drift and held-out performance}
+For each held-out Vive-guided run we used the following run for early
+stopping (run 1 for test run 10). The other eight runs supplied
+calibration and fitting. Scoring starts at row 21. Position errors
+are in millimeters and heading errors in degrees.
+
+The 40 fold fits and four replay refits used seed 42 and batches of 32.
+We restored the weights with the lowest validation loss after 50 epochs
+without improvement. Training lasted 53--483 epochs (median 183.5).
+No fit reached the 500-epoch limit.
+
+Drift is the distance between integrated encoder position and Vive position.
+The two tables below report held-out medians and 90th percentiles. Histograms show the distribution of endpoint odometry error across
+the eight fit runs in 50\,mm bins. Dashed lines mark the fit 90th
+percentile. Scatter plots show held-out position error against
+odometry error on the same horizontal axis. The vertical axis uses
+square-root spacing. Coordinate extrapolation and large drift are
+distinct. Only 19 endpoints exceeded their fold's maximum fit drift,
+whereas 1,442 windows contained an out-of-range coordinate.
+\plot[.9]{figures/followup_drift.pdf}
+Eight held-out commanded turns exceeded $180^\circ$ after count conversion.
+We kept these inputs unchanged. None of their 160 windows exceeded the
+training coordinate range or the fit 90th percentile of drift.
+
+The incremental LSTM had lower median position error than the full LSTM
+in six runs. The mean difference (full minus incremental) was 6.88\,mm
+across all runs and 2.79\,mm excluding run~4.
+\par\medskip
+\input{followup_fold_tables.tex}
+
+\topline{S5\quad Simulated capture}
+Each panel shows the fraction of 50 events with errors below both 50\,mm
+and $10^\circ$ at each sample. The uninterrupted replay uses the same
+destination poses as the corresponding capture. The curves can fall
+as well as rise. Table IX in the paper separately reports the first
+confirmation after five consecutive samples within both limits.
+\plot[.50]{figures/motion_recovery.pdf}
+\sub{Four estimators on the same 150 displacements}
+C and N denote capture and uninterrupted replay. Confirmations count
+events with five consecutive qualifying samples. The next columns
+count estimates within tolerance at sample 50. Errors at that sample
+are medians over all 150 events.
+\begin{center}\small
+\begin{tabular}{lrrrrrrrr}\toprule
+ &\multicolumn{2}{c}{Confirmed}&\multicolumn{2}{c}{Within limits}&
+\multicolumn{2}{c}{Position (mm)}&\multicolumn{2}{c}{Heading ($^\circ$)}\\
+Method & C & N & C & N & C & N & C & N\\\midrule
+Deployed LSTM & 90 &143& 73&110&39.13&28.40&6.70&3.90\\
+Incremental LSTM &146&147&129&129&24.53&24.53&2.56&2.56\\
+Position EKF &145&149&122&120&41.50&41.81&1.82&1.85\\
+Spatial EKF &149&150&147&147&15.47&15.40&1.73&1.74\\
+\bottomrule\end{tabular}\end{center}
+The deployed LSTM retained its live history rule (20 to 25 samples).
+Its confirmations for translation, rotation and combined events
+were 49, 21 and 20 after capture versus 47, 48 and 48 without capture.
+The position EKF gave 49, 49 and 47 versus 50, 50 and 49.
+
+The first move from the destination is sample 1. Encoder integration
+continued from the departure pose. From sample 22 onward, the incremental
+LSTM's 20-sample window contains only destination inputs, including
+both course-derived features. Its errors matched uninterrupted replay
+in all 150 events from that sample onward.
+\sub{Handover replay}
+For the 50 segments in Table X, the first of two VLP fixes supplies
+the baseline for the initial course. We set the initial turn and
+course change to zero. Both LSTMs first predict from rows 0--19.
+At row~39 the deployed LSTM uses rows 15--39 and the incremental
+LSTM uses rows 20--39. The incremental LSTM receives the same inputs
+under both starts. Its median errors were 24.06\,mm and $4.06^\circ$
+at row~19 and 29.54\,mm and $2.32^\circ$ at row~39.
+The notebook reports the paired pose separations at each checkpoint.
+\topline{S6\quad Fingerprint density and signal perturbations}
+We trained one fingerprint network per spacing with seed 42. All three
+used the same 304 locations for early stopping. We divided the survey
+into 200\,mm blocks and reserved those with $(i+2j)\bmod 5=0$, counting
+from $(0,0)$ at the grid origin. Each fit used its own training rows
+for scaling. We tested the three networks at 528 separate CNC locations.
+The archived model used all 1,517 grid points for fitting and the 528
+locations for validation. For navigation we initialized odometry at
+row~0 of Vive-guided run~10 and scored rows 20--319 with the original
+LSTM weights and 20-sample windows. The table reports median errors.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Grid & Fit points & CNC median (mm) & VLP (mm / deg) & Frozen LSTM (mm / deg)\\\midrule
+25 mm & 1,213 & 25.23 & 30.18 / 6.74 & 20.13 / 2.04\\
+50 mm & 319 & 24.42 & 34.07 / 6.92 & 17.80 / 2.03\\
+100 mm & 88 & 30.98 & 34.34 / 7.48 & 20.04 / 2.87\\
+Archived & 1,517 & 18.80 & 35.44 / 7.43 & 16.40 / 1.93\\
+\bottomrule\end{tabular}\end{center}
+Among the three refits, the 50\,mm grid gave the lowest CNC and
+fused position medians. The 25\,mm grid gave the lowest VLP position
+median on the robot trajectory. These results cover one grid alignment
+and one navigation run.
+\sub{Grid sensitivity on rows 21--319}
+Using the same row-zero initialization on run~10, we compared the
+incremental LSTM, spatial EKF and VLP on 299 common endpoints.
+We recomputed VLP fixes and angular features at each spacing and
+kept the navigation model and the spatial map fixed. In the grid
+replay files, \texttt{run} denotes spacing in millimeters.
+\rows{rlrr}{Grid (mm) & Estimator & Position (mm) & Heading (degrees)}{followup_grid}
+\sub{Random carrier gains on rows 21--319}
+For this check we kept the archived fingerprint model and perturbed
+the four carrier amplitudes independently as described below.
+The table gives the median of 30 sequence medians at 10\% noise
+with the same row-zero initialization and 299 endpoints.
+\rows{lrr}{Estimator & Position (mm) & Heading (degrees)}{followup_rss}
+Without the perturbation, the corresponding position medians were
+19.24\,mm for the incremental LSTM, 12.95\,mm for the spatial EKF
+and 35.44\,mm for VLP.
+\topline{S6\quad Carrier perturbations on the aligned interval}
+For the original LSTM we aligned odometry to Vive at row~19 of run~10
+and scored rows 19--318. We perturbed extracted, averaged carrier
+amplitudes before standardization. We recomputed fixes, course and
+course change, holding the encoder history and both networks fixed.
+Each systematic sweep changed one carrier by $\pm5$, $\pm10$ or
+$\pm20$\% for the entire recording. Both random-gain analyses used
+the same draws (seed 42). At each step we multiplied each amplitude
+independently by $\max(0.01,1+\epsilon)$ with
+$\epsilon\sim\mathcal N(0,\sigma^2)$. For each nonzero $\sigma$ we
+report the median of each error statistic across 30 sequences.
+\begin{center}
+\begin{minipage}[t]{.48\linewidth}\centering\includegraphics[width=\linewidth]{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/single_carrier_rss_sensitivity.pdf}\par Persistent bias on one carrier
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering\includegraphics[width=\linewidth]{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/random_rss_sensitivity.pdf}\par Independent random fluctuations
+\end{minipage}
+\end{center}
+\begin{center}\begin{minipage}{.77\linewidth}\small\centering
+\input{revision_round_1/analysis/outputs/WP4_source_gain_sensitivity/reported_sensitivity_table.tex}
+\end{minipage}\end{center}
+Increasing L2 by 20\% reduced the VLP position median but increased
+the fused position median. At 10\% random noise, median heading error
+rose from $7.43^\circ$ to $14.67^\circ$ for VLP and from $1.66^\circ$
+to $2.96^\circ$ for the original LSTM. Physical interference can also
+affect waveform normalization and other carriers.
+\topline{S7\quad Reference geometry and motion calibration}
+Both transformations use all three calibration points in each run. The table gives RMS residuals in millimeters. We could not link the last file to the closed-loop trials.
+\rows{lrrrr}{Log & Archived planar & Archived 3D & Transposed planar & Transposed 3D}{rms}
+For centered source and target columns $S,T$ and the stored product $ST^\top$, transposing the archived rotation gives the least-squares fit. Rescoring fixed run~10 predictions changes the original position EKF minus LSTM median error gap from 6.58 to 6.49\,mm (6.63 to 6.53\,mm excluding the supplied pose). Main results use the archived rotation.
+\sub{Sensitivity across the ten held-out runs}
+With initial poses, inputs, maps and weights fixed, the transpose
+changed mean run position medians from 27.13 to 27.27\,mm for the
+incremental LSTM and 19.28 to 19.41\,mm for the spatial EKF.
+Across all methods the largest absolute changes in mean run medians
+were 0.206\,mm and $0.0123^\circ$. Only the position $P_{90}$ ranking
+in Table VII changed. The incremental LSTM (49.55 to 49.71\,mm)
+and 20-step solve (49.65 to 49.67\,mm) swapped fourth and fifth
+place. Separately, the mean VLP offset vector on the eight fit
+runs changed by 0.06--0.24\,mm across folds.
+\sub{Lever arm and yaw}
+For 3,387 turns exceeding 320 counts, we subtracted nominal forward
+travel from the tracker displacement and projected the remainder
+onto the change in the forward unit vector, dividing by its squared
+norm. Median arm estimates per run ranged from 69.58 to 70.06\,mm.
+This checks the sign and length under the assumed mounting geometry.
+
+In the closed-loop trials, the straight-motion bearing discrepancy
+combines tracking, motion and mounting effects. For reference heading
+shifts of $-2^\circ$, $0^\circ$ and $+2^\circ$, the mean run heading
+medians were $3.81^\circ$, $3.18^\circ$ and $3.52^\circ$ for the
+incremental LSTM and $2.35^\circ$, $1.54^\circ$ and $2.27^\circ$
+for the spatial EKF.
+
+\sub{Counts and movement}
+For each fold and turn direction, we regressed Vive heading change
+against counts using finite wrapped changes below $175^\circ$ in
+magnitude. The original calibration required requested counts and
+measured turns to agree in sign before residual filtering (Section IV-B).
+
+
+Of 12,823 candidate steps in Vive-guided runs 1--9, 12,732 remained after three-interquartile-range filtering. The movement parser truncated the 445.2-count request to 445, giving 39.8162 counts/cm from the 0.111763566\,m mean (sample SD 1.404\,mm). The closed-loop controller used a nominal distance of 111.755288\,mm. Its negative and positive turn slopes are 0.18814810 and 0.18953362 degrees/count with intercepts $-0.83006664^\circ$ and $1.00308782^\circ$. Applying the same fitting procedure to all ten runs reproduces those coefficients. Replay uses commanded turns and distances derived from successive odometry positions.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Move rows & Total & Nonzero turns & Percent\\\midrule
+Vive-guided runs 1--8 &12,142&3,561&29.3\\
+Closed-loop trials &2,700&1,485&55.0\\
+LSTM control &900&377&41.9\\
+VLP control &900&747&83.0\\
+Odometry control &900&361&40.1\\
+\bottomrule\end{tabular}\end{center}
+\end{document}

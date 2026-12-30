@@ -1,0 +1,34 @@
+% Presentation for the response letter only; the manuscript keeps its journal style.
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{caption}
+\setkeys{Gin}{keepaspectratio}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[breakable,skins]{tcolorbox}
+\definecolor{responseblue}{HTML}{193D59}
+\titleformat{\section}{\Large\bfseries\color{responseblue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{responseblue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{14pt}
+\titlespacing*{\subsection}{0pt}{16pt}{8pt}
+\renewenvironment{quote}{%
+  \begin{tcolorbox}[enhanced,breakable,colback=black!3,colframe=black!18,
+    boxrule=0.3pt,arc=1pt,left=7pt,right=7pt,top=6pt,bottom=6pt,
+    before skip=6pt,after skip=10pt,fontupper=\small]
+}{\end{tcolorbox}}
+\floatplacement{figure}{H}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\renewcommand{\figurename}{Response figure}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Sensors-117101-2026}
+\fancyhead[R]{\small Response to the reviewers}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=10000
+\clubpenalty=10000

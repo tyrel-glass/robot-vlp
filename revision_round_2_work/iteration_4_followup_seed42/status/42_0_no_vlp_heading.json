@@ -1,0 +1,32 @@
+{
+  "job": "42_0_no_vlp_heading",
+  "seed": 42,
+  "fold": 0,
+  "variant": "no_vlp_heading",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stop_run": 9,
+  "train_n": 11982,
+  "valid_n": 661,
+  "started": 1798626766.0614479,
+  "epoch": 224,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798627591.1977909,
+  "best_epoch": 174,
+  "best_val_loss": 0.001268275547772646,
+  "val_loss": 0.0013749839272350073,
+  "restored_loss": 0.001268275547772646,
+  "elapsed": 825.1363151073456,
+  "model": "fits/no_vlp_heading.keras",
+  "history": "fits/no_vlp_heading_history.csv",
+  "results": "fits/no_vlp_heading_replay.csv"
+}

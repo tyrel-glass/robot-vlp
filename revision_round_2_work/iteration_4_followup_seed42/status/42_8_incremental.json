@@ -1,0 +1,32 @@
+{
+  "job": "42_8_incremental",
+  "seed": 42,
+  "fold": 8,
+  "variant": "incremental",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+  ],
+  "stop_run": 9,
+  "train_n": 10579,
+  "valid_n": 661,
+  "started": 1798623910.046958,
+  "epoch": 317,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798624896.966536,
+  "best_epoch": 267,
+  "best_val_loss": 0.0021554932463914156,
+  "val_loss": 0.0024733194150030613,
+  "restored_loss": 0.0021554932463914156,
+  "elapsed": 986.9195501804352,
+  "model": "folds/42/models/loro_b32_e500_fold_08_incremental.keras",
+  "history": "folds/42/results/loro_b32_e500_fold_08_incremental_history.csv",
+  "results": "folds/42/results/loro_b32_e500_fold_08_incremental_trace.csv"
+}

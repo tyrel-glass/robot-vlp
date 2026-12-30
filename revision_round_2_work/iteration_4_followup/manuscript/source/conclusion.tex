@@ -1,0 +1,105 @@
+\section{Computation and Deployment}
+The 12,150 training records yielded 11,958 overlapping windows.
+Collection took an estimated 21.7\,h including programmed delays
+but excluding retries and network overhead. Trial records and
+rounded epoch times suggest about 21.4 active hours for tuning
+and 7.5 minutes for the deployed LSTM (222 epochs). We did not vary the
+training volume to establish the minimum required.
+
+Acquisition, transfer, programmed delays and host computation
+accounted for about 2.2\,s per update, excluding network round
+trips, scheduling and command handling. In separate Apple M3
+CPU tests, median times were 0.099\,ms for processing three
+spectra, 20.67\,ms for VLP standardization and inference and
+20.61\,ms for LSTM prediction.
+
+The four LSTM gates require $4b(a+b)$ multiply-accumulates
+per step for input and hidden widths $a,b$. The two layers
+require 128,000 per 20-sample window, excluding activations,
+normalization and output heads. Each spatial EKF update searches
+12,150 residuals for the 64 nearest positions.
+
+For a float32 ONNX export of the VLP, odometry and LSTM
+pipeline, ST Edge AI Developer Cloud estimated 0.203--1.427\,ms
+per inference, 47,422--47,502 bytes of flash and 3,008--3,104
+bytes of RAM across the NUCLEO-F401RE, G474RE and H743ZI2.
+These estimates apply only to the exported graph. Coverage
+of the full 20-sample computation was unverified. Three ADC
+acquisitions alone take 30.72\,ms. We did not measure onboard
+end-to-end latency or energy.
+
+\Needspace{8\baselineskip}
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+\subsection{Key findings}
+Learned VLP--odometry fusion supported closed-loop navigation
+in the stop-and-measure testbed. In replay, the deployed LSTM
+outperformed the position EKF in median position accuracy on
+every recording. Accounting for systematic VLP bias reversed
+this ordering. The spatial EKF achieved lower position and
+heading medians than the deployed and incremental LSTMs on all nine recordings, giving
+little support for recurrent computation during routine motion.
+
+The deployed LSTM met the recovery criterion in 90 of 150
+simulated captures, with most failures following rotation.
+The incremental LSTM met it in 146 events and reached it
+sooner than the spatial EKF (median 13 versus 24 steps).
+By step~50 the spatial EKF was within tolerance in more
+events (147 versus 129). Only the deployed network controlled
+the robot during the physical capture demonstrations.
+
+\subsection{Limitations}
+One selected trial per path and controller and one physical
+capture per class cannot establish repeatability. Replays reuse
+trajectories and assume fixed movements. The main comparisons
+use known starts. Reference calibration cannot establish tracking
+accuracy in motion or separate misalignment from optical bias.
+
+Folds shared training data and a VLP front end. Runs~1--8 had
+informed architecture selection, with overlapping windows across
+the tuning split. We used the same seed for all refits. The
+replay intervals therefore exclude variation across training seeds.
+Grid tests retained dense validation data and
+used one alignment. Low luminaires, fixed receiver height and
+constant steps limit transfer. Course is unavailable at rest.
+
+\subsection{Future directions}
+Repeated live trials comparing incremental LSTM and spatial EKF
+feedback should randomize controller order, verify reference
+geometry and measure recovery, latency and energy on the same
+hardware.
+
+Variable steps require distance and elapsed time as inputs.
+Continuous operation would require synchronized measurements,
+windows of linear and angular velocity and training across the
+intended speeds and sampling rates. A hybrid filter could learn
+fix covariance from signal quality while retaining explicit
+kinematics \cite{haarnojaBackprop2016}.
+
+Extending room-scale fingerprinting
+\cite{glassAutonomousFingerprintingLarge2021} to navigation
+would require distinct carriers in adjacent lighting cells,
+frequency reuse at sufficient separation and tests at cell
+boundaries. A new layout or coordinate frame would also require
+local training data to adapt the absolute-position model.
+
+\section*{Funding}
+This work received no external funding.
+
+\section*{Conflicts of Interest}
+The authors declare no conflicts of interest.
+
+\section*{Data Availability}
+The original project repository is listed in
+\cite{glassVlpOdometryFusionRepo2025}. The accompanying
+supplement includes recording-level results and a notebook
+for checking the comparisons from saved outputs.
+
+\section*{Author Contributions}
+\textbf{Tyrel Glass}: Conceptualization; methodology; data collection; software; validation; formal analysis; visualization; writing --- original draft; writing --- review and editing.
+
+\textbf{Fakhrul Alam}: Primary supervision; methodology guidance; writing --- review and editing.
+
+\textbf{Daniel Konings}: Secondary supervision; guidance on research direction; embedded feasibility; writing --- review and editing.
+
+\textbf{Mathew Legg}: Secondary supervision; guidance on research direction; writing --- review and editing.

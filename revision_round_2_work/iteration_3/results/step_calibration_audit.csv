@@ -1,0 +1,2 @@
+runs,candidate_steps,retained_steps,rejected_steps,mean_m,sample_sd_mm,counts_per_cm,live_requested_counts,live_nominal_distance_m
+1–9,12823,12732,91,0.11176356631844775,1.4036408449399211,39.81619544351888,445.2,0.11175528785474013

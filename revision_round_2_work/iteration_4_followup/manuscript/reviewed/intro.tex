@@ -1,0 +1,153 @@
+\section{Introduction}
+%-------------------------- BACKGROUND ------------------------
+
+\IEEEPARstart{R}{obots} capable of indoor navigation hold immense utility across various sectors, including manufacturing, logistics, healthcare, and warehouse management \cite{liuReviewSensingTechnologies2024}. The ability to navigate autonomously or semi-autonomously enables robots to perform tasks efficiently and effectively, saving time and
+labor costs. 
+
+Odometry continues to be widely used due to its simplicity, low cost, and proprioceptive nature, which allows it to function without reliance on external infrastructure \cite{siegwartIntroductionAutonomous2011}. It estimates linear and angular displacement from wheel rotations, enabling basic navigation on a broad range of mobile platforms. 
+
+Visible light positioning (VLP) offers a complementary exteroceptive solution. It leverages existing lighting infrastructure to provide centimeter-level positioning accuracy at low cost \cite{afzalanIndoorPositioningBased2019,zhuSurveyIndoorVisible2025,maheepalaLightBasedIndoorPositioning2020}. Its inherent compatibility with smart building ecosystems makes it attractive for deployment in environments such as warehouses, hospitals, and manufacturing facilities.
+
+Odometry and VLP differ in their temporal characteristics. Odometry integrates motion increments to provide continuous position estimates. However, wheel-radius and wheelbase errors, wheel slip, floor roughness, and discretized encoder measurements introduce errors that accumulate over time \cite{chongAccurateOdometryError1997}. In contrast, standalone VLP estimates position from the current signal measurements without integrating motion error, although its estimates can be noisy or spatially biased \cite{afzalanIndoorPositioningBased2019}. These complementary properties motivate their fusion.
+
+This paper investigates VLP--odometry fusion using a long short-term memory (LSTM)
+network that combines their measurement histories. An offline extended Kalman
+filter (EKF) provides a classical comparator using the same observations.
+
+To the best of the authors’ knowledge, this work is among the first to demonstrate closed-loop mobile-robot navigation in which a photodiode-based VLP system supplies planar position and a motion-dependent heading inferred from successive position fixes. While prior VLP studies have primarily focused on position estimation or relied on additional sensing modalities to recover orientation \cite{hsuehRobotIndoorNavigation2018,guanRobotLocalizationNavigation2021,sunTightlyCoupledVLP2025}, the present system obtains a coarse heading during translation without an auxiliary orientation sensor and combines it with encoder information for 2D pose estimation. The heading is derived rather than independently observed and is undefined while stationary. Accordingly, this paper makes the following contributions:
+
+\begin{enumerate}
+    \item A photodiode-based VLP system that provides planar position and infers heading from successive position fixes during motion, supporting closed-loop navigation without an auxiliary orientation sensor;
+    \item A sensor-fusion framework integrating encoder odometry with VLP measurements, with an LSTM fusion model developed and evaluated in closed-loop navigation;
+    \item An evaluation of VLP-only, encoder-odometry-only, and LSTM-based multimodal localization, including an offline comparison with position-only and position-and-heading EKFs, with the latter using heading derived from successive VLP fixes;
+    \item Single-trial closed-loop demonstrations of the LSTM-based fusion method under three physical disturbances, complemented by a multi-event simulated robot-capture analysis;
+    \item An assessment of neural-inference time and memory requirements for deployment on resource-constrained edge devices.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related_work}
+
+
+
+\subsection{Visible Light Positioning (VLP)}
+Visible light positioning exploits existing LED lighting using either photodiode receivers or image sensors. In photodiode-based systems, Received Signal Strength (RSS) is the primary feature because it enables low-cost hardware without requiring infrastructure synchronization. Non-RSS methods such as angle-of-arrival (AOA), time-of-arrival (TOA), and time-difference-of-arrival (TDOA) have also been explored in VLP
+\cite{erogluAOAbasedLocalizationTracking2015,hongAngleofArrivalAOAVisible2020,caoVisibleLightPositioning2024}. However, these methods typically require tighter synchronization, multi-element receivers, or complex calibration. This reduces their practicality for low-cost, real-world robot deployments.
+Most RSS-based PD methods rely on model-based trilateration \cite{alamVisibleLightPositioning2018} or fingerprinting \cite{vongkulbhisalFingerprintingbasedIndoorLocalization2012}. These approaches offer low cost and low latency but are sensitive to receiver tilt and multipath effects \cite{alamIndoorVisibleLight2019}. Camera-based systems identify LEDs and infer position from image geometry, with rolling-shutter and event-based implementations demonstrating centimeter-level accuracy \cite{guanRobotLocalizationNavigation2021,chenNovelVisibleLight2020}.
+Deployment-scale calibration and mapping pipelines have been explored using robots or handheld rigs to estimate LED layouts
+\cite{amstersCalibrationVisibleLight2021,liangLedMapperEfficientAccurate2022}.
+For robotics, camera-based ROS integrations demonstrate accurate localization
+and path execution, whereas PD-only navigation has mostly been shown on
+idealized platforms or in qualitative demos
+\cite{guanRobotLocalizationNavigation2021,chewVisibleLightPositioningBased2024,hsuehRobotIndoorNavigation2018}.
+Evidence remains limited that low-cost PD-only systems can combine VLP position
+with motion-derived heading to support closed-loop navigation with independent
+ground truth.
+
+\subsection{Odometry and Dead Reckoning}
+Wheel-encoder odometry is widely used for mobile
+robots because it is simple and inexpensive, but it accumulates systematic and
+stochastic errors that grow with path length and turning. Classical calibration
+and error modeling (e.g., UMBmark) show path-dependent drift that cannot be
+eliminated without external references \cite{chongAccurateOdometryError1997}.
+This motivates fusing odometry with absolute measurements such as VLP,
+particularly when additional LiDAR or vision systems would increase cost and complexity
+\cite{liuReviewSensingTechnologies2024}.
+
+
+\subsection{Sensor Fusion for Localization}
+Fusion approaches combine short-term odometry with absolute measurements to
+reduce drift. In the VLP domain, tightly coupled VLP/IMU systems and
+data-model hybrids adapt filter confidence under tilt and blockage, improving
+robustness over standalone positioning
+\cite{sunTightlyCoupledVLP2025,wangRobustDataModelDualDrive2025,guanRobustRoboticLocalization2022}. Robotic
+systems have fused VLP with LiDAR-SLAM and wheel odometry in ROS to enable
+navigation, and hybrid RF+VLP schemes provide coarse-to-fine localization
+\cite{guanRobotLocalizationNavigation2021,koningsHVLPHybridVisible2017}. Direct
+model-based VLP fusion has also been demonstrated using extended and iterated
+Kalman filters, although the available state and observation models depend on
+the sensor suite \cite{amstersInDepthAnalysisUnmodulated2019}. Learned RSS-based
+VLP has also used LSTM networks for position and motion-direction estimation
+\cite{shuRealTimeIndoorVisible2024}. Direct
+evaluations of learned sequence models for encoder--VLP fusion on simple robots
+remain scarce.
+The additional sensors used in several of these systems increase complexity and
+calibration requirements, motivating investigation of PD-based VLP fused with
+wheel odometry.
+
+Table~\ref{tab:prior_robotic_vlp} places the present system alongside representative
+robotic VLP studies. The reported errors are retained in each source's original
+definition; they are contextual values rather than a ranking because the receivers,
+reference systems, trajectories, and error statistics differ substantially.
+
+\begin{table*}[!t]
+\caption{Representative robotic VLP systems. Live means that VLP contributed to
+closed-loop robot or platform control; offline localization and open-loop trajectory
+recording are marked separately. Accuracy values preserve the source definitions and
+are not directly interchangeable.\label{tab:prior_robotic_vlp}}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\textwidth}{p{0.105\textwidth}p{0.16\textwidth}p{0.14\textwidth}p{0.13\textwidth}p{0.18\textwidth}X}
+\hline
+\textbf{Study} & \textbf{Light receiver and fusion} & \textbf{Estimated state} & \textbf{Operation} & \textbf{Reference and area} & \textbf{Reported result} \\
+\hline
+Konings et al. \cite{koningsHVLPHybridVisible2017} & PD VLP + Zigbee & Position & Static/offline & Surveyed points; two rooms, $4.8\!\times\!5.7$ and $4.8\!\times\!3.3$ m & Room-1 median error 0.058 m \\
+Hsueh et al. \cite{hsuehRobotIndoorNavigation2018} & PD/VLC commands + wheel encoders & Lamp-defined waypoint and odometry pose & Live navigation & No independent trajectory reference; link range up to approximately 3 m & Qualitative route completion; no numerical localization error \\
+Amsters et al. \cite{amstersInDepthAnalysisUnmodulated2019} & 1 or 5 PDs + wheel odometry, IEKF & Planar pose & Offline localization of recorded motion & Marvelmind ultrasound (nominal 0.02 m); laboratory paths & Mean position error 0.298--0.406 m for fused variants \\
+Guan et al. \cite{guanRobotLocalizationNavigation2021} & Rolling-shutter camera + LiDAR-SLAM + odometry, EKF & Planar pose & Live navigation; dynamic accuracy not reported & Surveyed static points; approximately $8.4\!\times\!4.9$ m & Static fusion mean error 0.0248 m \\
+Guan et al. \cite{guanRobustRoboticLocalization2022} & Rolling-shutter camera + IMU + odometry, EKF & Planar pose & Dynamic localization & Static points; approximately $7.0\!\times\!3.8$ m; no dynamic ground truth & Static fusion mean error 0.0214 m \\
+Chew et al. \cite{chewVisibleLightPositioningBased2024} & PD VLP; CNC orientation used by controller & Position from VLP & Live CNC-platform navigation & CNC reference (0.1 mm resolution); $0.76\!\times\!0.78$ m LED footprint & Median path deviation 0.0059--0.0168 m \\
+Sun et al. \cite{sunTightlyCoupledVLP2025} & Single PD + IMU, graph optimization & Position and attitude; physical tests on a fixed-height floor & Dynamic localization & Robot API or LiDAR--IMU reference; $3.8\!\times\!6.3$ and $6.0\!\times\!8.4$ m & Mean position error 0.096 m in tilt/blockage tests; 0.115 m in large-area test \\
+\textbf{This work} & \textbf{PD fingerprint VLP + wheel odometry, LSTM; offline EKF comparator} & \textbf{Planar pose; heading derived from successive VLP positions} & \textbf{Live LSTM/VLP/odometry navigation; offline EKF} & \textbf{HTC Vive; $1.0\!\times\!0.9$ m CNC testbed} & \textbf{Live LSTM median position error 0.023--0.034 m (steps 201--300)} \\
+\hline
+\end{tabularx}
+\end{table*}
+
+The comparison identifies three aspects that have rarely been evaluated together:
+heading inferred from a PD receiver's position history without an auxiliary
+orientation sensor; closed-loop navigation assessed against independent trajectory
+ground truth; and recurrent VLP--odometry fusion compared with a classical filter
+using the same observations. The present system addresses all three within one
+experimental evaluation.
+
+
+\subsection{Robustness to Perturbations}
+Robustness has typically been evaluated under measurement degradations such as
+LED occlusions, receiver tilt, or multipath, with filtering or graph-based
+estimators mitigating these effects
+\cite{sunTightlyCoupledVLP2025,wangRobustDataModelDualDrive2025}. Some robotic
+VLP systems report dynamic tracking, but few quantify recovery when the robot
+state is externally perturbed during closed-loop navigation or provide
+independent ground truth in such tests
+\cite{guanRobotLocalizationNavigation2021,chewVisibleLightPositioningBased2024}.
+This leaves a gap in understanding how VLP-odometry fusion behaves under
+physical disturbances that break motion model assumptions.
+
+
+\section{Experimental Setup}
+%To build and compare different fusion methods, we adopted a two-step approach for data collection. First, we created a dataset of sequential robot movements—comprising rotations followed by steps—executed using the robot’s odometry-based commands. This dataset includes VLP position estimates and accurate ground truth recordings at each step. Using this dataset, odometry navigation performance was evaluated by reconstructing the robot’s trajectory from a sequence of movement commands (e.g., repeated rotation-step pairs), relying solely on encoder-based estimates without any external correction. The resulting position and heading estimates were then compared to the corresponding ground truth values from the HTC Vive system. A parallel evaluation was conducted for the VLP system by generating trajectories from successive VLP position estimates, with headings derived from the spatial differences between consecutive steps.
+%It is important to note that the objective at this stage is not to evaluate the robot’s ability to navigate a specific path, but rather to collect a long sequence of robot movements along with the necessary information to predict its current state.
+
+%By executing specific forward and rotational movements based on predefined encoder counts, and recording the resulting robot motion using ground-truth measurements, we establish an initial mapping between encoder values and both distance traveled (for steps) and angle turned (for rotations). These mappings are initially coarse estimates, but can be refined with sufficient data to more accurately characterize the robot’s true kinematic behavior.
+
+%Due to the gradual drift inherent in encoder-based odometry, collecting a large, meaningful dataset solely via odometry is challenging. Over time, the accumulated errors can cause the robot to veer off course and potentially collide with the boundaries of the data collection environment. To mitigate this, the ground truth acquired from a Vive system (details of the ground truth system can be found in Section XYZ) is used to assist with navigation. The accurate location and heading information from the ground truth system is used to calculate the necessary adjustments to reach a target point, determining both the required heading change and the proximity at which the point is considered reached. Once the ideal next steps have been computed, the corresponding commands are sent to the robot to execute using encoder-based odometry. Although these movements are not executed perfectly, continuously using the Vive to update the next steps based on the current position and heading ensures that the robot remains close to its intended path, thereby preventing it from going out of bounds and allowing the dataset to be effectively collected.
+
+%The collected dataset is subsequently used to train Long Short-Term Memory (LSTM) network and Extended Kalman Filter (EKF) algorithms to predict the robot’s current position and orientation based on its encoder and VLP history.
+
+%Finally, once these models have been trained, they are deployed in a live setting, where the model outputs themselves are used to determine the next steps required to reach the current target.
+
+
+%VLP showed consistent but large errors, while encoder-based dead reckoning had low per-step error but accumulated drift over time, reducing long-term accuracy
+
+
+%To address the limitations of individual sensors, two fusion models—an Extended Kalman Filter (EKF) and a Long Short-Term Memory (LSTM) network—were implemented to combine the short-term precision of odometry with the long-term stability of VLP.
+
+
+%The training dataset was used to train and evaluate the various positioning methods, but offline testing was only indicative—prediction errors had no effect on subsequent steps, which were based on ground-truth data from the Vive system.
+
+%In contrast, during \textbf{live} testing (see Section \_), errors in estimated position or heading directly influenced the robot's movements, as control commands depended on these estimates. Thus, offline results reflect positioning accuracy but not compatibility with closed-loop navigation.
+
+
+% ===================================================================================================================================================
+% ==================================================== INTRO END    =================================================================================
+% ===================================================================================================================================================

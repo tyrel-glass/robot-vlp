@@ -1,0 +1,1 @@
+These files are the comparison inputs from the pre-rerun supplementary ZIP built on 30 December 2026 at 20:55 NZDT. They are kept separate so that updating the working manuscript cannot change the reference results used by the checks. The original training files, matched capture records and model checkpoints remain in the parent iteration_4_followup working folder.

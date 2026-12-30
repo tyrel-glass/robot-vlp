@@ -1,0 +1,1201 @@
+condition,method,scenario,event,position_threshold_mm,consecutive_steps,first_confirmation,inside_at_50
+Capture,Incremental LSTM,Combined,101,60,3,7.0,False
+Capture,Incremental LSTM,Combined,101,50,5,9.0,False
+Capture,Incremental LSTM,Combined,102,60,3,6.0,True
+Capture,Incremental LSTM,Combined,102,50,5,8.0,True
+Capture,Incremental LSTM,Combined,103,60,3,7.0,True
+Capture,Incremental LSTM,Combined,103,50,5,9.0,True
+Capture,Incremental LSTM,Combined,104,60,3,6.0,False
+Capture,Incremental LSTM,Combined,104,50,5,8.0,False
+Capture,Incremental LSTM,Combined,105,60,3,13.0,True
+Capture,Incremental LSTM,Combined,105,50,5,15.0,True
+Capture,Incremental LSTM,Combined,106,60,3,8.0,True
+Capture,Incremental LSTM,Combined,106,50,5,10.0,True
+Capture,Incremental LSTM,Combined,107,60,3,8.0,True
+Capture,Incremental LSTM,Combined,107,50,5,18.0,True
+Capture,Incremental LSTM,Combined,108,60,3,5.0,True
+Capture,Incremental LSTM,Combined,108,50,5,12.0,True
+Capture,Incremental LSTM,Combined,109,60,3,9.0,True
+Capture,Incremental LSTM,Combined,109,50,5,11.0,True
+Capture,Incremental LSTM,Combined,110,60,3,10.0,True
+Capture,Incremental LSTM,Combined,110,50,5,12.0,True
+Capture,Incremental LSTM,Combined,111,60,3,7.0,True
+Capture,Incremental LSTM,Combined,111,50,5,9.0,True
+Capture,Incremental LSTM,Combined,112,60,3,6.0,False
+Capture,Incremental LSTM,Combined,112,50,5,8.0,False
+Capture,Incremental LSTM,Combined,113,60,3,5.0,True
+Capture,Incremental LSTM,Combined,113,50,5,7.0,True
+Capture,Incremental LSTM,Combined,114,60,3,5.0,True
+Capture,Incremental LSTM,Combined,114,50,5,11.0,True
+Capture,Incremental LSTM,Combined,115,60,3,6.0,True
+Capture,Incremental LSTM,Combined,115,50,5,8.0,True
+Capture,Incremental LSTM,Combined,116,60,3,7.0,True
+Capture,Incremental LSTM,Combined,116,50,5,9.0,True
+Capture,Incremental LSTM,Combined,117,60,3,7.0,True
+Capture,Incremental LSTM,Combined,117,50,5,10.0,True
+Capture,Incremental LSTM,Combined,118,60,3,4.0,True
+Capture,Incremental LSTM,Combined,118,50,5,30.0,True
+Capture,Incremental LSTM,Combined,119,60,3,9.0,True
+Capture,Incremental LSTM,Combined,119,50,5,11.0,True
+Capture,Incremental LSTM,Combined,120,60,3,9.0,True
+Capture,Incremental LSTM,Combined,120,50,5,11.0,True
+Capture,Incremental LSTM,Combined,121,60,3,10.0,True
+Capture,Incremental LSTM,Combined,121,50,5,18.0,True
+Capture,Incremental LSTM,Combined,122,60,3,4.0,True
+Capture,Incremental LSTM,Combined,122,50,5,6.0,True
+Capture,Incremental LSTM,Combined,123,60,3,7.0,True
+Capture,Incremental LSTM,Combined,123,50,5,15.0,True
+Capture,Incremental LSTM,Combined,124,60,3,5.0,False
+Capture,Incremental LSTM,Combined,124,50,5,7.0,False
+Capture,Incremental LSTM,Combined,125,60,3,7.0,True
+Capture,Incremental LSTM,Combined,125,50,5,10.0,True
+Capture,Incremental LSTM,Combined,126,60,3,5.0,True
+Capture,Incremental LSTM,Combined,126,50,5,9.0,True
+Capture,Incremental LSTM,Combined,127,60,3,9.0,True
+Capture,Incremental LSTM,Combined,127,50,5,30.0,False
+Capture,Incremental LSTM,Combined,128,60,3,7.0,True
+Capture,Incremental LSTM,Combined,128,50,5,9.0,True
+Capture,Incremental LSTM,Combined,129,60,3,9.0,True
+Capture,Incremental LSTM,Combined,129,50,5,11.0,True
+Capture,Incremental LSTM,Combined,130,60,3,7.0,True
+Capture,Incremental LSTM,Combined,130,50,5,27.0,False
+Capture,Incremental LSTM,Combined,131,60,3,9.0,True
+Capture,Incremental LSTM,Combined,131,50,5,11.0,True
+Capture,Incremental LSTM,Combined,132,60,3,10.0,True
+Capture,Incremental LSTM,Combined,132,50,5,12.0,True
+Capture,Incremental LSTM,Combined,133,60,3,8.0,True
+Capture,Incremental LSTM,Combined,133,50,5,10.0,True
+Capture,Incremental LSTM,Combined,134,60,3,9.0,True
+Capture,Incremental LSTM,Combined,134,50,5,17.0,True
+Capture,Incremental LSTM,Combined,135,60,3,8.0,True
+Capture,Incremental LSTM,Combined,135,50,5,10.0,True
+Capture,Incremental LSTM,Combined,136,60,3,7.0,True
+Capture,Incremental LSTM,Combined,136,50,5,11.0,False
+Capture,Incremental LSTM,Combined,137,60,3,8.0,True
+Capture,Incremental LSTM,Combined,137,50,5,10.0,True
+Capture,Incremental LSTM,Combined,138,60,3,7.0,True
+Capture,Incremental LSTM,Combined,138,50,5,9.0,True
+Capture,Incremental LSTM,Combined,139,60,3,10.0,True
+Capture,Incremental LSTM,Combined,139,50,5,12.0,True
+Capture,Incremental LSTM,Combined,140,60,3,4.0,True
+Capture,Incremental LSTM,Combined,140,50,5,6.0,True
+Capture,Incremental LSTM,Combined,141,60,3,9.0,True
+Capture,Incremental LSTM,Combined,141,50,5,11.0,True
+Capture,Incremental LSTM,Combined,142,60,3,6.0,True
+Capture,Incremental LSTM,Combined,142,50,5,8.0,False
+Capture,Incremental LSTM,Combined,143,60,3,7.0,True
+Capture,Incremental LSTM,Combined,143,50,5,9.0,True
+Capture,Incremental LSTM,Combined,144,60,3,8.0,True
+Capture,Incremental LSTM,Combined,144,50,5,10.0,True
+Capture,Incremental LSTM,Combined,145,60,3,9.0,False
+Capture,Incremental LSTM,Combined,145,50,5,16.0,False
+Capture,Incremental LSTM,Combined,146,60,3,7.0,True
+Capture,Incremental LSTM,Combined,146,50,5,9.0,True
+Capture,Incremental LSTM,Combined,147,60,3,7.0,True
+Capture,Incremental LSTM,Combined,147,50,5,9.0,True
+Capture,Incremental LSTM,Combined,148,60,3,10.0,True
+Capture,Incremental LSTM,Combined,148,50,5,12.0,True
+Capture,Incremental LSTM,Combined,149,60,3,6.0,True
+Capture,Incremental LSTM,Combined,149,50,5,20.0,True
+Capture,Incremental LSTM,Combined,150,60,3,7.0,True
+Capture,Incremental LSTM,Combined,150,50,5,14.0,False
+Capture,Incremental LSTM,Rotation only,51,60,3,8.0,True
+Capture,Incremental LSTM,Rotation only,51,50,5,10.0,True
+Capture,Incremental LSTM,Rotation only,52,60,3,8.0,True
+Capture,Incremental LSTM,Rotation only,52,50,5,10.0,True
+Capture,Incremental LSTM,Rotation only,53,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,53,50,5,7.0,False
+Capture,Incremental LSTM,Rotation only,54,60,3,8.0,True
+Capture,Incremental LSTM,Rotation only,54,50,5,10.0,True
+Capture,Incremental LSTM,Rotation only,55,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,55,50,5,13.0,True
+Capture,Incremental LSTM,Rotation only,56,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,56,50,5,7.0,True
+Capture,Incremental LSTM,Rotation only,57,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,57,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,58,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,58,50,5,18.0,True
+Capture,Incremental LSTM,Rotation only,59,60,3,10.0,False
+Capture,Incremental LSTM,Rotation only,59,50,5,21.0,False
+Capture,Incremental LSTM,Rotation only,60,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,60,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,61,60,3,9.0,True
+Capture,Incremental LSTM,Rotation only,61,50,5,11.0,True
+Capture,Incremental LSTM,Rotation only,62,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,62,50,5,8.0,False
+Capture,Incremental LSTM,Rotation only,63,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,63,50,5,24.0,True
+Capture,Incremental LSTM,Rotation only,64,60,3,12.0,False
+Capture,Incremental LSTM,Rotation only,64,50,5,19.0,False
+Capture,Incremental LSTM,Rotation only,65,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,65,50,5,12.0,True
+Capture,Incremental LSTM,Rotation only,66,60,3,9.0,True
+Capture,Incremental LSTM,Rotation only,66,50,5,11.0,True
+Capture,Incremental LSTM,Rotation only,67,60,3,7.0,True
+Capture,Incremental LSTM,Rotation only,67,50,5,9.0,True
+Capture,Incremental LSTM,Rotation only,68,60,3,4.0,True
+Capture,Incremental LSTM,Rotation only,68,50,5,10.0,True
+Capture,Incremental LSTM,Rotation only,69,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,69,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,70,60,3,9.0,False
+Capture,Incremental LSTM,Rotation only,70,50,5,14.0,False
+Capture,Incremental LSTM,Rotation only,71,60,3,10.0,True
+Capture,Incremental LSTM,Rotation only,71,50,5,35.0,True
+Capture,Incremental LSTM,Rotation only,72,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,72,50,5,7.0,True
+Capture,Incremental LSTM,Rotation only,73,60,3,4.0,True
+Capture,Incremental LSTM,Rotation only,73,50,5,12.0,True
+Capture,Incremental LSTM,Rotation only,74,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,74,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,75,60,3,4.0,False
+Capture,Incremental LSTM,Rotation only,75,50,5,6.0,False
+Capture,Incremental LSTM,Rotation only,76,60,3,7.0,True
+Capture,Incremental LSTM,Rotation only,76,50,5,18.0,True
+Capture,Incremental LSTM,Rotation only,77,60,3,7.0,True
+Capture,Incremental LSTM,Rotation only,77,50,5,9.0,True
+Capture,Incremental LSTM,Rotation only,78,60,3,10.0,True
+Capture,Incremental LSTM,Rotation only,78,50,5,12.0,True
+Capture,Incremental LSTM,Rotation only,79,60,3,14.0,False
+Capture,Incremental LSTM,Rotation only,79,50,5,33.0,False
+Capture,Incremental LSTM,Rotation only,80,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,80,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,81,60,3,7.0,True
+Capture,Incremental LSTM,Rotation only,81,50,5,9.0,True
+Capture,Incremental LSTM,Rotation only,82,60,3,3.0,False
+Capture,Incremental LSTM,Rotation only,82,50,5,19.0,False
+Capture,Incremental LSTM,Rotation only,83,60,3,4.0,True
+Capture,Incremental LSTM,Rotation only,83,50,5,6.0,True
+Capture,Incremental LSTM,Rotation only,84,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,84,50,5,7.0,True
+Capture,Incremental LSTM,Rotation only,85,60,3,10.0,True
+Capture,Incremental LSTM,Rotation only,85,50,5,29.0,True
+Capture,Incremental LSTM,Rotation only,86,60,3,9.0,True
+Capture,Incremental LSTM,Rotation only,86,50,5,11.0,True
+Capture,Incremental LSTM,Rotation only,87,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,87,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,88,60,3,8.0,False
+Capture,Incremental LSTM,Rotation only,88,50,5,10.0,False
+Capture,Incremental LSTM,Rotation only,89,60,3,5.0,False
+Capture,Incremental LSTM,Rotation only,89,50,5,7.0,False
+Capture,Incremental LSTM,Rotation only,90,60,3,4.0,True
+Capture,Incremental LSTM,Rotation only,90,50,5,6.0,True
+Capture,Incremental LSTM,Rotation only,91,60,3,5.0,True
+Capture,Incremental LSTM,Rotation only,91,50,5,7.0,True
+Capture,Incremental LSTM,Rotation only,92,60,3,9.0,False
+Capture,Incremental LSTM,Rotation only,92,50,5,18.0,False
+Capture,Incremental LSTM,Rotation only,93,60,3,10.0,True
+Capture,Incremental LSTM,Rotation only,93,50,5,12.0,True
+Capture,Incremental LSTM,Rotation only,94,60,3,10.0,True
+Capture,Incremental LSTM,Rotation only,94,50,5,13.0,True
+Capture,Incremental LSTM,Rotation only,95,60,3,9.0,False
+Capture,Incremental LSTM,Rotation only,95,50,5,11.0,False
+Capture,Incremental LSTM,Rotation only,96,60,3,3.0,True
+Capture,Incremental LSTM,Rotation only,96,50,5,24.0,True
+Capture,Incremental LSTM,Rotation only,97,60,3,6.0,True
+Capture,Incremental LSTM,Rotation only,97,50,5,8.0,True
+Capture,Incremental LSTM,Rotation only,98,60,3,7.0,True
+Capture,Incremental LSTM,Rotation only,98,50,5,9.0,True
+Capture,Incremental LSTM,Rotation only,99,60,3,11.0,True
+Capture,Incremental LSTM,Rotation only,99,50,5,13.0,True
+Capture,Incremental LSTM,Rotation only,100,60,3,8.0,True
+Capture,Incremental LSTM,Rotation only,100,50,5,inf,True
+Capture,Incremental LSTM,Translation only,1,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,1,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,2,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,2,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,3,60,3,9.0,True
+Capture,Incremental LSTM,Translation only,3,50,5,38.0,True
+Capture,Incremental LSTM,Translation only,4,60,3,8.0,True
+Capture,Incremental LSTM,Translation only,4,50,5,14.0,True
+Capture,Incremental LSTM,Translation only,5,60,3,8.0,True
+Capture,Incremental LSTM,Translation only,5,50,5,10.0,True
+Capture,Incremental LSTM,Translation only,6,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,6,50,5,28.0,True
+Capture,Incremental LSTM,Translation only,7,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,7,50,5,10.0,True
+Capture,Incremental LSTM,Translation only,8,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,8,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,9,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,9,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,10,60,3,9.0,True
+Capture,Incremental LSTM,Translation only,10,50,5,11.0,True
+Capture,Incremental LSTM,Translation only,11,60,3,10.0,True
+Capture,Incremental LSTM,Translation only,11,50,5,12.0,True
+Capture,Incremental LSTM,Translation only,12,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,12,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,13,60,3,10.0,False
+Capture,Incremental LSTM,Translation only,13,50,5,12.0,False
+Capture,Incremental LSTM,Translation only,14,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,14,50,5,17.0,True
+Capture,Incremental LSTM,Translation only,15,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,15,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,16,60,3,10.0,True
+Capture,Incremental LSTM,Translation only,16,50,5,12.0,False
+Capture,Incremental LSTM,Translation only,17,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,17,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,18,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,18,50,5,19.0,True
+Capture,Incremental LSTM,Translation only,19,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,19,50,5,14.0,True
+Capture,Incremental LSTM,Translation only,20,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,20,50,5,7.0,True
+Capture,Incremental LSTM,Translation only,21,60,3,13.0,True
+Capture,Incremental LSTM,Translation only,21,50,5,19.0,True
+Capture,Incremental LSTM,Translation only,22,60,3,10.0,False
+Capture,Incremental LSTM,Translation only,22,50,5,12.0,False
+Capture,Incremental LSTM,Translation only,23,60,3,8.0,True
+Capture,Incremental LSTM,Translation only,23,50,5,10.0,True
+Capture,Incremental LSTM,Translation only,24,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,24,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,25,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,25,50,5,20.0,True
+Capture,Incremental LSTM,Translation only,26,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,26,50,5,13.0,True
+Capture,Incremental LSTM,Translation only,27,60,3,7.0,False
+Capture,Incremental LSTM,Translation only,27,50,5,44.0,False
+Capture,Incremental LSTM,Translation only,28,60,3,10.0,True
+Capture,Incremental LSTM,Translation only,28,50,5,12.0,False
+Capture,Incremental LSTM,Translation only,29,60,3,8.0,True
+Capture,Incremental LSTM,Translation only,29,50,5,10.0,True
+Capture,Incremental LSTM,Translation only,30,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,30,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,31,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,31,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,32,60,3,10.0,True
+Capture,Incremental LSTM,Translation only,32,50,5,12.0,True
+Capture,Incremental LSTM,Translation only,33,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,33,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,34,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,34,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,35,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,35,50,5,11.0,True
+Capture,Incremental LSTM,Translation only,36,60,3,16.0,False
+Capture,Incremental LSTM,Translation only,36,50,5,27.0,False
+Capture,Incremental LSTM,Translation only,37,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,37,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,38,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,38,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,39,60,3,14.0,True
+Capture,Incremental LSTM,Translation only,39,50,5,16.0,True
+Capture,Incremental LSTM,Translation only,40,60,3,9.0,True
+Capture,Incremental LSTM,Translation only,40,50,5,11.0,True
+Capture,Incremental LSTM,Translation only,41,60,3,12.0,True
+Capture,Incremental LSTM,Translation only,41,50,5,14.0,True
+Capture,Incremental LSTM,Translation only,42,60,3,8.0,False
+Capture,Incremental LSTM,Translation only,42,50,5,10.0,False
+Capture,Incremental LSTM,Translation only,43,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,43,50,5,16.0,True
+Capture,Incremental LSTM,Translation only,44,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,44,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,45,60,3,19.0,False
+Capture,Incremental LSTM,Translation only,45,50,5,inf,False
+Capture,Incremental LSTM,Translation only,46,60,3,6.0,True
+Capture,Incremental LSTM,Translation only,46,50,5,8.0,True
+Capture,Incremental LSTM,Translation only,47,60,3,5.0,True
+Capture,Incremental LSTM,Translation only,47,50,5,7.0,True
+Capture,Incremental LSTM,Translation only,48,60,3,4.0,False
+Capture,Incremental LSTM,Translation only,48,50,5,7.0,False
+Capture,Incremental LSTM,Translation only,49,60,3,7.0,True
+Capture,Incremental LSTM,Translation only,49,50,5,9.0,True
+Capture,Incremental LSTM,Translation only,50,60,3,4.0,True
+Capture,Incremental LSTM,Translation only,50,50,5,6.0,True
+Capture,Position EKF,Combined,101,60,3,33.0,True
+Capture,Position EKF,Combined,101,50,5,35.0,True
+Capture,Position EKF,Combined,102,60,3,30.0,True
+Capture,Position EKF,Combined,102,50,5,32.0,True
+Capture,Position EKF,Combined,103,60,3,28.0,False
+Capture,Position EKF,Combined,103,50,5,34.0,False
+Capture,Position EKF,Combined,104,60,3,28.0,True
+Capture,Position EKF,Combined,104,50,5,34.0,True
+Capture,Position EKF,Combined,105,60,3,35.0,True
+Capture,Position EKF,Combined,105,50,5,47.0,True
+Capture,Position EKF,Combined,106,60,3,36.0,True
+Capture,Position EKF,Combined,106,50,5,47.0,True
+Capture,Position EKF,Combined,107,60,3,21.0,True
+Capture,Position EKF,Combined,107,50,5,33.0,True
+Capture,Position EKF,Combined,108,60,3,23.0,True
+Capture,Position EKF,Combined,108,50,5,26.0,True
+Capture,Position EKF,Combined,109,60,3,29.0,True
+Capture,Position EKF,Combined,109,50,5,inf,False
+Capture,Position EKF,Combined,110,60,3,30.0,True
+Capture,Position EKF,Combined,110,50,5,33.0,True
+Capture,Position EKF,Combined,111,60,3,29.0,True
+Capture,Position EKF,Combined,111,50,5,33.0,True
+Capture,Position EKF,Combined,112,60,3,20.0,True
+Capture,Position EKF,Combined,112,50,5,32.0,True
+Capture,Position EKF,Combined,113,60,3,26.0,True
+Capture,Position EKF,Combined,113,50,5,29.0,True
+Capture,Position EKF,Combined,114,60,3,37.0,True
+Capture,Position EKF,Combined,114,50,5,inf,True
+Capture,Position EKF,Combined,115,60,3,33.0,True
+Capture,Position EKF,Combined,115,50,5,35.0,True
+Capture,Position EKF,Combined,116,60,3,27.0,True
+Capture,Position EKF,Combined,116,50,5,29.0,True
+Capture,Position EKF,Combined,117,60,3,21.0,True
+Capture,Position EKF,Combined,117,50,5,23.0,True
+Capture,Position EKF,Combined,118,60,3,30.0,True
+Capture,Position EKF,Combined,118,50,5,32.0,True
+Capture,Position EKF,Combined,119,60,3,28.0,True
+Capture,Position EKF,Combined,119,50,5,33.0,True
+Capture,Position EKF,Combined,120,60,3,29.0,True
+Capture,Position EKF,Combined,120,50,5,32.0,True
+Capture,Position EKF,Combined,121,60,3,22.0,True
+Capture,Position EKF,Combined,121,50,5,24.0,True
+Capture,Position EKF,Combined,122,60,3,29.0,True
+Capture,Position EKF,Combined,122,50,5,31.0,True
+Capture,Position EKF,Combined,123,60,3,32.0,True
+Capture,Position EKF,Combined,123,50,5,48.0,True
+Capture,Position EKF,Combined,124,60,3,32.0,True
+Capture,Position EKF,Combined,124,50,5,34.0,True
+Capture,Position EKF,Combined,125,60,3,28.0,True
+Capture,Position EKF,Combined,125,50,5,30.0,True
+Capture,Position EKF,Combined,126,60,3,26.0,True
+Capture,Position EKF,Combined,126,50,5,30.0,False
+Capture,Position EKF,Combined,127,60,3,27.0,True
+Capture,Position EKF,Combined,127,50,5,30.0,True
+Capture,Position EKF,Combined,128,60,3,29.0,True
+Capture,Position EKF,Combined,128,50,5,33.0,True
+Capture,Position EKF,Combined,129,60,3,28.0,True
+Capture,Position EKF,Combined,129,50,5,30.0,True
+Capture,Position EKF,Combined,130,60,3,27.0,True
+Capture,Position EKF,Combined,130,50,5,29.0,False
+Capture,Position EKF,Combined,131,60,3,32.0,True
+Capture,Position EKF,Combined,131,50,5,34.0,True
+Capture,Position EKF,Combined,132,60,3,31.0,True
+Capture,Position EKF,Combined,132,50,5,inf,False
+Capture,Position EKF,Combined,133,60,3,24.0,True
+Capture,Position EKF,Combined,133,50,5,31.0,True
+Capture,Position EKF,Combined,134,60,3,23.0,True
+Capture,Position EKF,Combined,134,50,5,36.0,True
+Capture,Position EKF,Combined,135,60,3,28.0,True
+Capture,Position EKF,Combined,135,50,5,30.0,True
+Capture,Position EKF,Combined,136,60,3,19.0,False
+Capture,Position EKF,Combined,136,50,5,21.0,False
+Capture,Position EKF,Combined,137,60,3,25.0,True
+Capture,Position EKF,Combined,137,50,5,32.0,True
+Capture,Position EKF,Combined,138,60,3,27.0,True
+Capture,Position EKF,Combined,138,50,5,32.0,True
+Capture,Position EKF,Combined,139,60,3,19.0,True
+Capture,Position EKF,Combined,139,50,5,23.0,False
+Capture,Position EKF,Combined,140,60,3,27.0,True
+Capture,Position EKF,Combined,140,50,5,31.0,True
+Capture,Position EKF,Combined,141,60,3,29.0,True
+Capture,Position EKF,Combined,141,50,5,31.0,True
+Capture,Position EKF,Combined,142,60,3,31.0,True
+Capture,Position EKF,Combined,142,50,5,38.0,True
+Capture,Position EKF,Combined,143,60,3,22.0,True
+Capture,Position EKF,Combined,143,50,5,32.0,True
+Capture,Position EKF,Combined,144,60,3,32.0,True
+Capture,Position EKF,Combined,144,50,5,35.0,False
+Capture,Position EKF,Combined,145,60,3,37.0,False
+Capture,Position EKF,Combined,145,50,5,39.0,False
+Capture,Position EKF,Combined,146,60,3,31.0,True
+Capture,Position EKF,Combined,146,50,5,33.0,True
+Capture,Position EKF,Combined,147,60,3,31.0,True
+Capture,Position EKF,Combined,147,50,5,34.0,True
+Capture,Position EKF,Combined,148,60,3,25.0,False
+Capture,Position EKF,Combined,148,50,5,28.0,False
+Capture,Position EKF,Combined,149,60,3,30.0,True
+Capture,Position EKF,Combined,149,50,5,37.0,True
+Capture,Position EKF,Combined,150,60,3,31.0,True
+Capture,Position EKF,Combined,150,50,5,37.0,False
+Capture,Position EKF,Rotation only,51,60,3,27.0,True
+Capture,Position EKF,Rotation only,51,50,5,29.0,True
+Capture,Position EKF,Rotation only,52,60,3,30.0,True
+Capture,Position EKF,Rotation only,52,50,5,32.0,True
+Capture,Position EKF,Rotation only,53,60,3,20.0,True
+Capture,Position EKF,Rotation only,53,50,5,37.0,False
+Capture,Position EKF,Rotation only,54,60,3,30.0,True
+Capture,Position EKF,Rotation only,54,50,5,33.0,True
+Capture,Position EKF,Rotation only,55,60,3,27.0,True
+Capture,Position EKF,Rotation only,55,50,5,35.0,True
+Capture,Position EKF,Rotation only,56,60,3,34.0,True
+Capture,Position EKF,Rotation only,56,50,5,36.0,True
+Capture,Position EKF,Rotation only,57,60,3,21.0,True
+Capture,Position EKF,Rotation only,57,50,5,33.0,True
+Capture,Position EKF,Rotation only,58,60,3,33.0,True
+Capture,Position EKF,Rotation only,58,50,5,36.0,True
+Capture,Position EKF,Rotation only,59,60,3,22.0,False
+Capture,Position EKF,Rotation only,59,50,5,24.0,False
+Capture,Position EKF,Rotation only,60,60,3,27.0,True
+Capture,Position EKF,Rotation only,60,50,5,31.0,True
+Capture,Position EKF,Rotation only,61,60,3,29.0,True
+Capture,Position EKF,Rotation only,61,50,5,31.0,True
+Capture,Position EKF,Rotation only,62,60,3,25.0,True
+Capture,Position EKF,Rotation only,62,50,5,27.0,True
+Capture,Position EKF,Rotation only,63,60,3,36.0,True
+Capture,Position EKF,Rotation only,63,50,5,45.0,True
+Capture,Position EKF,Rotation only,64,60,3,33.0,True
+Capture,Position EKF,Rotation only,64,50,5,36.0,False
+Capture,Position EKF,Rotation only,65,60,3,25.0,True
+Capture,Position EKF,Rotation only,65,50,5,28.0,True
+Capture,Position EKF,Rotation only,66,60,3,25.0,True
+Capture,Position EKF,Rotation only,66,50,5,44.0,True
+Capture,Position EKF,Rotation only,67,60,3,30.0,True
+Capture,Position EKF,Rotation only,67,50,5,34.0,True
+Capture,Position EKF,Rotation only,68,60,3,10.0,True
+Capture,Position EKF,Rotation only,68,50,5,18.0,True
+Capture,Position EKF,Rotation only,69,60,3,27.0,True
+Capture,Position EKF,Rotation only,69,50,5,31.0,True
+Capture,Position EKF,Rotation only,70,60,3,29.0,True
+Capture,Position EKF,Rotation only,70,50,5,32.0,False
+Capture,Position EKF,Rotation only,71,60,3,26.0,True
+Capture,Position EKF,Rotation only,71,50,5,35.0,True
+Capture,Position EKF,Rotation only,72,60,3,31.0,True
+Capture,Position EKF,Rotation only,72,50,5,33.0,True
+Capture,Position EKF,Rotation only,73,60,3,40.0,True
+Capture,Position EKF,Rotation only,73,50,5,42.0,True
+Capture,Position EKF,Rotation only,74,60,3,24.0,True
+Capture,Position EKF,Rotation only,74,50,5,26.0,True
+Capture,Position EKF,Rotation only,75,60,3,23.0,True
+Capture,Position EKF,Rotation only,75,50,5,38.0,True
+Capture,Position EKF,Rotation only,76,60,3,21.0,True
+Capture,Position EKF,Rotation only,76,50,5,23.0,True
+Capture,Position EKF,Rotation only,77,60,3,24.0,True
+Capture,Position EKF,Rotation only,77,50,5,32.0,False
+Capture,Position EKF,Rotation only,78,60,3,29.0,True
+Capture,Position EKF,Rotation only,78,50,5,31.0,True
+Capture,Position EKF,Rotation only,79,60,3,28.0,True
+Capture,Position EKF,Rotation only,79,50,5,43.0,True
+Capture,Position EKF,Rotation only,80,60,3,27.0,True
+Capture,Position EKF,Rotation only,80,50,5,38.0,True
+Capture,Position EKF,Rotation only,81,60,3,27.0,True
+Capture,Position EKF,Rotation only,81,50,5,29.0,True
+Capture,Position EKF,Rotation only,82,60,3,31.0,True
+Capture,Position EKF,Rotation only,82,50,5,33.0,True
+Capture,Position EKF,Rotation only,83,60,3,23.0,True
+Capture,Position EKF,Rotation only,83,50,5,49.0,True
+Capture,Position EKF,Rotation only,84,60,3,19.0,True
+Capture,Position EKF,Rotation only,84,50,5,22.0,True
+Capture,Position EKF,Rotation only,85,60,3,25.0,True
+Capture,Position EKF,Rotation only,85,50,5,31.0,True
+Capture,Position EKF,Rotation only,86,60,3,29.0,True
+Capture,Position EKF,Rotation only,86,50,5,31.0,True
+Capture,Position EKF,Rotation only,87,60,3,21.0,True
+Capture,Position EKF,Rotation only,87,50,5,23.0,True
+Capture,Position EKF,Rotation only,88,60,3,30.0,True
+Capture,Position EKF,Rotation only,88,50,5,48.0,True
+Capture,Position EKF,Rotation only,89,60,3,33.0,True
+Capture,Position EKF,Rotation only,89,50,5,35.0,True
+Capture,Position EKF,Rotation only,90,60,3,33.0,True
+Capture,Position EKF,Rotation only,90,50,5,44.0,True
+Capture,Position EKF,Rotation only,91,60,3,32.0,True
+Capture,Position EKF,Rotation only,91,50,5,35.0,True
+Capture,Position EKF,Rotation only,92,60,3,30.0,True
+Capture,Position EKF,Rotation only,92,50,5,40.0,True
+Capture,Position EKF,Rotation only,93,60,3,29.0,True
+Capture,Position EKF,Rotation only,93,50,5,31.0,False
+Capture,Position EKF,Rotation only,94,60,3,29.0,True
+Capture,Position EKF,Rotation only,94,50,5,31.0,True
+Capture,Position EKF,Rotation only,95,60,3,20.0,False
+Capture,Position EKF,Rotation only,95,50,5,22.0,False
+Capture,Position EKF,Rotation only,96,60,3,29.0,True
+Capture,Position EKF,Rotation only,96,50,5,32.0,True
+Capture,Position EKF,Rotation only,97,60,3,32.0,True
+Capture,Position EKF,Rotation only,97,50,5,44.0,True
+Capture,Position EKF,Rotation only,98,60,3,23.0,True
+Capture,Position EKF,Rotation only,98,50,5,30.0,True
+Capture,Position EKF,Rotation only,99,60,3,23.0,True
+Capture,Position EKF,Rotation only,99,50,5,26.0,True
+Capture,Position EKF,Rotation only,100,60,3,50.0,True
+Capture,Position EKF,Rotation only,100,50,5,inf,False
+Capture,Position EKF,Translation only,1,60,3,26.0,True
+Capture,Position EKF,Translation only,1,50,5,37.0,True
+Capture,Position EKF,Translation only,2,60,3,18.0,True
+Capture,Position EKF,Translation only,2,50,5,31.0,True
+Capture,Position EKF,Translation only,3,60,3,10.0,True
+Capture,Position EKF,Translation only,3,50,5,13.0,True
+Capture,Position EKF,Translation only,4,60,3,22.0,True
+Capture,Position EKF,Translation only,4,50,5,39.0,True
+Capture,Position EKF,Translation only,5,60,3,24.0,True
+Capture,Position EKF,Translation only,5,50,5,36.0,False
+Capture,Position EKF,Translation only,6,60,3,24.0,True
+Capture,Position EKF,Translation only,6,50,5,31.0,True
+Capture,Position EKF,Translation only,7,60,3,13.0,True
+Capture,Position EKF,Translation only,7,50,5,16.0,True
+Capture,Position EKF,Translation only,8,60,3,25.0,True
+Capture,Position EKF,Translation only,8,50,5,28.0,True
+Capture,Position EKF,Translation only,9,60,3,8.0,True
+Capture,Position EKF,Translation only,9,50,5,10.0,True
+Capture,Position EKF,Translation only,10,60,3,7.0,True
+Capture,Position EKF,Translation only,10,50,5,10.0,True
+Capture,Position EKF,Translation only,11,60,3,17.0,True
+Capture,Position EKF,Translation only,11,50,5,28.0,True
+Capture,Position EKF,Translation only,12,60,3,10.0,True
+Capture,Position EKF,Translation only,12,50,5,12.0,False
+Capture,Position EKF,Translation only,13,60,3,23.0,True
+Capture,Position EKF,Translation only,13,50,5,46.0,True
+Capture,Position EKF,Translation only,14,60,3,22.0,True
+Capture,Position EKF,Translation only,14,50,5,35.0,True
+Capture,Position EKF,Translation only,15,60,3,9.0,True
+Capture,Position EKF,Translation only,15,50,5,15.0,True
+Capture,Position EKF,Translation only,16,60,3,18.0,True
+Capture,Position EKF,Translation only,16,50,5,22.0,False
+Capture,Position EKF,Translation only,17,60,3,13.0,True
+Capture,Position EKF,Translation only,17,50,5,17.0,True
+Capture,Position EKF,Translation only,18,60,3,13.0,True
+Capture,Position EKF,Translation only,18,50,5,42.0,True
+Capture,Position EKF,Translation only,19,60,3,17.0,True
+Capture,Position EKF,Translation only,19,50,5,34.0,True
+Capture,Position EKF,Translation only,20,60,3,16.0,True
+Capture,Position EKF,Translation only,20,50,5,22.0,True
+Capture,Position EKF,Translation only,21,60,3,19.0,True
+Capture,Position EKF,Translation only,21,50,5,30.0,True
+Capture,Position EKF,Translation only,22,60,3,16.0,True
+Capture,Position EKF,Translation only,22,50,5,18.0,False
+Capture,Position EKF,Translation only,23,60,3,8.0,True
+Capture,Position EKF,Translation only,23,50,5,11.0,True
+Capture,Position EKF,Translation only,24,60,3,19.0,True
+Capture,Position EKF,Translation only,24,50,5,30.0,True
+Capture,Position EKF,Translation only,25,60,3,13.0,True
+Capture,Position EKF,Translation only,25,50,5,16.0,True
+Capture,Position EKF,Translation only,26,60,3,11.0,True
+Capture,Position EKF,Translation only,26,50,5,13.0,False
+Capture,Position EKF,Translation only,27,60,3,35.0,True
+Capture,Position EKF,Translation only,27,50,5,40.0,False
+Capture,Position EKF,Translation only,28,60,3,21.0,True
+Capture,Position EKF,Translation only,28,50,5,38.0,True
+Capture,Position EKF,Translation only,29,60,3,11.0,True
+Capture,Position EKF,Translation only,29,50,5,19.0,True
+Capture,Position EKF,Translation only,30,60,3,11.0,True
+Capture,Position EKF,Translation only,30,50,5,19.0,True
+Capture,Position EKF,Translation only,31,60,3,14.0,True
+Capture,Position EKF,Translation only,31,50,5,16.0,True
+Capture,Position EKF,Translation only,32,60,3,11.0,True
+Capture,Position EKF,Translation only,32,50,5,19.0,True
+Capture,Position EKF,Translation only,33,60,3,21.0,True
+Capture,Position EKF,Translation only,33,50,5,31.0,True
+Capture,Position EKF,Translation only,34,60,3,12.0,True
+Capture,Position EKF,Translation only,34,50,5,21.0,True
+Capture,Position EKF,Translation only,35,60,3,16.0,True
+Capture,Position EKF,Translation only,35,50,5,38.0,True
+Capture,Position EKF,Translation only,36,60,3,25.0,False
+Capture,Position EKF,Translation only,36,50,5,28.0,False
+Capture,Position EKF,Translation only,37,60,3,6.0,True
+Capture,Position EKF,Translation only,37,50,5,12.0,True
+Capture,Position EKF,Translation only,38,60,3,23.0,True
+Capture,Position EKF,Translation only,38,50,5,30.0,True
+Capture,Position EKF,Translation only,39,60,3,15.0,True
+Capture,Position EKF,Translation only,39,50,5,17.0,True
+Capture,Position EKF,Translation only,40,60,3,22.0,True
+Capture,Position EKF,Translation only,40,50,5,25.0,True
+Capture,Position EKF,Translation only,41,60,3,31.0,True
+Capture,Position EKF,Translation only,41,50,5,35.0,True
+Capture,Position EKF,Translation only,42,60,3,18.0,True
+Capture,Position EKF,Translation only,42,50,5,20.0,True
+Capture,Position EKF,Translation only,43,60,3,12.0,True
+Capture,Position EKF,Translation only,43,50,5,16.0,True
+Capture,Position EKF,Translation only,44,60,3,14.0,True
+Capture,Position EKF,Translation only,44,50,5,34.0,True
+Capture,Position EKF,Translation only,45,60,3,47.0,True
+Capture,Position EKF,Translation only,45,50,5,inf,True
+Capture,Position EKF,Translation only,46,60,3,6.0,True
+Capture,Position EKF,Translation only,46,50,5,9.0,True
+Capture,Position EKF,Translation only,47,60,3,8.0,True
+Capture,Position EKF,Translation only,47,50,5,10.0,True
+Capture,Position EKF,Translation only,48,60,3,10.0,True
+Capture,Position EKF,Translation only,48,50,5,22.0,False
+Capture,Position EKF,Translation only,49,60,3,20.0,True
+Capture,Position EKF,Translation only,49,50,5,22.0,False
+Capture,Position EKF,Translation only,50,60,3,11.0,True
+Capture,Position EKF,Translation only,50,50,5,18.0,True
+Nominal,Incremental LSTM,Combined,101,60,3,3.0,False
+Nominal,Incremental LSTM,Combined,101,50,5,5.0,False
+Nominal,Incremental LSTM,Combined,102,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,102,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,103,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,103,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,104,60,3,6.0,False
+Nominal,Incremental LSTM,Combined,104,50,5,8.0,False
+Nominal,Incremental LSTM,Combined,105,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,105,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,106,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,106,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,107,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,107,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,108,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,108,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,109,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,109,50,5,9.0,True
+Nominal,Incremental LSTM,Combined,110,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,110,50,5,12.0,True
+Nominal,Incremental LSTM,Combined,111,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,111,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,112,60,3,7.0,False
+Nominal,Incremental LSTM,Combined,112,50,5,9.0,False
+Nominal,Incremental LSTM,Combined,113,60,3,4.0,True
+Nominal,Incremental LSTM,Combined,113,50,5,6.0,True
+Nominal,Incremental LSTM,Combined,114,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,114,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,115,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,115,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,116,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,116,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,117,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,117,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,118,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,118,50,5,30.0,True
+Nominal,Incremental LSTM,Combined,119,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,119,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,120,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,120,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,121,60,3,7.0,True
+Nominal,Incremental LSTM,Combined,121,50,5,9.0,True
+Nominal,Incremental LSTM,Combined,122,60,3,6.0,True
+Nominal,Incremental LSTM,Combined,122,50,5,18.0,True
+Nominal,Incremental LSTM,Combined,123,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,123,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,124,60,3,6.0,False
+Nominal,Incremental LSTM,Combined,124,50,5,8.0,False
+Nominal,Incremental LSTM,Combined,125,60,3,5.0,True
+Nominal,Incremental LSTM,Combined,125,50,5,8.0,True
+Nominal,Incremental LSTM,Combined,126,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,126,50,5,9.0,True
+Nominal,Incremental LSTM,Combined,127,60,3,20.0,True
+Nominal,Incremental LSTM,Combined,127,50,5,30.0,False
+Nominal,Incremental LSTM,Combined,128,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,128,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,129,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,129,50,5,11.0,True
+Nominal,Incremental LSTM,Combined,130,60,3,7.0,True
+Nominal,Incremental LSTM,Combined,130,50,5,27.0,False
+Nominal,Incremental LSTM,Combined,131,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,131,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,132,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,132,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,133,60,3,7.0,True
+Nominal,Incremental LSTM,Combined,133,50,5,9.0,True
+Nominal,Incremental LSTM,Combined,134,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,134,50,5,10.0,True
+Nominal,Incremental LSTM,Combined,135,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,135,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,136,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,136,50,5,5.0,False
+Nominal,Incremental LSTM,Combined,137,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,137,50,5,12.0,True
+Nominal,Incremental LSTM,Combined,138,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,138,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,139,60,3,10.0,True
+Nominal,Incremental LSTM,Combined,139,50,5,50.0,True
+Nominal,Incremental LSTM,Combined,140,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,140,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,141,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,141,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,142,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,142,50,5,5.0,False
+Nominal,Incremental LSTM,Combined,143,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,143,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,144,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,144,50,5,5.0,True
+Nominal,Incremental LSTM,Combined,145,60,3,14.0,False
+Nominal,Incremental LSTM,Combined,145,50,5,16.0,False
+Nominal,Incremental LSTM,Combined,146,60,3,6.0,True
+Nominal,Incremental LSTM,Combined,146,50,5,8.0,True
+Nominal,Incremental LSTM,Combined,147,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,147,50,5,6.0,True
+Nominal,Incremental LSTM,Combined,148,60,3,10.0,True
+Nominal,Incremental LSTM,Combined,148,50,5,26.0,True
+Nominal,Incremental LSTM,Combined,149,60,3,5.0,True
+Nominal,Incremental LSTM,Combined,149,50,5,7.0,True
+Nominal,Incremental LSTM,Combined,150,60,3,3.0,True
+Nominal,Incremental LSTM,Combined,150,50,5,5.0,False
+Nominal,Incremental LSTM,Rotation only,51,60,3,5.0,True
+Nominal,Incremental LSTM,Rotation only,51,50,5,7.0,True
+Nominal,Incremental LSTM,Rotation only,52,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,52,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,53,60,3,6.0,True
+Nominal,Incremental LSTM,Rotation only,53,50,5,26.0,False
+Nominal,Incremental LSTM,Rotation only,54,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,54,50,5,10.0,True
+Nominal,Incremental LSTM,Rotation only,55,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,55,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,56,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,56,50,5,13.0,True
+Nominal,Incremental LSTM,Rotation only,57,60,3,6.0,True
+Nominal,Incremental LSTM,Rotation only,57,50,5,8.0,True
+Nominal,Incremental LSTM,Rotation only,58,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,58,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,59,60,3,10.0,False
+Nominal,Incremental LSTM,Rotation only,59,50,5,21.0,False
+Nominal,Incremental LSTM,Rotation only,60,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,60,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,61,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,61,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,62,60,3,5.0,True
+Nominal,Incremental LSTM,Rotation only,62,50,5,7.0,False
+Nominal,Incremental LSTM,Rotation only,63,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,63,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,64,60,3,3.0,False
+Nominal,Incremental LSTM,Rotation only,64,50,5,19.0,False
+Nominal,Incremental LSTM,Rotation only,65,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,65,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,66,60,3,8.0,True
+Nominal,Incremental LSTM,Rotation only,66,50,5,11.0,True
+Nominal,Incremental LSTM,Rotation only,67,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,67,50,5,8.0,True
+Nominal,Incremental LSTM,Rotation only,68,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,68,50,5,10.0,True
+Nominal,Incremental LSTM,Rotation only,69,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,69,50,5,6.0,True
+Nominal,Incremental LSTM,Rotation only,70,60,3,3.0,False
+Nominal,Incremental LSTM,Rotation only,70,50,5,5.0,False
+Nominal,Incremental LSTM,Rotation only,71,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,71,50,5,35.0,True
+Nominal,Incremental LSTM,Rotation only,72,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,72,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,73,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,73,50,5,12.0,True
+Nominal,Incremental LSTM,Rotation only,74,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,74,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,75,60,3,3.0,False
+Nominal,Incremental LSTM,Rotation only,75,50,5,5.0,False
+Nominal,Incremental LSTM,Rotation only,76,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,76,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,77,60,3,6.0,True
+Nominal,Incremental LSTM,Rotation only,77,50,5,8.0,True
+Nominal,Incremental LSTM,Rotation only,78,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,78,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,79,60,3,4.0,False
+Nominal,Incremental LSTM,Rotation only,79,50,5,6.0,False
+Nominal,Incremental LSTM,Rotation only,80,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,80,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,81,60,3,5.0,True
+Nominal,Incremental LSTM,Rotation only,81,50,5,7.0,True
+Nominal,Incremental LSTM,Rotation only,82,60,3,3.0,False
+Nominal,Incremental LSTM,Rotation only,82,50,5,19.0,False
+Nominal,Incremental LSTM,Rotation only,83,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,83,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,84,60,3,6.0,True
+Nominal,Incremental LSTM,Rotation only,84,50,5,8.0,True
+Nominal,Incremental LSTM,Rotation only,85,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,85,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,86,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,86,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,87,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,87,50,5,6.0,True
+Nominal,Incremental LSTM,Rotation only,88,60,3,3.0,False
+Nominal,Incremental LSTM,Rotation only,88,50,5,5.0,False
+Nominal,Incremental LSTM,Rotation only,89,60,3,8.0,False
+Nominal,Incremental LSTM,Rotation only,89,50,5,10.0,False
+Nominal,Incremental LSTM,Rotation only,90,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,90,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,91,60,3,4.0,True
+Nominal,Incremental LSTM,Rotation only,91,50,5,6.0,True
+Nominal,Incremental LSTM,Rotation only,92,60,3,9.0,False
+Nominal,Incremental LSTM,Rotation only,92,50,5,18.0,False
+Nominal,Incremental LSTM,Rotation only,93,60,3,9.0,True
+Nominal,Incremental LSTM,Rotation only,93,50,5,11.0,True
+Nominal,Incremental LSTM,Rotation only,94,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,94,50,5,12.0,True
+Nominal,Incremental LSTM,Rotation only,95,60,3,9.0,False
+Nominal,Incremental LSTM,Rotation only,95,50,5,11.0,False
+Nominal,Incremental LSTM,Rotation only,96,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,96,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,97,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,97,50,5,5.0,True
+Nominal,Incremental LSTM,Rotation only,98,60,3,6.0,True
+Nominal,Incremental LSTM,Rotation only,98,50,5,8.0,True
+Nominal,Incremental LSTM,Rotation only,99,60,3,3.0,True
+Nominal,Incremental LSTM,Rotation only,99,50,5,12.0,True
+Nominal,Incremental LSTM,Rotation only,100,60,3,22.0,True
+Nominal,Incremental LSTM,Rotation only,100,50,5,inf,True
+Nominal,Incremental LSTM,Translation only,1,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,1,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,2,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,2,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,3,60,3,4.0,True
+Nominal,Incremental LSTM,Translation only,3,50,5,11.0,True
+Nominal,Incremental LSTM,Translation only,4,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,4,50,5,14.0,True
+Nominal,Incremental LSTM,Translation only,5,60,3,7.0,True
+Nominal,Incremental LSTM,Translation only,5,50,5,9.0,True
+Nominal,Incremental LSTM,Translation only,6,60,3,6.0,True
+Nominal,Incremental LSTM,Translation only,6,50,5,8.0,True
+Nominal,Incremental LSTM,Translation only,7,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,7,50,5,9.0,True
+Nominal,Incremental LSTM,Translation only,8,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,8,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,9,60,3,6.0,True
+Nominal,Incremental LSTM,Translation only,9,50,5,8.0,True
+Nominal,Incremental LSTM,Translation only,10,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,10,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,11,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,11,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,12,60,3,7.0,True
+Nominal,Incremental LSTM,Translation only,12,50,5,9.0,True
+Nominal,Incremental LSTM,Translation only,13,60,3,3.0,False
+Nominal,Incremental LSTM,Translation only,13,50,5,5.0,False
+Nominal,Incremental LSTM,Translation only,14,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,14,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,15,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,15,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,16,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,16,50,5,5.0,False
+Nominal,Incremental LSTM,Translation only,17,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,17,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,18,60,3,5.0,True
+Nominal,Incremental LSTM,Translation only,18,50,5,7.0,True
+Nominal,Incremental LSTM,Translation only,19,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,19,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,20,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,20,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,21,60,3,12.0,True
+Nominal,Incremental LSTM,Translation only,21,50,5,19.0,True
+Nominal,Incremental LSTM,Translation only,22,60,3,3.0,False
+Nominal,Incremental LSTM,Translation only,22,50,5,5.0,False
+Nominal,Incremental LSTM,Translation only,23,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,23,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,24,60,3,5.0,True
+Nominal,Incremental LSTM,Translation only,24,50,5,7.0,True
+Nominal,Incremental LSTM,Translation only,25,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,25,50,5,13.0,True
+Nominal,Incremental LSTM,Translation only,26,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,26,50,5,7.0,True
+Nominal,Incremental LSTM,Translation only,27,60,3,7.0,False
+Nominal,Incremental LSTM,Translation only,27,50,5,44.0,False
+Nominal,Incremental LSTM,Translation only,28,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,28,50,5,5.0,False
+Nominal,Incremental LSTM,Translation only,29,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,29,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,30,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,30,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,31,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,31,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,32,60,3,9.0,True
+Nominal,Incremental LSTM,Translation only,32,50,5,11.0,True
+Nominal,Incremental LSTM,Translation only,33,60,3,6.0,True
+Nominal,Incremental LSTM,Translation only,33,50,5,8.0,True
+Nominal,Incremental LSTM,Translation only,34,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,34,50,5,11.0,True
+Nominal,Incremental LSTM,Translation only,35,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,35,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,36,60,3,16.0,False
+Nominal,Incremental LSTM,Translation only,36,50,5,27.0,False
+Nominal,Incremental LSTM,Translation only,37,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,37,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,38,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,38,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,39,60,3,5.0,True
+Nominal,Incremental LSTM,Translation only,39,50,5,16.0,True
+Nominal,Incremental LSTM,Translation only,40,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,40,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,41,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,41,50,5,14.0,True
+Nominal,Incremental LSTM,Translation only,42,60,3,4.0,False
+Nominal,Incremental LSTM,Translation only,42,50,5,6.0,False
+Nominal,Incremental LSTM,Translation only,43,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,43,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,44,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,44,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,45,60,3,19.0,False
+Nominal,Incremental LSTM,Translation only,45,50,5,inf,False
+Nominal,Incremental LSTM,Translation only,46,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,46,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,47,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,47,50,5,5.0,True
+Nominal,Incremental LSTM,Translation only,48,60,3,4.0,False
+Nominal,Incremental LSTM,Translation only,48,50,5,6.0,False
+Nominal,Incremental LSTM,Translation only,49,60,3,3.0,True
+Nominal,Incremental LSTM,Translation only,49,50,5,9.0,True
+Nominal,Incremental LSTM,Translation only,50,60,3,5.0,True
+Nominal,Incremental LSTM,Translation only,50,50,5,7.0,True
+Nominal,Position EKF,Combined,101,60,3,3.0,True
+Nominal,Position EKF,Combined,101,50,5,5.0,False
+Nominal,Position EKF,Combined,102,60,3,3.0,True
+Nominal,Position EKF,Combined,102,50,5,5.0,True
+Nominal,Position EKF,Combined,103,60,3,3.0,True
+Nominal,Position EKF,Combined,103,50,5,5.0,False
+Nominal,Position EKF,Combined,104,60,3,3.0,True
+Nominal,Position EKF,Combined,104,50,5,5.0,True
+Nominal,Position EKF,Combined,105,60,3,3.0,True
+Nominal,Position EKF,Combined,105,50,5,5.0,True
+Nominal,Position EKF,Combined,106,60,3,3.0,True
+Nominal,Position EKF,Combined,106,50,5,5.0,True
+Nominal,Position EKF,Combined,107,60,3,3.0,True
+Nominal,Position EKF,Combined,107,50,5,8.0,True
+Nominal,Position EKF,Combined,108,60,3,3.0,True
+Nominal,Position EKF,Combined,108,50,5,5.0,True
+Nominal,Position EKF,Combined,109,60,3,3.0,True
+Nominal,Position EKF,Combined,109,50,5,6.0,False
+Nominal,Position EKF,Combined,110,60,3,3.0,True
+Nominal,Position EKF,Combined,110,50,5,5.0,True
+Nominal,Position EKF,Combined,111,60,3,3.0,True
+Nominal,Position EKF,Combined,111,50,5,5.0,True
+Nominal,Position EKF,Combined,112,60,3,5.0,True
+Nominal,Position EKF,Combined,112,50,5,7.0,True
+Nominal,Position EKF,Combined,113,60,3,3.0,True
+Nominal,Position EKF,Combined,113,50,5,10.0,True
+Nominal,Position EKF,Combined,114,60,3,3.0,True
+Nominal,Position EKF,Combined,114,50,5,7.0,True
+Nominal,Position EKF,Combined,115,60,3,3.0,True
+Nominal,Position EKF,Combined,115,50,5,5.0,True
+Nominal,Position EKF,Combined,116,60,3,3.0,True
+Nominal,Position EKF,Combined,116,50,5,5.0,True
+Nominal,Position EKF,Combined,117,60,3,3.0,True
+Nominal,Position EKF,Combined,117,50,5,5.0,True
+Nominal,Position EKF,Combined,118,60,3,3.0,True
+Nominal,Position EKF,Combined,118,50,5,5.0,True
+Nominal,Position EKF,Combined,119,60,3,3.0,True
+Nominal,Position EKF,Combined,119,50,5,7.0,True
+Nominal,Position EKF,Combined,120,60,3,3.0,True
+Nominal,Position EKF,Combined,120,50,5,5.0,True
+Nominal,Position EKF,Combined,121,60,3,4.0,True
+Nominal,Position EKF,Combined,121,50,5,10.0,True
+Nominal,Position EKF,Combined,122,60,3,3.0,True
+Nominal,Position EKF,Combined,122,50,5,5.0,True
+Nominal,Position EKF,Combined,123,60,3,3.0,True
+Nominal,Position EKF,Combined,123,50,5,5.0,True
+Nominal,Position EKF,Combined,124,60,3,3.0,True
+Nominal,Position EKF,Combined,124,50,5,5.0,True
+Nominal,Position EKF,Combined,125,60,3,3.0,True
+Nominal,Position EKF,Combined,125,50,5,6.0,True
+Nominal,Position EKF,Combined,126,60,3,3.0,True
+Nominal,Position EKF,Combined,126,50,5,5.0,False
+Nominal,Position EKF,Combined,127,60,3,21.0,True
+Nominal,Position EKF,Combined,127,50,5,26.0,True
+Nominal,Position EKF,Combined,128,60,3,3.0,True
+Nominal,Position EKF,Combined,128,50,5,5.0,True
+Nominal,Position EKF,Combined,129,60,3,3.0,True
+Nominal,Position EKF,Combined,129,50,5,5.0,True
+Nominal,Position EKF,Combined,130,60,3,3.0,True
+Nominal,Position EKF,Combined,130,50,5,38.0,False
+Nominal,Position EKF,Combined,131,60,3,3.0,True
+Nominal,Position EKF,Combined,131,50,5,9.0,True
+Nominal,Position EKF,Combined,132,60,3,3.0,True
+Nominal,Position EKF,Combined,132,50,5,inf,False
+Nominal,Position EKF,Combined,133,60,3,3.0,True
+Nominal,Position EKF,Combined,133,50,5,5.0,True
+Nominal,Position EKF,Combined,134,60,3,9.0,True
+Nominal,Position EKF,Combined,134,50,5,14.0,True
+Nominal,Position EKF,Combined,135,60,3,3.0,True
+Nominal,Position EKF,Combined,135,50,5,9.0,True
+Nominal,Position EKF,Combined,136,60,3,3.0,False
+Nominal,Position EKF,Combined,136,50,5,5.0,False
+Nominal,Position EKF,Combined,137,60,3,3.0,True
+Nominal,Position EKF,Combined,137,50,5,5.0,True
+Nominal,Position EKF,Combined,138,60,3,3.0,True
+Nominal,Position EKF,Combined,138,50,5,5.0,True
+Nominal,Position EKF,Combined,139,60,3,11.0,True
+Nominal,Position EKF,Combined,139,50,5,18.0,False
+Nominal,Position EKF,Combined,140,60,3,3.0,True
+Nominal,Position EKF,Combined,140,50,5,5.0,True
+Nominal,Position EKF,Combined,141,60,3,3.0,True
+Nominal,Position EKF,Combined,141,50,5,5.0,True
+Nominal,Position EKF,Combined,142,60,3,3.0,True
+Nominal,Position EKF,Combined,142,50,5,5.0,True
+Nominal,Position EKF,Combined,143,60,3,3.0,True
+Nominal,Position EKF,Combined,143,50,5,9.0,True
+Nominal,Position EKF,Combined,144,60,3,3.0,True
+Nominal,Position EKF,Combined,144,50,5,5.0,False
+Nominal,Position EKF,Combined,145,60,3,12.0,False
+Nominal,Position EKF,Combined,145,50,5,15.0,False
+Nominal,Position EKF,Combined,146,60,3,3.0,True
+Nominal,Position EKF,Combined,146,50,5,5.0,True
+Nominal,Position EKF,Combined,147,60,3,3.0,True
+Nominal,Position EKF,Combined,147,50,5,10.0,True
+Nominal,Position EKF,Combined,148,60,3,3.0,False
+Nominal,Position EKF,Combined,148,50,5,5.0,False
+Nominal,Position EKF,Combined,149,60,3,3.0,True
+Nominal,Position EKF,Combined,149,50,5,5.0,True
+Nominal,Position EKF,Combined,150,60,3,3.0,True
+Nominal,Position EKF,Combined,150,50,5,5.0,False
+Nominal,Position EKF,Rotation only,51,60,3,3.0,True
+Nominal,Position EKF,Rotation only,51,50,5,5.0,True
+Nominal,Position EKF,Rotation only,52,60,3,3.0,True
+Nominal,Position EKF,Rotation only,52,50,5,5.0,True
+Nominal,Position EKF,Rotation only,53,60,3,3.0,False
+Nominal,Position EKF,Rotation only,53,50,5,37.0,False
+Nominal,Position EKF,Rotation only,54,60,3,3.0,True
+Nominal,Position EKF,Rotation only,54,50,5,5.0,True
+Nominal,Position EKF,Rotation only,55,60,3,3.0,True
+Nominal,Position EKF,Rotation only,55,50,5,5.0,True
+Nominal,Position EKF,Rotation only,56,60,3,3.0,True
+Nominal,Position EKF,Rotation only,56,50,5,10.0,True
+Nominal,Position EKF,Rotation only,57,60,3,3.0,True
+Nominal,Position EKF,Rotation only,57,50,5,5.0,True
+Nominal,Position EKF,Rotation only,58,60,3,3.0,True
+Nominal,Position EKF,Rotation only,58,50,5,5.0,True
+Nominal,Position EKF,Rotation only,59,60,3,3.0,False
+Nominal,Position EKF,Rotation only,59,50,5,11.0,False
+Nominal,Position EKF,Rotation only,60,60,3,3.0,True
+Nominal,Position EKF,Rotation only,60,50,5,5.0,True
+Nominal,Position EKF,Rotation only,61,60,3,3.0,True
+Nominal,Position EKF,Rotation only,61,50,5,5.0,True
+Nominal,Position EKF,Rotation only,62,60,3,3.0,True
+Nominal,Position EKF,Rotation only,62,50,5,8.0,True
+Nominal,Position EKF,Rotation only,63,60,3,3.0,True
+Nominal,Position EKF,Rotation only,63,50,5,5.0,True
+Nominal,Position EKF,Rotation only,64,60,3,3.0,True
+Nominal,Position EKF,Rotation only,64,50,5,5.0,False
+Nominal,Position EKF,Rotation only,65,60,3,3.0,True
+Nominal,Position EKF,Rotation only,65,50,5,5.0,True
+Nominal,Position EKF,Rotation only,66,60,3,3.0,True
+Nominal,Position EKF,Rotation only,66,50,5,13.0,True
+Nominal,Position EKF,Rotation only,67,60,3,6.0,True
+Nominal,Position EKF,Rotation only,67,50,5,11.0,True
+Nominal,Position EKF,Rotation only,68,60,3,3.0,True
+Nominal,Position EKF,Rotation only,68,50,5,5.0,True
+Nominal,Position EKF,Rotation only,69,60,3,3.0,True
+Nominal,Position EKF,Rotation only,69,50,5,5.0,True
+Nominal,Position EKF,Rotation only,70,60,3,3.0,True
+Nominal,Position EKF,Rotation only,70,50,5,18.0,False
+Nominal,Position EKF,Rotation only,71,60,3,3.0,True
+Nominal,Position EKF,Rotation only,71,50,5,7.0,True
+Nominal,Position EKF,Rotation only,72,60,3,3.0,True
+Nominal,Position EKF,Rotation only,72,50,5,5.0,True
+Nominal,Position EKF,Rotation only,73,60,3,3.0,True
+Nominal,Position EKF,Rotation only,73,50,5,5.0,True
+Nominal,Position EKF,Rotation only,74,60,3,3.0,True
+Nominal,Position EKF,Rotation only,74,50,5,5.0,True
+Nominal,Position EKF,Rotation only,75,60,3,3.0,True
+Nominal,Position EKF,Rotation only,75,50,5,5.0,True
+Nominal,Position EKF,Rotation only,76,60,3,3.0,True
+Nominal,Position EKF,Rotation only,76,50,5,5.0,True
+Nominal,Position EKF,Rotation only,77,60,3,3.0,True
+Nominal,Position EKF,Rotation only,77,50,5,5.0,False
+Nominal,Position EKF,Rotation only,78,60,3,3.0,True
+Nominal,Position EKF,Rotation only,78,50,5,5.0,True
+Nominal,Position EKF,Rotation only,79,60,3,3.0,True
+Nominal,Position EKF,Rotation only,79,50,5,5.0,True
+Nominal,Position EKF,Rotation only,80,60,3,3.0,True
+Nominal,Position EKF,Rotation only,80,50,5,5.0,True
+Nominal,Position EKF,Rotation only,81,60,3,3.0,True
+Nominal,Position EKF,Rotation only,81,50,5,5.0,True
+Nominal,Position EKF,Rotation only,82,60,3,3.0,True
+Nominal,Position EKF,Rotation only,82,50,5,5.0,True
+Nominal,Position EKF,Rotation only,83,60,3,3.0,True
+Nominal,Position EKF,Rotation only,83,50,5,5.0,True
+Nominal,Position EKF,Rotation only,84,60,3,4.0,True
+Nominal,Position EKF,Rotation only,84,50,5,9.0,True
+Nominal,Position EKF,Rotation only,85,60,3,3.0,True
+Nominal,Position EKF,Rotation only,85,50,5,10.0,True
+Nominal,Position EKF,Rotation only,86,60,3,3.0,True
+Nominal,Position EKF,Rotation only,86,50,5,5.0,True
+Nominal,Position EKF,Rotation only,87,60,3,4.0,True
+Nominal,Position EKF,Rotation only,87,50,5,8.0,True
+Nominal,Position EKF,Rotation only,88,60,3,3.0,True
+Nominal,Position EKF,Rotation only,88,50,5,5.0,True
+Nominal,Position EKF,Rotation only,89,60,3,3.0,True
+Nominal,Position EKF,Rotation only,89,50,5,18.0,True
+Nominal,Position EKF,Rotation only,90,60,3,3.0,True
+Nominal,Position EKF,Rotation only,90,50,5,16.0,True
+Nominal,Position EKF,Rotation only,91,60,3,3.0,True
+Nominal,Position EKF,Rotation only,91,50,5,5.0,True
+Nominal,Position EKF,Rotation only,92,60,3,11.0,True
+Nominal,Position EKF,Rotation only,92,50,5,31.0,True
+Nominal,Position EKF,Rotation only,93,60,3,3.0,True
+Nominal,Position EKF,Rotation only,93,50,5,11.0,False
+Nominal,Position EKF,Rotation only,94,60,3,3.0,True
+Nominal,Position EKF,Rotation only,94,50,5,5.0,True
+Nominal,Position EKF,Rotation only,95,60,3,7.0,False
+Nominal,Position EKF,Rotation only,95,50,5,36.0,False
+Nominal,Position EKF,Rotation only,96,60,3,3.0,True
+Nominal,Position EKF,Rotation only,96,50,5,5.0,True
+Nominal,Position EKF,Rotation only,97,60,3,3.0,True
+Nominal,Position EKF,Rotation only,97,50,5,5.0,True
+Nominal,Position EKF,Rotation only,98,60,3,3.0,True
+Nominal,Position EKF,Rotation only,98,50,5,5.0,True
+Nominal,Position EKF,Rotation only,99,60,3,3.0,True
+Nominal,Position EKF,Rotation only,99,50,5,7.0,True
+Nominal,Position EKF,Rotation only,100,60,3,3.0,True
+Nominal,Position EKF,Rotation only,100,50,5,5.0,False
+Nominal,Position EKF,Translation only,1,60,3,3.0,True
+Nominal,Position EKF,Translation only,1,50,5,5.0,True
+Nominal,Position EKF,Translation only,2,60,3,3.0,True
+Nominal,Position EKF,Translation only,2,50,5,5.0,True
+Nominal,Position EKF,Translation only,3,60,3,7.0,True
+Nominal,Position EKF,Translation only,3,50,5,9.0,True
+Nominal,Position EKF,Translation only,4,60,3,3.0,True
+Nominal,Position EKF,Translation only,4,50,5,5.0,True
+Nominal,Position EKF,Translation only,5,60,3,3.0,True
+Nominal,Position EKF,Translation only,5,50,5,10.0,False
+Nominal,Position EKF,Translation only,6,60,3,3.0,True
+Nominal,Position EKF,Translation only,6,50,5,9.0,True
+Nominal,Position EKF,Translation only,7,60,3,3.0,True
+Nominal,Position EKF,Translation only,7,50,5,6.0,True
+Nominal,Position EKF,Translation only,8,60,3,3.0,True
+Nominal,Position EKF,Translation only,8,50,5,5.0,True
+Nominal,Position EKF,Translation only,9,60,3,3.0,True
+Nominal,Position EKF,Translation only,9,50,5,5.0,False
+Nominal,Position EKF,Translation only,10,60,3,3.0,True
+Nominal,Position EKF,Translation only,10,50,5,7.0,True
+Nominal,Position EKF,Translation only,11,60,3,3.0,True
+Nominal,Position EKF,Translation only,11,50,5,5.0,True
+Nominal,Position EKF,Translation only,12,60,3,3.0,True
+Nominal,Position EKF,Translation only,12,50,5,24.0,False
+Nominal,Position EKF,Translation only,13,60,3,3.0,True
+Nominal,Position EKF,Translation only,13,50,5,5.0,True
+Nominal,Position EKF,Translation only,14,60,3,3.0,True
+Nominal,Position EKF,Translation only,14,50,5,8.0,True
+Nominal,Position EKF,Translation only,15,60,3,3.0,True
+Nominal,Position EKF,Translation only,15,50,5,5.0,True
+Nominal,Position EKF,Translation only,16,60,3,3.0,True
+Nominal,Position EKF,Translation only,16,50,5,7.0,False
+Nominal,Position EKF,Translation only,17,60,3,3.0,True
+Nominal,Position EKF,Translation only,17,50,5,7.0,False
+Nominal,Position EKF,Translation only,18,60,3,3.0,True
+Nominal,Position EKF,Translation only,18,50,5,5.0,True
+Nominal,Position EKF,Translation only,19,60,3,3.0,True
+Nominal,Position EKF,Translation only,19,50,5,5.0,True
+Nominal,Position EKF,Translation only,20,60,3,3.0,True
+Nominal,Position EKF,Translation only,20,50,5,5.0,True
+Nominal,Position EKF,Translation only,21,60,3,3.0,True
+Nominal,Position EKF,Translation only,21,50,5,30.0,True
+Nominal,Position EKF,Translation only,22,60,3,3.0,True
+Nominal,Position EKF,Translation only,22,50,5,5.0,False
+Nominal,Position EKF,Translation only,23,60,3,3.0,True
+Nominal,Position EKF,Translation only,23,50,5,5.0,True
+Nominal,Position EKF,Translation only,24,60,3,4.0,True
+Nominal,Position EKF,Translation only,24,50,5,19.0,True
+Nominal,Position EKF,Translation only,25,60,3,3.0,True
+Nominal,Position EKF,Translation only,25,50,5,17.0,True
+Nominal,Position EKF,Translation only,26,60,3,3.0,True
+Nominal,Position EKF,Translation only,26,50,5,5.0,False
+Nominal,Position EKF,Translation only,27,60,3,3.0,True
+Nominal,Position EKF,Translation only,27,50,5,40.0,True
+Nominal,Position EKF,Translation only,28,60,3,3.0,True
+Nominal,Position EKF,Translation only,28,50,5,7.0,True
+Nominal,Position EKF,Translation only,29,60,3,3.0,True
+Nominal,Position EKF,Translation only,29,50,5,5.0,True
+Nominal,Position EKF,Translation only,30,60,3,3.0,True
+Nominal,Position EKF,Translation only,30,50,5,5.0,True
+Nominal,Position EKF,Translation only,31,60,3,3.0,True
+Nominal,Position EKF,Translation only,31,50,5,5.0,True
+Nominal,Position EKF,Translation only,32,60,3,3.0,True
+Nominal,Position EKF,Translation only,32,50,5,23.0,True
+Nominal,Position EKF,Translation only,33,60,3,3.0,True
+Nominal,Position EKF,Translation only,33,50,5,8.0,True
+Nominal,Position EKF,Translation only,34,60,3,3.0,True
+Nominal,Position EKF,Translation only,34,50,5,9.0,True
+Nominal,Position EKF,Translation only,35,60,3,3.0,True
+Nominal,Position EKF,Translation only,35,50,5,11.0,True
+Nominal,Position EKF,Translation only,36,60,3,3.0,False
+Nominal,Position EKF,Translation only,36,50,5,17.0,False
+Nominal,Position EKF,Translation only,37,60,3,3.0,True
+Nominal,Position EKF,Translation only,37,50,5,9.0,True
+Nominal,Position EKF,Translation only,38,60,3,3.0,True
+Nominal,Position EKF,Translation only,38,50,5,5.0,True
+Nominal,Position EKF,Translation only,39,60,3,4.0,True
+Nominal,Position EKF,Translation only,39,50,5,16.0,True
+Nominal,Position EKF,Translation only,40,60,3,3.0,True
+Nominal,Position EKF,Translation only,40,50,5,5.0,True
+Nominal,Position EKF,Translation only,41,60,3,3.0,True
+Nominal,Position EKF,Translation only,41,50,5,5.0,True
+Nominal,Position EKF,Translation only,42,60,3,3.0,True
+Nominal,Position EKF,Translation only,42,50,5,5.0,True
+Nominal,Position EKF,Translation only,43,60,3,3.0,True
+Nominal,Position EKF,Translation only,43,50,5,5.0,True
+Nominal,Position EKF,Translation only,44,60,3,3.0,True
+Nominal,Position EKF,Translation only,44,50,5,5.0,True
+Nominal,Position EKF,Translation only,45,60,3,3.0,True
+Nominal,Position EKF,Translation only,45,50,5,5.0,True
+Nominal,Position EKF,Translation only,46,60,3,3.0,True
+Nominal,Position EKF,Translation only,46,50,5,5.0,True
+Nominal,Position EKF,Translation only,47,60,3,3.0,True
+Nominal,Position EKF,Translation only,47,50,5,5.0,True
+Nominal,Position EKF,Translation only,48,60,3,3.0,True
+Nominal,Position EKF,Translation only,48,50,5,6.0,False
+Nominal,Position EKF,Translation only,49,60,3,3.0,True
+Nominal,Position EKF,Translation only,49,50,5,5.0,False
+Nominal,Position EKF,Translation only,50,60,3,3.0,True
+Nominal,Position EKF,Translation only,50,50,5,5.0,True

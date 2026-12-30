@@ -1,0 +1,32 @@
+{
+  "job": "42_0_incremental",
+  "seed": 42,
+  "fold": 0,
+  "variant": "incremental",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stop_run": 9,
+  "train_n": 11982,
+  "valid_n": 661,
+  "started": 1798626745.448368,
+  "epoch": 212,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798627550.340445,
+  "best_epoch": 162,
+  "best_val_loss": 0.0021895014215260744,
+  "val_loss": 0.003337433096021414,
+  "restored_loss": 0.0021895014215260744,
+  "elapsed": 804.8920500278473,
+  "model": "fits/incremental.keras",
+  "history": "fits/incremental_history.csv",
+  "results": "fits/incremental_replay.csv"
+}

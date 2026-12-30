@@ -1,0 +1,19 @@
+scenario,condition,method,n,recovered_pct,horizon_position_mm,horizon_heading_deg
+Combined,Capture,Calibrated position EKF,50,100.0,17.568022722700718,1.6395112138984347
+Combined,Capture,Deployed-history LSTM,50,38.0,49.64104293472058,11.816269995315995
+Combined,Capture,Position EKF,50,94.0,42.50603324808735,1.6479849486675735
+Combined,Nominal,Calibrated position EKF,50,100.0,18.27384802083361,1.5263095701185916
+Combined,Nominal,Deployed-history LSTM,50,100.0,28.02926850901419,2.4537459475856327
+Combined,Nominal,Position EKF,50,98.0,45.71763601752698,1.526309562793367
+Rotation only,Capture,Calibrated position EKF,50,98.0,15.59784431016542,1.9042125167942818
+Rotation only,Capture,Deployed-history LSTM,50,42.0,46.267385167879134,8.428145399637678
+Rotation only,Capture,Position EKF,50,98.0,41.50011246369351,1.9041190865225357
+Rotation only,Nominal,Calibrated position EKF,50,100.0,17.893483428335543,1.4799273485290378
+Rotation only,Nominal,Deployed-history LSTM,50,100.0,28.2332019350431,3.561163257419377
+Rotation only,Nominal,Position EKF,50,94.0,43.60888469488876,1.479925692808782
+Translation only,Capture,Calibrated position EKF,50,100.0,15.481685866008853,1.9986740598630277
+Translation only,Capture,Deployed-history LSTM,50,98.0,26.940986766190214,3.9775884038301417
+Translation only,Capture,Position EKF,50,98.0,40.58110184204372,1.9986731719207078
+Translation only,Nominal,Calibrated position EKF,50,100.0,16.218140677124858,1.8993535920862916
+Translation only,Nominal,Deployed-history LSTM,50,100.0,27.93289659617839,3.017441055841112
+Translation only,Nominal,Position EKF,50,98.0,42.168927432514074,1.8985876792354226

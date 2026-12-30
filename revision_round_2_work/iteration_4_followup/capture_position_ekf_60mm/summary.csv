@@ -1,0 +1,33 @@
+position_threshold_mm,consecutive_steps,condition,method,scenario,events,confirmed_by_50,median_confirmation_sample,inside_at_50
+50,5,Capture,Incremental LSTM,All,150,148,10.0,119
+50,5,Capture,Incremental LSTM,Combined,50,50,10.0,40
+50,5,Capture,Incremental LSTM,Rotation only,50,49,10.0,38
+50,5,Capture,Incremental LSTM,Translation only,50,49,10.0,41
+50,5,Capture,Position EKF,All,150,145,31.0,122
+50,5,Capture,Position EKF,Combined,50,47,32.5,39
+50,5,Capture,Position EKF,Rotation only,50,49,32.5,42
+50,5,Capture,Position EKF,Translation only,50,49,22.0,41
+50,5,Nominal,Incremental LSTM,All,150,148,6.0,119
+50,5,Nominal,Incremental LSTM,Combined,50,50,5.0,40
+50,5,Nominal,Incremental LSTM,Rotation only,50,49,6.5,38
+50,5,Nominal,Incremental LSTM,Translation only,50,49,5.0,41
+50,5,Nominal,Position EKF,All,150,149,5.0,120
+50,5,Nominal,Position EKF,Combined,50,49,5.0,38
+50,5,Nominal,Position EKF,Rotation only,50,50,5.0,42
+50,5,Nominal,Position EKF,Translation only,50,50,5.0,40
+60,3,Capture,Incremental LSTM,All,150,150,7.0,128
+60,3,Capture,Incremental LSTM,Combined,50,50,7.0,45
+60,3,Capture,Incremental LSTM,Rotation only,50,50,6.5,40
+60,3,Capture,Incremental LSTM,Translation only,50,50,7.0,43
+60,3,Capture,Position EKF,All,150,150,25.0,143
+60,3,Capture,Position EKF,Combined,50,50,28.5,46
+60,3,Capture,Position EKF,Rotation only,50,50,27.5,48
+60,3,Capture,Position EKF,Translation only,50,50,16.0,49
+60,3,Nominal,Incremental LSTM,All,150,150,3.0,128
+60,3,Nominal,Incremental LSTM,Combined,50,50,3.0,45
+60,3,Nominal,Incremental LSTM,Rotation only,50,50,3.0,40
+60,3,Nominal,Incremental LSTM,Translation only,50,50,3.0,43
+60,3,Nominal,Position EKF,All,150,150,3.0,143
+60,3,Nominal,Position EKF,Combined,50,50,3.0,47
+60,3,Nominal,Position EKF,Rotation only,50,50,3.0,47
+60,3,Nominal,Position EKF,Translation only,50,50,3.0,49

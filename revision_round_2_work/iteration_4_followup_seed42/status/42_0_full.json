@@ -1,0 +1,32 @@
+{
+  "job": "42_0_full",
+  "seed": 42,
+  "fold": 0,
+  "variant": "full",
+  "fit_runs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stop_run": 9,
+  "train_n": 11982,
+  "valid_n": 661,
+  "started": 1798626546.929594,
+  "epoch": 234,
+  "tf_version": "2.16.2",
+  "complete": true,
+  "updated": 1798627456.752367,
+  "best_epoch": 184,
+  "best_val_loss": 0.0013540632789954543,
+  "val_loss": 0.0015763163100928068,
+  "restored_loss": 0.0013540632789954543,
+  "elapsed": 909.8227360248566,
+  "model": "fits/full.keras",
+  "history": "fits/full_history.csv",
+  "results": "fits/full_replay.csv"
+}

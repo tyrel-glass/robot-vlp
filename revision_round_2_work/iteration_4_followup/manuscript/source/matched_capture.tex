@@ -1,0 +1,90 @@
+\subsection{Recovery after robot capture}
+\label{subsec:simulated_robot_capture}
+\subsubsection{Simulated displacements}
+We simulated 150 unobserved relocations in the nine closed-loop
+recordings. We compared the incremental LSTM and spatial EKF
+with the deployed LSTM and position EKF. Using Vive poses,
+we selected 50 events per class. Translation alone required 100--200\,mm
+of displacement and less than $15^\circ$ of rotation. Rotation alone
+required less than 50\,mm and $60$--$120^\circ$. Combined events
+required 100--200\,mm and $60$--$120^\circ$.
+
+Within each recording, we ranked eligible events by proximity
+to the intended displacement (150\,mm, $90^\circ$ or both).
+We selected events in turn across recordings, spacing departure
+and destination indices at least ten steps apart within each type.
+We used the full recordings, including moves beyond the 300-sample
+comparison interval.
+
+For each capture, we replayed the recording for at least 20 moves, then
+resumed at a later point in the same recording. We retained the
+encoder state and estimator history, recomputed VLP course and
+course change across the splice, and scored the first move from
+the destination as sample~1. The nominal replay followed the
+uninterrupted recording from its start. Both replays used the
+same 50 destination moves, VLP fixes and Vive reference poses.
+Events shared recorded moves and
+therefore do not represent independent trials.
+
+At each sample, Fig.~\ref{fig:confirmation} shows the fraction of
+events with position error below 50\,mm and absolute heading error
+below $10^\circ$. Events could enter or leave tolerance at each
+sample. For Table~\ref{tab:stress_test}, we confirmed recovery on
+the fifth consecutive sample within both limits. When calculating medians, we ranked unconfirmed events after
+all observed confirmation times.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/motion_recovery.pdf}
+\caption{Fraction of 50 events per class within both error limits
+at each sample after simulated capture (left) and at the same
+poses during uninterrupted replay (right) for the incremental
+LSTM and spatial EKF.}
+\label{fig:confirmation}
+\end{figure}
+
+\begin{table}[!t]
+\centering\footnotesize
+\caption{Capture (C) and nominal (N) replay for the incremental LSTM and spatial EKF. Counts give confirmations
+out of 50. The remaining columns give the median confirmation sample
+and median errors at sample~50 across all 50 events.}
+\label{tab:stress_test}
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Count} & \multicolumn{2}{c}{Sample}
+& \multicolumn{2}{c}{Position (mm)} & \multicolumn{2}{c}{Heading ($^\circ$)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Event & Model & C & N & C & N & C & N & C & N\\
+\midrule
+Translation & LSTM & 48 & 48 & 11.5 & 5 & 29.99 & 29.99 & 2.72 & 2.72 \\
+            & EKF  & 50 & 50 & 16 & 5   & 15.13 & 15.17 & 1.77 & 1.70 \\
+Rotation    & LSTM & 49 & 49 & 14 & 5 & 23.71 & 23.71 & 2.41 & 2.41 \\
+            & EKF  & 49 & 50 & 27 & 5   & 15.13 & 15.28 & 1.88 & 1.61 \\
+Combined    & LSTM & 49 & 50 & 13.5 & 5 & 22.48 & 22.48 & 3.14 & 3.14 \\
+            & EKF  & 50 & 50 & 28 & 5   & 16.23 & 16.64 & 1.53 & 1.78 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The deployed LSTM met the criterion in 90 of 150 captures
+and 143 nominal segments. It recovered after 49 translations,
+21 rotations and 20 combined events. An unobserved turn
+can leave the encoder heading inconsistent with the robot's
+orientation. The position EKF met the criterion in 145 captures
+and 149 nominal segments (Supplement S5).
+
+The incremental LSTM met the criterion in 146 captures and
+147 nominal segments, compared with 149 and 150 for the
+spatial EKF. Both estimators reached the criterion at a median
+of five samples in uninterrupted replay. After capture, the
+median rose to 13 samples for the incremental LSTM and 24
+for the spatial EKF (Table~\ref{tab:stress_test}).
+
+Earlier confirmation did not guarantee sustained accuracy.
+At sample~10, 107 incremental LSTM and 21 spatial EKF estimates
+met both limits. At sample~50, the corresponding counts were
+129 and 147 (Fig.~\ref{fig:confirmation}). From sample~22,
+the incremental LSTM gave identical predictions in both
+replays. By then the two samples affected by recomputing
+VLP course and course change had left its 20-sample window.

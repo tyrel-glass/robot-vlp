@@ -1,0 +1,37 @@
+run,method,max_absolute_difference
+Square / LSTM-controlled,Deployed-history LSTM,1.1920928955078125e-07
+Square / LSTM-controlled,Calibrated position EKF,0.0
+Square / LSTM-controlled,Spatial EKF,0.0
+Square / LSTM-controlled,20-step estimator,0.0
+Square / VLP-controlled,Deployed-history LSTM,1.7881393432617188e-07
+Square / VLP-controlled,Calibrated position EKF,0.0
+Square / VLP-controlled,Spatial EKF,0.0
+Square / VLP-controlled,20-step estimator,0.0
+Square / Odometry-controlled,Deployed-history LSTM,0.0
+Square / Odometry-controlled,Calibrated position EKF,0.0
+Square / Odometry-controlled,Spatial EKF,0.0
+Square / Odometry-controlled,20-step estimator,0.0
+Hourglass / LSTM-controlled,Deployed-history LSTM,5.960464477539063e-08
+Hourglass / LSTM-controlled,Calibrated position EKF,0.0
+Hourglass / LSTM-controlled,Spatial EKF,0.0
+Hourglass / LSTM-controlled,20-step estimator,0.0
+Hourglass / VLP-controlled,Deployed-history LSTM,0.0
+Hourglass / VLP-controlled,Calibrated position EKF,0.0
+Hourglass / VLP-controlled,Spatial EKF,0.0
+Hourglass / VLP-controlled,20-step estimator,0.0
+Hourglass / Odometry-controlled,Deployed-history LSTM,0.0
+Hourglass / Odometry-controlled,Calibrated position EKF,0.0
+Hourglass / Odometry-controlled,Spatial EKF,0.0
+Hourglass / Odometry-controlled,20-step estimator,0.0
+Random / LSTM-controlled,Deployed-history LSTM,0.0
+Random / LSTM-controlled,Calibrated position EKF,0.0
+Random / LSTM-controlled,Spatial EKF,0.0
+Random / LSTM-controlled,20-step estimator,0.0
+Random / VLP-controlled,Deployed-history LSTM,2.9802322387695312e-08
+Random / VLP-controlled,Calibrated position EKF,0.0
+Random / VLP-controlled,Spatial EKF,0.0
+Random / VLP-controlled,20-step estimator,0.0
+Random / Odometry-controlled,Deployed-history LSTM,1.1920928955078125e-07
+Random / Odometry-controlled,Calibrated position EKF,0.0
+Random / Odometry-controlled,Spatial EKF,0.0
+Random / Odometry-controlled,20-step estimator,0.0

@@ -1,0 +1,141 @@
+\Needspace{9\baselineskip}
+\section{Model Performance Under Live Closed-Loop Control}
+\subsection{Trial protocol}
+We selected one trial per controller on each of three paths. The controller used the
+estimated position and heading from the LSTM, VLP or encoder
+odometry to compute the next movement command. Vive provided an
+independent scoring reference. Each trial lasted at least 300 steps.
+We compared 300 samples from each of the nine closed-loop trial
+recordings. Supplement S1 documents additional recordings.
+
+The square path followed the four corners in sequence. Reordering
+the same targets produced an hourglass with alternating turn
+directions. For the random path, we used seed 42 and drew targets
+with $x$ in 0.20--0.54\,m and $y$ in 0.29--0.62\,m, keeping
+successive targets at least 112\,mm apart.
+
+We initialized each trial at the origin with zero heading (row~0).
+In the LSTM trials, odometry guided the first 19 moves. The initial
+pose and these 19 moves supplied the 20 samples for the first LSTM
+prediction at row~19, which guided move~20. Each subsequent move
+used the latest LSTM prediction.
+
+The controller requested approximately 445 encoder counts for each
+nominal 111.7553\,mm step. To convert a desired turn to an integer
+count, it inverted the linear model for that direction
+(Section~\ref{sec:encoder-calibration}, with controller-specific
+coefficients in Supplement S7).
+
+We counted a turn whenever the commanded heading change was nonzero.
+A turn preceded 3,561 of 12,142 steps after initialization in
+Vive-guided runs~1--8 (29.3\%) and 1,485 of 2,700 steps in the
+nine closed-loop trial recordings (55.0\%, rows~20--319 of each).
+Over the three 300-step intervals per model, the controller
+commanded 747 turns with VLP feedback, 377 with LSTM feedback
+and 361 with odometry feedback.
+
+\subsection{Errors during navigation}
+Table~\ref{tab:all_path_performance_grid} compares errors over the
+first and last 100 samples of each evaluation interval. On the
+square path with odometry feedback, for example, the median position
+error grew from 37 to 212\,mm. Each model guided the robot along
+a different trajectory, so these results describe how errors
+evolved within each trial. Supplement S1 shows the error histories
+and cumulative distributions. The trailing 20-step median LSTM
+position error first fell and remained below odometry at steps
+41--139, depending on the path. Odometry alone may therefore
+suffice for short trips from a known pose. Table~\ref{tab:paired} compares
+estimators on the same recorded movements.
+
+\begin{table*}[t]
+\centering
+\caption{Position and absolute heading errors over the first and last 100 samples of each 300-sample interval. Vive-guided run~10 uses aligned rows~19--318. The closed-loop trial recordings use rows~20--319 for LSTM feedback and rows~0--299 for VLP and odometry feedback, including the initial zero pose. The paired replay in Table~\ref{tab:paired} uses rows~21--319 for all models.}
+\label{tab:all_path_performance_grid}
+\small
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabular}{p{0.48\textwidth} p{0.48\textwidth}}
+\toprule
+\multicolumn{1}{c}{\textbf{Vive-guided run 10}} &
+\multicolumn{1}{c}{\textbf{Square path}} \\
+\midrule
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  1.4 &  3.3 &  1.7 &  4.1 \\
+VLP     &  5.8 & 20.6 &  8.9 & 20.6 \\
+Enc. Odom. &  1.6 &  9.6 & 14.5 & 16.8 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (mm)}} \\
+LSTM     & 18 & 34 & 19 & 40 \\
+VLP     & 35 & 58 & 34 & 55 \\
+Enc. Odom. & 42 & 76 & 87 & 165 \\
+\bottomrule
+\end{tabular}
+&
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  2.7 &  4.8 &  4.4 &  9.0 \\
+VLP     & 13.0 & 26.5 & 12.8 & 27.2 \\
+Enc. Odom. & 14.4 & 21.6 & 68.9 & 77.6 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (mm)}} \\
+LSTM     & 21 & 36 & 25 & 43 \\
+VLP     & 62 & 101 & 49 & 92 \\
+Enc. Odom. & 37 & 68 & 212 & 281 \\
+\bottomrule
+\end{tabular}
+\\[1.0em]
+\toprule
+\multicolumn{1}{c}{\textbf{Hourglass path}} &
+\multicolumn{1}{c}{\textbf{Random path}} \\
+\midrule
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     &  2.3 &  4.9 &  3.7 &  8.3 \\
+VLP     &  9.9 & 24.0 & 11.0 & 27.9 \\
+Enc. Odom. &  7.9 & 10.3 & 23.5 & 25.5 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (mm)}} \\
+LSTM     & 24 & 47 & 34 & 54 \\
+VLP     & 49 & 111 & 56 & 92 \\
+Enc. Odom. & 21 & 53 & 131 & 201 \\
+\bottomrule
+\end{tabular}
+&
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{First 100} & \multicolumn{2}{c}{Last 100} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Model & Median & $P_{90}$ & Median & $P_{90}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Heading error (degrees)}} \\
+LSTM     & 2.2 & 5.8 & 3.4 & 9.7 \\
+VLP     &  6.4 & 18.3 &  6.6 & 19.0 \\
+Enc. Odom. &  4.6 & 10.3 & 32.0 & 39.4 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Position error (mm)}} \\
+LSTM     & 19 & 29 & 23 & 36 \\
+VLP     & 51 & 80 & 48 & 66 \\
+Enc. Odom. & 29 & 41 & 51 & 90 \\
+\bottomrule
+\end{tabular}
+\\
+\bottomrule
+\end{tabular}
+\end{table*}
+

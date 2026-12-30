@@ -1,0 +1,31 @@
+Manuscript: Sensors-103366-2026
+Build time: 2026-11-03T15:59:17+13:00
+Submitted baseline commit: a86d2a890690e764f9b2d1b86b4f44d57b4cd1e7
+Revised source: uncommitted working-tree snapshot based on 0738171e6994a26a32c821d09bea47222bf897d0
+Source manifest SHA-256: d6b4bdc8a7b6195c2e640a9e62d0bdd13215533eec128479266b7f4af4c5d2b3
+
+Both manuscripts use one snapshot; baseline and revision are flattened
+from their own directories with latexpand --empty-comments.
+Deleted references to removed figures retain their submitted numbers.
+Shared bibliography entries have the same numbers in clean and tracked PDFs;
+references appearing only in deleted text are listed afterwards.
+Abstract text is compared separately inside the journal title box.
+Diff: latexdiff --type=UNDERLINE --graphics-markup=none --math-markup=whole
+with PICTUREENV=(?:picture|DIFnomarkup|tabular|tabularx).
+Manuscripts: latexmk -pdf; cover and response: Pandoc and latexmk -xelatex.
+
+Clean PDF: Sensors-103366-2026_revised_clean.pdf
+Clean pages: 17
+Clean SHA-256: 6b4bfa8d40b5c63424bc3fe04c52a17852eea278e723dbfcf9601e26c26f7af0
+
+Marked PDF: Sensors-103366-2026_revised_marked.pdf
+Marked pages: 21
+Marked SHA-256: 8c08e82b94b6dce4f87decad4e3d32006afcbe80b2e6e66fae4895de1462619a
+
+Cover letter PDF: cover_letter.pdf
+Cover letter pages: 1
+Cover letter SHA-256: dbe6fc06386bbf3b5e465ed42ebeaa16aa004bb10dcab939e59d8d87c04ed360
+
+Response PDF: response_to_reviewers.pdf
+Response pages: 19
+Response SHA-256: 79f17edc97b430c4fa9dd2f4678b8069a2f468fe528a12ff6d0457739d8288ce

@@ -1,0 +1,7 @@
+metric,model,comparator,n,mean,low,high
+position_mm_median,Deployed-history LSTM,Position EKF,9,-15.945316468970212,-19.304271229773082,-12.515219444785647
+position_mm_median,Deployed-history LSTM,Calibrated position EKF,9,9.813140316260695,6.241531766168364,13.481796598709474
+position_mm_median,20-row LSTM,Calibrated 20-step estimator,9,8.312888850057455,4.683482783968567,11.992957311239609
+heading_deg_median,Deployed-history LSTM,Position EKF,9,1.6249732132679087,0.9229836214011279,2.538734719498193
+heading_deg_median,Deployed-history LSTM,Calibrated position EKF,9,1.6369959215552905,0.9312304905598808,2.560018221645515
+heading_deg_median,20-row LSTM,Calibrated 20-step estimator,9,1.4829251265879881,0.8084468671837202,2.5098255328134735

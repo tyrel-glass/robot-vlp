@@ -1,0 +1,7 @@
+method,prefix_max_abs_delta
+Odometry,0.0
+Archived LSTM,0.0
+Position EKF,0.0
+Heading EKF,0.0
+Bias EKF,0.0
+20-step estimator,0.0

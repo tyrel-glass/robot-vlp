@@ -1,0 +1,801 @@
+scenario,condition,method,sample,events,inside,fraction
+All,Capture,Incremental LSTM,1,150,1,0.006666666666666667
+All,Capture,Incremental LSTM,2,150,4,0.02666666666666667
+All,Capture,Incremental LSTM,3,150,11,0.07333333333333333
+All,Capture,Incremental LSTM,4,150,20,0.13333333333333333
+All,Capture,Incremental LSTM,5,150,42,0.28
+All,Capture,Incremental LSTM,6,150,60,0.4
+All,Capture,Incremental LSTM,7,150,71,0.47333333333333333
+All,Capture,Incremental LSTM,8,150,89,0.5933333333333334
+All,Capture,Incremental LSTM,9,150,90,0.6
+All,Capture,Incremental LSTM,10,150,107,0.7133333333333334
+All,Capture,Incremental LSTM,11,150,102,0.68
+All,Capture,Incremental LSTM,12,150,112,0.7466666666666667
+All,Capture,Incremental LSTM,13,150,113,0.7533333333333333
+All,Capture,Incremental LSTM,14,150,118,0.7866666666666666
+All,Capture,Incremental LSTM,15,150,130,0.8666666666666667
+All,Capture,Incremental LSTM,16,150,123,0.82
+All,Capture,Incremental LSTM,17,150,129,0.86
+All,Capture,Incremental LSTM,18,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,19,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,20,150,128,0.8533333333333334
+All,Capture,Incremental LSTM,21,150,128,0.8533333333333334
+All,Capture,Incremental LSTM,22,150,130,0.8666666666666667
+All,Capture,Incremental LSTM,23,150,128,0.8533333333333334
+All,Capture,Incremental LSTM,24,150,129,0.86
+All,Capture,Incremental LSTM,25,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,26,150,129,0.86
+All,Capture,Incremental LSTM,27,150,129,0.86
+All,Capture,Incremental LSTM,28,150,124,0.8266666666666667
+All,Capture,Incremental LSTM,29,150,124,0.8266666666666667
+All,Capture,Incremental LSTM,30,150,129,0.86
+All,Capture,Incremental LSTM,31,150,128,0.8533333333333334
+All,Capture,Incremental LSTM,32,150,127,0.8466666666666667
+All,Capture,Incremental LSTM,33,150,129,0.86
+All,Capture,Incremental LSTM,34,150,132,0.88
+All,Capture,Incremental LSTM,35,150,122,0.8133333333333334
+All,Capture,Incremental LSTM,36,150,125,0.8333333333333334
+All,Capture,Incremental LSTM,37,150,127,0.8466666666666667
+All,Capture,Incremental LSTM,38,150,125,0.8333333333333334
+All,Capture,Incremental LSTM,39,150,123,0.82
+All,Capture,Incremental LSTM,40,150,122,0.8133333333333334
+All,Capture,Incremental LSTM,41,150,125,0.8333333333333334
+All,Capture,Incremental LSTM,42,150,129,0.86
+All,Capture,Incremental LSTM,43,150,130,0.8666666666666667
+All,Capture,Incremental LSTM,44,150,127,0.8466666666666667
+All,Capture,Incremental LSTM,45,150,129,0.86
+All,Capture,Incremental LSTM,46,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,47,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,48,150,131,0.8733333333333333
+All,Capture,Incremental LSTM,49,150,125,0.8333333333333334
+All,Capture,Incremental LSTM,50,150,129,0.86
+All,Capture,Spatial EKF,1,150,0,0.0
+All,Capture,Spatial EKF,2,150,0,0.0
+All,Capture,Spatial EKF,3,150,0,0.0
+All,Capture,Spatial EKF,4,150,0,0.0
+All,Capture,Spatial EKF,5,150,0,0.0
+All,Capture,Spatial EKF,6,150,3,0.02
+All,Capture,Spatial EKF,7,150,3,0.02
+All,Capture,Spatial EKF,8,150,7,0.04666666666666667
+All,Capture,Spatial EKF,9,150,10,0.06666666666666667
+All,Capture,Spatial EKF,10,150,21,0.14
+All,Capture,Spatial EKF,11,150,28,0.18666666666666668
+All,Capture,Spatial EKF,12,150,32,0.21333333333333335
+All,Capture,Spatial EKF,13,150,38,0.25333333333333335
+All,Capture,Spatial EKF,14,150,40,0.26666666666666666
+All,Capture,Spatial EKF,15,150,42,0.28
+All,Capture,Spatial EKF,16,150,46,0.30666666666666664
+All,Capture,Spatial EKF,17,150,56,0.37333333333333335
+All,Capture,Spatial EKF,18,150,61,0.4066666666666667
+All,Capture,Spatial EKF,19,150,70,0.4666666666666667
+All,Capture,Spatial EKF,20,150,82,0.5466666666666666
+All,Capture,Spatial EKF,21,150,84,0.56
+All,Capture,Spatial EKF,22,150,85,0.5666666666666667
+All,Capture,Spatial EKF,23,150,102,0.68
+All,Capture,Spatial EKF,24,150,109,0.7266666666666667
+All,Capture,Spatial EKF,25,150,120,0.8
+All,Capture,Spatial EKF,26,150,120,0.8
+All,Capture,Spatial EKF,27,150,126,0.84
+All,Capture,Spatial EKF,28,150,133,0.8866666666666667
+All,Capture,Spatial EKF,29,150,139,0.9266666666666666
+All,Capture,Spatial EKF,30,150,142,0.9466666666666667
+All,Capture,Spatial EKF,31,150,144,0.96
+All,Capture,Spatial EKF,32,150,145,0.9666666666666667
+All,Capture,Spatial EKF,33,150,146,0.9733333333333334
+All,Capture,Spatial EKF,34,150,143,0.9533333333333334
+All,Capture,Spatial EKF,35,150,146,0.9733333333333334
+All,Capture,Spatial EKF,36,150,144,0.96
+All,Capture,Spatial EKF,37,150,143,0.9533333333333334
+All,Capture,Spatial EKF,38,150,145,0.9666666666666667
+All,Capture,Spatial EKF,39,150,146,0.9733333333333334
+All,Capture,Spatial EKF,40,150,147,0.98
+All,Capture,Spatial EKF,41,150,148,0.9866666666666667
+All,Capture,Spatial EKF,42,150,148,0.9866666666666667
+All,Capture,Spatial EKF,43,150,145,0.9666666666666667
+All,Capture,Spatial EKF,44,150,146,0.9733333333333334
+All,Capture,Spatial EKF,45,150,148,0.9866666666666667
+All,Capture,Spatial EKF,46,150,148,0.9866666666666667
+All,Capture,Spatial EKF,47,150,148,0.9866666666666667
+All,Capture,Spatial EKF,48,150,148,0.9866666666666667
+All,Capture,Spatial EKF,49,150,148,0.9866666666666667
+All,Capture,Spatial EKF,50,150,147,0.98
+All,Nominal,Incremental LSTM,1,150,132,0.88
+All,Nominal,Incremental LSTM,2,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,3,150,129,0.86
+All,Nominal,Incremental LSTM,4,150,130,0.8666666666666667
+All,Nominal,Incremental LSTM,5,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,6,150,123,0.82
+All,Nominal,Incremental LSTM,7,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,8,150,132,0.88
+All,Nominal,Incremental LSTM,9,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,10,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,11,150,128,0.8533333333333334
+All,Nominal,Incremental LSTM,12,150,129,0.86
+All,Nominal,Incremental LSTM,13,150,128,0.8533333333333334
+All,Nominal,Incremental LSTM,14,150,130,0.8666666666666667
+All,Nominal,Incremental LSTM,15,150,137,0.9133333333333333
+All,Nominal,Incremental LSTM,16,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,17,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,18,150,133,0.8866666666666667
+All,Nominal,Incremental LSTM,19,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,20,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,21,150,130,0.8666666666666667
+All,Nominal,Incremental LSTM,22,150,130,0.8666666666666667
+All,Nominal,Incremental LSTM,23,150,128,0.8533333333333334
+All,Nominal,Incremental LSTM,24,150,129,0.86
+All,Nominal,Incremental LSTM,25,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,26,150,129,0.86
+All,Nominal,Incremental LSTM,27,150,129,0.86
+All,Nominal,Incremental LSTM,28,150,124,0.8266666666666667
+All,Nominal,Incremental LSTM,29,150,124,0.8266666666666667
+All,Nominal,Incremental LSTM,30,150,129,0.86
+All,Nominal,Incremental LSTM,31,150,128,0.8533333333333334
+All,Nominal,Incremental LSTM,32,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,33,150,129,0.86
+All,Nominal,Incremental LSTM,34,150,132,0.88
+All,Nominal,Incremental LSTM,35,150,122,0.8133333333333334
+All,Nominal,Incremental LSTM,36,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,37,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,38,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,39,150,123,0.82
+All,Nominal,Incremental LSTM,40,150,122,0.8133333333333334
+All,Nominal,Incremental LSTM,41,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,42,150,129,0.86
+All,Nominal,Incremental LSTM,43,150,130,0.8666666666666667
+All,Nominal,Incremental LSTM,44,150,127,0.8466666666666667
+All,Nominal,Incremental LSTM,45,150,129,0.86
+All,Nominal,Incremental LSTM,46,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,47,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,48,150,131,0.8733333333333333
+All,Nominal,Incremental LSTM,49,150,125,0.8333333333333334
+All,Nominal,Incremental LSTM,50,150,129,0.86
+All,Nominal,Spatial EKF,1,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,2,150,147,0.98
+All,Nominal,Spatial EKF,3,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,4,150,147,0.98
+All,Nominal,Spatial EKF,5,150,147,0.98
+All,Nominal,Spatial EKF,6,150,147,0.98
+All,Nominal,Spatial EKF,7,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,8,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,9,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,10,150,147,0.98
+All,Nominal,Spatial EKF,11,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,12,150,147,0.98
+All,Nominal,Spatial EKF,13,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,14,150,149,0.9933333333333333
+All,Nominal,Spatial EKF,15,150,147,0.98
+All,Nominal,Spatial EKF,16,150,147,0.98
+All,Nominal,Spatial EKF,17,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,18,150,144,0.96
+All,Nominal,Spatial EKF,19,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,20,150,147,0.98
+All,Nominal,Spatial EKF,21,150,147,0.98
+All,Nominal,Spatial EKF,22,150,147,0.98
+All,Nominal,Spatial EKF,23,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,24,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,25,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,26,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,27,150,144,0.96
+All,Nominal,Spatial EKF,28,150,144,0.96
+All,Nominal,Spatial EKF,29,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,30,150,144,0.96
+All,Nominal,Spatial EKF,31,150,144,0.96
+All,Nominal,Spatial EKF,32,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,33,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,34,150,144,0.96
+All,Nominal,Spatial EKF,35,150,144,0.96
+All,Nominal,Spatial EKF,36,150,144,0.96
+All,Nominal,Spatial EKF,37,150,144,0.96
+All,Nominal,Spatial EKF,38,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,39,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,40,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,41,150,147,0.98
+All,Nominal,Spatial EKF,42,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,43,150,145,0.9666666666666667
+All,Nominal,Spatial EKF,44,150,146,0.9733333333333334
+All,Nominal,Spatial EKF,45,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,46,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,47,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,48,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,49,150,148,0.9866666666666667
+All,Nominal,Spatial EKF,50,150,147,0.98
+Combined,Capture,Incremental LSTM,1,50,0,0.0
+Combined,Capture,Incremental LSTM,2,50,1,0.02
+Combined,Capture,Incremental LSTM,3,50,4,0.08
+Combined,Capture,Incremental LSTM,4,50,5,0.1
+Combined,Capture,Incremental LSTM,5,50,13,0.26
+Combined,Capture,Incremental LSTM,6,50,16,0.32
+Combined,Capture,Incremental LSTM,7,50,22,0.44
+Combined,Capture,Incremental LSTM,8,50,27,0.54
+Combined,Capture,Incremental LSTM,9,50,27,0.54
+Combined,Capture,Incremental LSTM,10,50,28,0.56
+Combined,Capture,Incremental LSTM,11,50,30,0.6
+Combined,Capture,Incremental LSTM,12,50,32,0.64
+Combined,Capture,Incremental LSTM,13,50,34,0.68
+Combined,Capture,Incremental LSTM,14,50,36,0.72
+Combined,Capture,Incremental LSTM,15,50,43,0.86
+Combined,Capture,Incremental LSTM,16,50,39,0.78
+Combined,Capture,Incremental LSTM,17,50,40,0.8
+Combined,Capture,Incremental LSTM,18,50,41,0.82
+Combined,Capture,Incremental LSTM,19,50,44,0.88
+Combined,Capture,Incremental LSTM,20,50,42,0.84
+Combined,Capture,Incremental LSTM,21,50,43,0.86
+Combined,Capture,Incremental LSTM,22,50,46,0.92
+Combined,Capture,Incremental LSTM,23,50,42,0.84
+Combined,Capture,Incremental LSTM,24,50,43,0.86
+Combined,Capture,Incremental LSTM,25,50,44,0.88
+Combined,Capture,Incremental LSTM,26,50,45,0.9
+Combined,Capture,Incremental LSTM,27,50,42,0.84
+Combined,Capture,Incremental LSTM,28,50,42,0.84
+Combined,Capture,Incremental LSTM,29,50,43,0.86
+Combined,Capture,Incremental LSTM,30,50,46,0.92
+Combined,Capture,Incremental LSTM,31,50,44,0.88
+Combined,Capture,Incremental LSTM,32,50,44,0.88
+Combined,Capture,Incremental LSTM,33,50,44,0.88
+Combined,Capture,Incremental LSTM,34,50,45,0.9
+Combined,Capture,Incremental LSTM,35,50,40,0.8
+Combined,Capture,Incremental LSTM,36,50,42,0.84
+Combined,Capture,Incremental LSTM,37,50,42,0.84
+Combined,Capture,Incremental LSTM,38,50,41,0.82
+Combined,Capture,Incremental LSTM,39,50,40,0.8
+Combined,Capture,Incremental LSTM,40,50,40,0.8
+Combined,Capture,Incremental LSTM,41,50,39,0.78
+Combined,Capture,Incremental LSTM,42,50,43,0.86
+Combined,Capture,Incremental LSTM,43,50,42,0.84
+Combined,Capture,Incremental LSTM,44,50,41,0.82
+Combined,Capture,Incremental LSTM,45,50,42,0.84
+Combined,Capture,Incremental LSTM,46,50,43,0.86
+Combined,Capture,Incremental LSTM,47,50,42,0.84
+Combined,Capture,Incremental LSTM,48,50,44,0.88
+Combined,Capture,Incremental LSTM,49,50,42,0.84
+Combined,Capture,Incremental LSTM,50,50,45,0.9
+Combined,Capture,Spatial EKF,1,50,0,0.0
+Combined,Capture,Spatial EKF,2,50,0,0.0
+Combined,Capture,Spatial EKF,3,50,0,0.0
+Combined,Capture,Spatial EKF,4,50,0,0.0
+Combined,Capture,Spatial EKF,5,50,0,0.0
+Combined,Capture,Spatial EKF,6,50,0,0.0
+Combined,Capture,Spatial EKF,7,50,0,0.0
+Combined,Capture,Spatial EKF,8,50,0,0.0
+Combined,Capture,Spatial EKF,9,50,0,0.0
+Combined,Capture,Spatial EKF,10,50,0,0.0
+Combined,Capture,Spatial EKF,11,50,0,0.0
+Combined,Capture,Spatial EKF,12,50,0,0.0
+Combined,Capture,Spatial EKF,13,50,0,0.0
+Combined,Capture,Spatial EKF,14,50,1,0.02
+Combined,Capture,Spatial EKF,15,50,1,0.02
+Combined,Capture,Spatial EKF,16,50,2,0.04
+Combined,Capture,Spatial EKF,17,50,5,0.1
+Combined,Capture,Spatial EKF,18,50,7,0.14
+Combined,Capture,Spatial EKF,19,50,9,0.18
+Combined,Capture,Spatial EKF,20,50,13,0.26
+Combined,Capture,Spatial EKF,21,50,15,0.3
+Combined,Capture,Spatial EKF,22,50,16,0.32
+Combined,Capture,Spatial EKF,23,50,24,0.48
+Combined,Capture,Spatial EKF,24,50,26,0.52
+Combined,Capture,Spatial EKF,25,50,33,0.66
+Combined,Capture,Spatial EKF,26,50,34,0.68
+Combined,Capture,Spatial EKF,27,50,37,0.74
+Combined,Capture,Spatial EKF,28,50,43,0.86
+Combined,Capture,Spatial EKF,29,50,45,0.9
+Combined,Capture,Spatial EKF,30,50,48,0.96
+Combined,Capture,Spatial EKF,31,50,48,0.96
+Combined,Capture,Spatial EKF,32,50,50,1.0
+Combined,Capture,Spatial EKF,33,50,50,1.0
+Combined,Capture,Spatial EKF,34,50,47,0.94
+Combined,Capture,Spatial EKF,35,50,49,0.98
+Combined,Capture,Spatial EKF,36,50,48,0.96
+Combined,Capture,Spatial EKF,37,50,47,0.94
+Combined,Capture,Spatial EKF,38,50,48,0.96
+Combined,Capture,Spatial EKF,39,50,49,0.98
+Combined,Capture,Spatial EKF,40,50,49,0.98
+Combined,Capture,Spatial EKF,41,50,50,1.0
+Combined,Capture,Spatial EKF,42,50,50,1.0
+Combined,Capture,Spatial EKF,43,50,49,0.98
+Combined,Capture,Spatial EKF,44,50,49,0.98
+Combined,Capture,Spatial EKF,45,50,50,1.0
+Combined,Capture,Spatial EKF,46,50,50,1.0
+Combined,Capture,Spatial EKF,47,50,50,1.0
+Combined,Capture,Spatial EKF,48,50,50,1.0
+Combined,Capture,Spatial EKF,49,50,50,1.0
+Combined,Capture,Spatial EKF,50,50,49,0.98
+Combined,Nominal,Incremental LSTM,1,50,44,0.88
+Combined,Nominal,Incremental LSTM,2,50,45,0.9
+Combined,Nominal,Incremental LSTM,3,50,44,0.88
+Combined,Nominal,Incremental LSTM,4,50,44,0.88
+Combined,Nominal,Incremental LSTM,5,50,42,0.84
+Combined,Nominal,Incremental LSTM,6,50,38,0.76
+Combined,Nominal,Incremental LSTM,7,50,41,0.82
+Combined,Nominal,Incremental LSTM,8,50,42,0.84
+Combined,Nominal,Incremental LSTM,9,50,42,0.84
+Combined,Nominal,Incremental LSTM,10,50,43,0.86
+Combined,Nominal,Incremental LSTM,11,50,43,0.86
+Combined,Nominal,Incremental LSTM,12,50,40,0.8
+Combined,Nominal,Incremental LSTM,13,50,41,0.82
+Combined,Nominal,Incremental LSTM,14,50,42,0.84
+Combined,Nominal,Incremental LSTM,15,50,46,0.92
+Combined,Nominal,Incremental LSTM,16,50,42,0.84
+Combined,Nominal,Incremental LSTM,17,50,40,0.8
+Combined,Nominal,Incremental LSTM,18,50,43,0.86
+Combined,Nominal,Incremental LSTM,19,50,44,0.88
+Combined,Nominal,Incremental LSTM,20,50,42,0.84
+Combined,Nominal,Incremental LSTM,21,50,44,0.88
+Combined,Nominal,Incremental LSTM,22,50,46,0.92
+Combined,Nominal,Incremental LSTM,23,50,42,0.84
+Combined,Nominal,Incremental LSTM,24,50,43,0.86
+Combined,Nominal,Incremental LSTM,25,50,44,0.88
+Combined,Nominal,Incremental LSTM,26,50,45,0.9
+Combined,Nominal,Incremental LSTM,27,50,42,0.84
+Combined,Nominal,Incremental LSTM,28,50,42,0.84
+Combined,Nominal,Incremental LSTM,29,50,43,0.86
+Combined,Nominal,Incremental LSTM,30,50,46,0.92
+Combined,Nominal,Incremental LSTM,31,50,44,0.88
+Combined,Nominal,Incremental LSTM,32,50,44,0.88
+Combined,Nominal,Incremental LSTM,33,50,44,0.88
+Combined,Nominal,Incremental LSTM,34,50,45,0.9
+Combined,Nominal,Incremental LSTM,35,50,40,0.8
+Combined,Nominal,Incremental LSTM,36,50,42,0.84
+Combined,Nominal,Incremental LSTM,37,50,42,0.84
+Combined,Nominal,Incremental LSTM,38,50,41,0.82
+Combined,Nominal,Incremental LSTM,39,50,40,0.8
+Combined,Nominal,Incremental LSTM,40,50,40,0.8
+Combined,Nominal,Incremental LSTM,41,50,39,0.78
+Combined,Nominal,Incremental LSTM,42,50,43,0.86
+Combined,Nominal,Incremental LSTM,43,50,42,0.84
+Combined,Nominal,Incremental LSTM,44,50,41,0.82
+Combined,Nominal,Incremental LSTM,45,50,42,0.84
+Combined,Nominal,Incremental LSTM,46,50,43,0.86
+Combined,Nominal,Incremental LSTM,47,50,42,0.84
+Combined,Nominal,Incremental LSTM,48,50,44,0.88
+Combined,Nominal,Incremental LSTM,49,50,42,0.84
+Combined,Nominal,Incremental LSTM,50,50,45,0.9
+Combined,Nominal,Spatial EKF,1,50,48,0.96
+Combined,Nominal,Spatial EKF,2,50,47,0.94
+Combined,Nominal,Spatial EKF,3,50,48,0.96
+Combined,Nominal,Spatial EKF,4,50,47,0.94
+Combined,Nominal,Spatial EKF,5,50,47,0.94
+Combined,Nominal,Spatial EKF,6,50,47,0.94
+Combined,Nominal,Spatial EKF,7,50,47,0.94
+Combined,Nominal,Spatial EKF,8,50,48,0.96
+Combined,Nominal,Spatial EKF,9,50,49,0.98
+Combined,Nominal,Spatial EKF,10,50,49,0.98
+Combined,Nominal,Spatial EKF,11,50,49,0.98
+Combined,Nominal,Spatial EKF,12,50,49,0.98
+Combined,Nominal,Spatial EKF,13,50,49,0.98
+Combined,Nominal,Spatial EKF,14,50,49,0.98
+Combined,Nominal,Spatial EKF,15,50,49,0.98
+Combined,Nominal,Spatial EKF,16,50,48,0.96
+Combined,Nominal,Spatial EKF,17,50,48,0.96
+Combined,Nominal,Spatial EKF,18,50,47,0.94
+Combined,Nominal,Spatial EKF,19,50,49,0.98
+Combined,Nominal,Spatial EKF,20,50,49,0.98
+Combined,Nominal,Spatial EKF,21,50,49,0.98
+Combined,Nominal,Spatial EKF,22,50,50,1.0
+Combined,Nominal,Spatial EKF,23,50,49,0.98
+Combined,Nominal,Spatial EKF,24,50,49,0.98
+Combined,Nominal,Spatial EKF,25,50,49,0.98
+Combined,Nominal,Spatial EKF,26,50,48,0.96
+Combined,Nominal,Spatial EKF,27,50,48,0.96
+Combined,Nominal,Spatial EKF,28,50,48,0.96
+Combined,Nominal,Spatial EKF,29,50,48,0.96
+Combined,Nominal,Spatial EKF,30,50,48,0.96
+Combined,Nominal,Spatial EKF,31,50,48,0.96
+Combined,Nominal,Spatial EKF,32,50,49,0.98
+Combined,Nominal,Spatial EKF,33,50,48,0.96
+Combined,Nominal,Spatial EKF,34,50,48,0.96
+Combined,Nominal,Spatial EKF,35,50,47,0.94
+Combined,Nominal,Spatial EKF,36,50,47,0.94
+Combined,Nominal,Spatial EKF,37,50,47,0.94
+Combined,Nominal,Spatial EKF,38,50,48,0.96
+Combined,Nominal,Spatial EKF,39,50,48,0.96
+Combined,Nominal,Spatial EKF,40,50,48,0.96
+Combined,Nominal,Spatial EKF,41,50,49,0.98
+Combined,Nominal,Spatial EKF,42,50,50,1.0
+Combined,Nominal,Spatial EKF,43,50,49,0.98
+Combined,Nominal,Spatial EKF,44,50,49,0.98
+Combined,Nominal,Spatial EKF,45,50,50,1.0
+Combined,Nominal,Spatial EKF,46,50,50,1.0
+Combined,Nominal,Spatial EKF,47,50,50,1.0
+Combined,Nominal,Spatial EKF,48,50,50,1.0
+Combined,Nominal,Spatial EKF,49,50,50,1.0
+Combined,Nominal,Spatial EKF,50,50,49,0.98
+Rotation only,Capture,Incremental LSTM,1,50,1,0.02
+Rotation only,Capture,Incremental LSTM,2,50,2,0.04
+Rotation only,Capture,Incremental LSTM,3,50,1,0.02
+Rotation only,Capture,Incremental LSTM,4,50,6,0.12
+Rotation only,Capture,Incremental LSTM,5,50,13,0.26
+Rotation only,Capture,Incremental LSTM,6,50,17,0.34
+Rotation only,Capture,Incremental LSTM,7,50,21,0.42
+Rotation only,Capture,Incremental LSTM,8,50,26,0.52
+Rotation only,Capture,Incremental LSTM,9,50,25,0.5
+Rotation only,Capture,Incremental LSTM,10,50,36,0.72
+Rotation only,Capture,Incremental LSTM,11,50,36,0.72
+Rotation only,Capture,Incremental LSTM,12,50,38,0.76
+Rotation only,Capture,Incremental LSTM,13,50,36,0.72
+Rotation only,Capture,Incremental LSTM,14,50,39,0.78
+Rotation only,Capture,Incremental LSTM,15,50,42,0.84
+Rotation only,Capture,Incremental LSTM,16,50,44,0.88
+Rotation only,Capture,Incremental LSTM,17,50,46,0.92
+Rotation only,Capture,Incremental LSTM,18,50,44,0.88
+Rotation only,Capture,Incremental LSTM,19,50,45,0.9
+Rotation only,Capture,Incremental LSTM,20,50,42,0.84
+Rotation only,Capture,Incremental LSTM,21,50,43,0.86
+Rotation only,Capture,Incremental LSTM,22,50,42,0.84
+Rotation only,Capture,Incremental LSTM,23,50,41,0.82
+Rotation only,Capture,Incremental LSTM,24,50,40,0.8
+Rotation only,Capture,Incremental LSTM,25,50,42,0.84
+Rotation only,Capture,Incremental LSTM,26,50,42,0.84
+Rotation only,Capture,Incremental LSTM,27,50,42,0.84
+Rotation only,Capture,Incremental LSTM,28,50,40,0.8
+Rotation only,Capture,Incremental LSTM,29,50,42,0.84
+Rotation only,Capture,Incremental LSTM,30,50,44,0.88
+Rotation only,Capture,Incremental LSTM,31,50,45,0.9
+Rotation only,Capture,Incremental LSTM,32,50,44,0.88
+Rotation only,Capture,Incremental LSTM,33,50,44,0.88
+Rotation only,Capture,Incremental LSTM,34,50,45,0.9
+Rotation only,Capture,Incremental LSTM,35,50,40,0.8
+Rotation only,Capture,Incremental LSTM,36,50,42,0.84
+Rotation only,Capture,Incremental LSTM,37,50,43,0.86
+Rotation only,Capture,Incremental LSTM,38,50,43,0.86
+Rotation only,Capture,Incremental LSTM,39,50,42,0.84
+Rotation only,Capture,Incremental LSTM,40,50,42,0.84
+Rotation only,Capture,Incremental LSTM,41,50,45,0.9
+Rotation only,Capture,Incremental LSTM,42,50,43,0.86
+Rotation only,Capture,Incremental LSTM,43,50,43,0.86
+Rotation only,Capture,Incremental LSTM,44,50,44,0.88
+Rotation only,Capture,Incremental LSTM,45,50,41,0.82
+Rotation only,Capture,Incremental LSTM,46,50,44,0.88
+Rotation only,Capture,Incremental LSTM,47,50,46,0.92
+Rotation only,Capture,Incremental LSTM,48,50,42,0.84
+Rotation only,Capture,Incremental LSTM,49,50,43,0.86
+Rotation only,Capture,Incremental LSTM,50,50,42,0.84
+Rotation only,Capture,Spatial EKF,1,50,0,0.0
+Rotation only,Capture,Spatial EKF,2,50,0,0.0
+Rotation only,Capture,Spatial EKF,3,50,0,0.0
+Rotation only,Capture,Spatial EKF,4,50,0,0.0
+Rotation only,Capture,Spatial EKF,5,50,0,0.0
+Rotation only,Capture,Spatial EKF,6,50,0,0.0
+Rotation only,Capture,Spatial EKF,7,50,0,0.0
+Rotation only,Capture,Spatial EKF,8,50,0,0.0
+Rotation only,Capture,Spatial EKF,9,50,0,0.0
+Rotation only,Capture,Spatial EKF,10,50,1,0.02
+Rotation only,Capture,Spatial EKF,11,50,1,0.02
+Rotation only,Capture,Spatial EKF,12,50,0,0.0
+Rotation only,Capture,Spatial EKF,13,50,1,0.02
+Rotation only,Capture,Spatial EKF,14,50,1,0.02
+Rotation only,Capture,Spatial EKF,15,50,1,0.02
+Rotation only,Capture,Spatial EKF,16,50,1,0.02
+Rotation only,Capture,Spatial EKF,17,50,4,0.08
+Rotation only,Capture,Spatial EKF,18,50,7,0.14
+Rotation only,Capture,Spatial EKF,19,50,14,0.28
+Rotation only,Capture,Spatial EKF,20,50,21,0.42
+Rotation only,Capture,Spatial EKF,21,50,21,0.42
+Rotation only,Capture,Spatial EKF,22,50,21,0.42
+Rotation only,Capture,Spatial EKF,23,50,30,0.6
+Rotation only,Capture,Spatial EKF,24,50,35,0.7
+Rotation only,Capture,Spatial EKF,25,50,39,0.78
+Rotation only,Capture,Spatial EKF,26,50,39,0.78
+Rotation only,Capture,Spatial EKF,27,50,41,0.82
+Rotation only,Capture,Spatial EKF,28,50,43,0.86
+Rotation only,Capture,Spatial EKF,29,50,46,0.92
+Rotation only,Capture,Spatial EKF,30,50,46,0.92
+Rotation only,Capture,Spatial EKF,31,50,48,0.96
+Rotation only,Capture,Spatial EKF,32,50,48,0.96
+Rotation only,Capture,Spatial EKF,33,50,48,0.96
+Rotation only,Capture,Spatial EKF,34,50,48,0.96
+Rotation only,Capture,Spatial EKF,35,50,49,0.98
+Rotation only,Capture,Spatial EKF,36,50,48,0.96
+Rotation only,Capture,Spatial EKF,37,50,48,0.96
+Rotation only,Capture,Spatial EKF,38,50,49,0.98
+Rotation only,Capture,Spatial EKF,39,50,49,0.98
+Rotation only,Capture,Spatial EKF,40,50,49,0.98
+Rotation only,Capture,Spatial EKF,41,50,49,0.98
+Rotation only,Capture,Spatial EKF,42,50,49,0.98
+Rotation only,Capture,Spatial EKF,43,50,48,0.96
+Rotation only,Capture,Spatial EKF,44,50,48,0.96
+Rotation only,Capture,Spatial EKF,45,50,48,0.96
+Rotation only,Capture,Spatial EKF,46,50,48,0.96
+Rotation only,Capture,Spatial EKF,47,50,48,0.96
+Rotation only,Capture,Spatial EKF,48,50,48,0.96
+Rotation only,Capture,Spatial EKF,49,50,49,0.98
+Rotation only,Capture,Spatial EKF,50,50,49,0.98
+Rotation only,Nominal,Incremental LSTM,1,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,2,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,3,50,41,0.82
+Rotation only,Nominal,Incremental LSTM,4,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,5,50,40,0.8
+Rotation only,Nominal,Incremental LSTM,6,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,7,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,8,50,47,0.94
+Rotation only,Nominal,Incremental LSTM,9,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,10,50,41,0.82
+Rotation only,Nominal,Incremental LSTM,11,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,12,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,13,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,14,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,15,50,46,0.92
+Rotation only,Nominal,Incremental LSTM,16,50,47,0.94
+Rotation only,Nominal,Incremental LSTM,17,50,46,0.92
+Rotation only,Nominal,Incremental LSTM,18,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,19,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,20,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,21,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,22,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,23,50,41,0.82
+Rotation only,Nominal,Incremental LSTM,24,50,40,0.8
+Rotation only,Nominal,Incremental LSTM,25,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,26,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,27,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,28,50,40,0.8
+Rotation only,Nominal,Incremental LSTM,29,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,30,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,31,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,32,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,33,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,34,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,35,50,40,0.8
+Rotation only,Nominal,Incremental LSTM,36,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,37,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,38,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,39,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,40,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,41,50,45,0.9
+Rotation only,Nominal,Incremental LSTM,42,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,43,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,44,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,45,50,41,0.82
+Rotation only,Nominal,Incremental LSTM,46,50,44,0.88
+Rotation only,Nominal,Incremental LSTM,47,50,46,0.92
+Rotation only,Nominal,Incremental LSTM,48,50,42,0.84
+Rotation only,Nominal,Incremental LSTM,49,50,43,0.86
+Rotation only,Nominal,Incremental LSTM,50,50,42,0.84
+Rotation only,Nominal,Spatial EKF,1,50,50,1.0
+Rotation only,Nominal,Spatial EKF,2,50,50,1.0
+Rotation only,Nominal,Spatial EKF,3,50,50,1.0
+Rotation only,Nominal,Spatial EKF,4,50,50,1.0
+Rotation only,Nominal,Spatial EKF,5,50,50,1.0
+Rotation only,Nominal,Spatial EKF,6,50,50,1.0
+Rotation only,Nominal,Spatial EKF,7,50,50,1.0
+Rotation only,Nominal,Spatial EKF,8,50,50,1.0
+Rotation only,Nominal,Spatial EKF,9,50,50,1.0
+Rotation only,Nominal,Spatial EKF,10,50,50,1.0
+Rotation only,Nominal,Spatial EKF,11,50,50,1.0
+Rotation only,Nominal,Spatial EKF,12,50,49,0.98
+Rotation only,Nominal,Spatial EKF,13,50,50,1.0
+Rotation only,Nominal,Spatial EKF,14,50,50,1.0
+Rotation only,Nominal,Spatial EKF,15,50,49,0.98
+Rotation only,Nominal,Spatial EKF,16,50,50,1.0
+Rotation only,Nominal,Spatial EKF,17,50,49,0.98
+Rotation only,Nominal,Spatial EKF,18,50,49,0.98
+Rotation only,Nominal,Spatial EKF,19,50,49,0.98
+Rotation only,Nominal,Spatial EKF,20,50,50,1.0
+Rotation only,Nominal,Spatial EKF,21,50,50,1.0
+Rotation only,Nominal,Spatial EKF,22,50,49,0.98
+Rotation only,Nominal,Spatial EKF,23,50,49,0.98
+Rotation only,Nominal,Spatial EKF,24,50,49,0.98
+Rotation only,Nominal,Spatial EKF,25,50,49,0.98
+Rotation only,Nominal,Spatial EKF,26,50,49,0.98
+Rotation only,Nominal,Spatial EKF,27,50,49,0.98
+Rotation only,Nominal,Spatial EKF,28,50,49,0.98
+Rotation only,Nominal,Spatial EKF,29,50,50,1.0
+Rotation only,Nominal,Spatial EKF,30,50,49,0.98
+Rotation only,Nominal,Spatial EKF,31,50,49,0.98
+Rotation only,Nominal,Spatial EKF,32,50,49,0.98
+Rotation only,Nominal,Spatial EKF,33,50,49,0.98
+Rotation only,Nominal,Spatial EKF,34,50,48,0.96
+Rotation only,Nominal,Spatial EKF,35,50,49,0.98
+Rotation only,Nominal,Spatial EKF,36,50,49,0.98
+Rotation only,Nominal,Spatial EKF,37,50,49,0.98
+Rotation only,Nominal,Spatial EKF,38,50,49,0.98
+Rotation only,Nominal,Spatial EKF,39,50,49,0.98
+Rotation only,Nominal,Spatial EKF,40,50,49,0.98
+Rotation only,Nominal,Spatial EKF,41,50,49,0.98
+Rotation only,Nominal,Spatial EKF,42,50,49,0.98
+Rotation only,Nominal,Spatial EKF,43,50,48,0.96
+Rotation only,Nominal,Spatial EKF,44,50,48,0.96
+Rotation only,Nominal,Spatial EKF,45,50,48,0.96
+Rotation only,Nominal,Spatial EKF,46,50,48,0.96
+Rotation only,Nominal,Spatial EKF,47,50,48,0.96
+Rotation only,Nominal,Spatial EKF,48,50,48,0.96
+Rotation only,Nominal,Spatial EKF,49,50,49,0.98
+Rotation only,Nominal,Spatial EKF,50,50,49,0.98
+Translation only,Capture,Incremental LSTM,1,50,0,0.0
+Translation only,Capture,Incremental LSTM,2,50,1,0.02
+Translation only,Capture,Incremental LSTM,3,50,6,0.12
+Translation only,Capture,Incremental LSTM,4,50,9,0.18
+Translation only,Capture,Incremental LSTM,5,50,16,0.32
+Translation only,Capture,Incremental LSTM,6,50,27,0.54
+Translation only,Capture,Incremental LSTM,7,50,28,0.56
+Translation only,Capture,Incremental LSTM,8,50,36,0.72
+Translation only,Capture,Incremental LSTM,9,50,38,0.76
+Translation only,Capture,Incremental LSTM,10,50,43,0.86
+Translation only,Capture,Incremental LSTM,11,50,36,0.72
+Translation only,Capture,Incremental LSTM,12,50,42,0.84
+Translation only,Capture,Incremental LSTM,13,50,43,0.86
+Translation only,Capture,Incremental LSTM,14,50,43,0.86
+Translation only,Capture,Incremental LSTM,15,50,45,0.9
+Translation only,Capture,Incremental LSTM,16,50,40,0.8
+Translation only,Capture,Incremental LSTM,17,50,43,0.86
+Translation only,Capture,Incremental LSTM,18,50,46,0.92
+Translation only,Capture,Incremental LSTM,19,50,42,0.84
+Translation only,Capture,Incremental LSTM,20,50,44,0.88
+Translation only,Capture,Incremental LSTM,21,50,42,0.84
+Translation only,Capture,Incremental LSTM,22,50,42,0.84
+Translation only,Capture,Incremental LSTM,23,50,45,0.9
+Translation only,Capture,Incremental LSTM,24,50,46,0.92
+Translation only,Capture,Incremental LSTM,25,50,45,0.9
+Translation only,Capture,Incremental LSTM,26,50,42,0.84
+Translation only,Capture,Incremental LSTM,27,50,45,0.9
+Translation only,Capture,Incremental LSTM,28,50,42,0.84
+Translation only,Capture,Incremental LSTM,29,50,39,0.78
+Translation only,Capture,Incremental LSTM,30,50,39,0.78
+Translation only,Capture,Incremental LSTM,31,50,39,0.78
+Translation only,Capture,Incremental LSTM,32,50,39,0.78
+Translation only,Capture,Incremental LSTM,33,50,41,0.82
+Translation only,Capture,Incremental LSTM,34,50,42,0.84
+Translation only,Capture,Incremental LSTM,35,50,42,0.84
+Translation only,Capture,Incremental LSTM,36,50,41,0.82
+Translation only,Capture,Incremental LSTM,37,50,42,0.84
+Translation only,Capture,Incremental LSTM,38,50,41,0.82
+Translation only,Capture,Incremental LSTM,39,50,41,0.82
+Translation only,Capture,Incremental LSTM,40,50,40,0.8
+Translation only,Capture,Incremental LSTM,41,50,41,0.82
+Translation only,Capture,Incremental LSTM,42,50,43,0.86
+Translation only,Capture,Incremental LSTM,43,50,45,0.9
+Translation only,Capture,Incremental LSTM,44,50,42,0.84
+Translation only,Capture,Incremental LSTM,45,50,46,0.92
+Translation only,Capture,Incremental LSTM,46,50,44,0.88
+Translation only,Capture,Incremental LSTM,47,50,43,0.86
+Translation only,Capture,Incremental LSTM,48,50,45,0.9
+Translation only,Capture,Incremental LSTM,49,50,40,0.8
+Translation only,Capture,Incremental LSTM,50,50,42,0.84
+Translation only,Capture,Spatial EKF,1,50,0,0.0
+Translation only,Capture,Spatial EKF,2,50,0,0.0
+Translation only,Capture,Spatial EKF,3,50,0,0.0
+Translation only,Capture,Spatial EKF,4,50,0,0.0
+Translation only,Capture,Spatial EKF,5,50,0,0.0
+Translation only,Capture,Spatial EKF,6,50,3,0.06
+Translation only,Capture,Spatial EKF,7,50,3,0.06
+Translation only,Capture,Spatial EKF,8,50,7,0.14
+Translation only,Capture,Spatial EKF,9,50,10,0.2
+Translation only,Capture,Spatial EKF,10,50,20,0.4
+Translation only,Capture,Spatial EKF,11,50,27,0.54
+Translation only,Capture,Spatial EKF,12,50,32,0.64
+Translation only,Capture,Spatial EKF,13,50,37,0.74
+Translation only,Capture,Spatial EKF,14,50,38,0.76
+Translation only,Capture,Spatial EKF,15,50,40,0.8
+Translation only,Capture,Spatial EKF,16,50,43,0.86
+Translation only,Capture,Spatial EKF,17,50,47,0.94
+Translation only,Capture,Spatial EKF,18,50,47,0.94
+Translation only,Capture,Spatial EKF,19,50,47,0.94
+Translation only,Capture,Spatial EKF,20,50,48,0.96
+Translation only,Capture,Spatial EKF,21,50,48,0.96
+Translation only,Capture,Spatial EKF,22,50,48,0.96
+Translation only,Capture,Spatial EKF,23,50,48,0.96
+Translation only,Capture,Spatial EKF,24,50,48,0.96
+Translation only,Capture,Spatial EKF,25,50,48,0.96
+Translation only,Capture,Spatial EKF,26,50,47,0.94
+Translation only,Capture,Spatial EKF,27,50,48,0.96
+Translation only,Capture,Spatial EKF,28,50,47,0.94
+Translation only,Capture,Spatial EKF,29,50,48,0.96
+Translation only,Capture,Spatial EKF,30,50,48,0.96
+Translation only,Capture,Spatial EKF,31,50,48,0.96
+Translation only,Capture,Spatial EKF,32,50,47,0.94
+Translation only,Capture,Spatial EKF,33,50,48,0.96
+Translation only,Capture,Spatial EKF,34,50,48,0.96
+Translation only,Capture,Spatial EKF,35,50,48,0.96
+Translation only,Capture,Spatial EKF,36,50,48,0.96
+Translation only,Capture,Spatial EKF,37,50,48,0.96
+Translation only,Capture,Spatial EKF,38,50,48,0.96
+Translation only,Capture,Spatial EKF,39,50,48,0.96
+Translation only,Capture,Spatial EKF,40,50,49,0.98
+Translation only,Capture,Spatial EKF,41,50,49,0.98
+Translation only,Capture,Spatial EKF,42,50,49,0.98
+Translation only,Capture,Spatial EKF,43,50,48,0.96
+Translation only,Capture,Spatial EKF,44,50,49,0.98
+Translation only,Capture,Spatial EKF,45,50,50,1.0
+Translation only,Capture,Spatial EKF,46,50,50,1.0
+Translation only,Capture,Spatial EKF,47,50,50,1.0
+Translation only,Capture,Spatial EKF,48,50,50,1.0
+Translation only,Capture,Spatial EKF,49,50,49,0.98
+Translation only,Capture,Spatial EKF,50,50,49,0.98
+Translation only,Nominal,Incremental LSTM,1,50,45,0.9
+Translation only,Nominal,Incremental LSTM,2,50,43,0.86
+Translation only,Nominal,Incremental LSTM,3,50,44,0.88
+Translation only,Nominal,Incremental LSTM,4,50,41,0.82
+Translation only,Nominal,Incremental LSTM,5,50,43,0.86
+Translation only,Nominal,Incremental LSTM,6,50,43,0.86
+Translation only,Nominal,Incremental LSTM,7,50,41,0.82
+Translation only,Nominal,Incremental LSTM,8,50,43,0.86
+Translation only,Nominal,Incremental LSTM,9,50,42,0.84
+Translation only,Nominal,Incremental LSTM,10,50,43,0.86
+Translation only,Nominal,Incremental LSTM,11,50,41,0.82
+Translation only,Nominal,Incremental LSTM,12,50,44,0.88
+Translation only,Nominal,Incremental LSTM,13,50,43,0.86
+Translation only,Nominal,Incremental LSTM,14,50,45,0.9
+Translation only,Nominal,Incremental LSTM,15,50,45,0.9
+Translation only,Nominal,Incremental LSTM,16,50,42,0.84
+Translation only,Nominal,Incremental LSTM,17,50,45,0.9
+Translation only,Nominal,Incremental LSTM,18,50,46,0.92
+Translation only,Nominal,Incremental LSTM,19,50,42,0.84
+Translation only,Nominal,Incremental LSTM,20,50,43,0.86
+Translation only,Nominal,Incremental LSTM,21,50,43,0.86
+Translation only,Nominal,Incremental LSTM,22,50,42,0.84
+Translation only,Nominal,Incremental LSTM,23,50,45,0.9
+Translation only,Nominal,Incremental LSTM,24,50,46,0.92
+Translation only,Nominal,Incremental LSTM,25,50,45,0.9
+Translation only,Nominal,Incremental LSTM,26,50,42,0.84
+Translation only,Nominal,Incremental LSTM,27,50,45,0.9
+Translation only,Nominal,Incremental LSTM,28,50,42,0.84
+Translation only,Nominal,Incremental LSTM,29,50,39,0.78
+Translation only,Nominal,Incremental LSTM,30,50,39,0.78
+Translation only,Nominal,Incremental LSTM,31,50,39,0.78
+Translation only,Nominal,Incremental LSTM,32,50,39,0.78
+Translation only,Nominal,Incremental LSTM,33,50,41,0.82
+Translation only,Nominal,Incremental LSTM,34,50,42,0.84
+Translation only,Nominal,Incremental LSTM,35,50,42,0.84
+Translation only,Nominal,Incremental LSTM,36,50,41,0.82
+Translation only,Nominal,Incremental LSTM,37,50,42,0.84
+Translation only,Nominal,Incremental LSTM,38,50,41,0.82
+Translation only,Nominal,Incremental LSTM,39,50,41,0.82
+Translation only,Nominal,Incremental LSTM,40,50,40,0.8
+Translation only,Nominal,Incremental LSTM,41,50,41,0.82
+Translation only,Nominal,Incremental LSTM,42,50,43,0.86
+Translation only,Nominal,Incremental LSTM,43,50,45,0.9
+Translation only,Nominal,Incremental LSTM,44,50,42,0.84
+Translation only,Nominal,Incremental LSTM,45,50,46,0.92
+Translation only,Nominal,Incremental LSTM,46,50,44,0.88
+Translation only,Nominal,Incremental LSTM,47,50,43,0.86
+Translation only,Nominal,Incremental LSTM,48,50,45,0.9
+Translation only,Nominal,Incremental LSTM,49,50,40,0.8
+Translation only,Nominal,Incremental LSTM,50,50,42,0.84
+Translation only,Nominal,Spatial EKF,1,50,50,1.0
+Translation only,Nominal,Spatial EKF,2,50,50,1.0
+Translation only,Nominal,Spatial EKF,3,50,50,1.0
+Translation only,Nominal,Spatial EKF,4,50,50,1.0
+Translation only,Nominal,Spatial EKF,5,50,50,1.0
+Translation only,Nominal,Spatial EKF,6,50,50,1.0
+Translation only,Nominal,Spatial EKF,7,50,49,0.98
+Translation only,Nominal,Spatial EKF,8,50,48,0.96
+Translation only,Nominal,Spatial EKF,9,50,49,0.98
+Translation only,Nominal,Spatial EKF,10,50,48,0.96
+Translation only,Nominal,Spatial EKF,11,50,49,0.98
+Translation only,Nominal,Spatial EKF,12,50,49,0.98
+Translation only,Nominal,Spatial EKF,13,50,49,0.98
+Translation only,Nominal,Spatial EKF,14,50,50,1.0
+Translation only,Nominal,Spatial EKF,15,50,49,0.98
+Translation only,Nominal,Spatial EKF,16,50,49,0.98
+Translation only,Nominal,Spatial EKF,17,50,49,0.98
+Translation only,Nominal,Spatial EKF,18,50,48,0.96
+Translation only,Nominal,Spatial EKF,19,50,48,0.96
+Translation only,Nominal,Spatial EKF,20,50,48,0.96
+Translation only,Nominal,Spatial EKF,21,50,48,0.96
+Translation only,Nominal,Spatial EKF,22,50,48,0.96
+Translation only,Nominal,Spatial EKF,23,50,48,0.96
+Translation only,Nominal,Spatial EKF,24,50,47,0.94
+Translation only,Nominal,Spatial EKF,25,50,47,0.94
+Translation only,Nominal,Spatial EKF,26,50,48,0.96
+Translation only,Nominal,Spatial EKF,27,50,47,0.94
+Translation only,Nominal,Spatial EKF,28,50,47,0.94
+Translation only,Nominal,Spatial EKF,29,50,47,0.94
+Translation only,Nominal,Spatial EKF,30,50,47,0.94
+Translation only,Nominal,Spatial EKF,31,50,47,0.94
+Translation only,Nominal,Spatial EKF,32,50,47,0.94
+Translation only,Nominal,Spatial EKF,33,50,48,0.96
+Translation only,Nominal,Spatial EKF,34,50,48,0.96
+Translation only,Nominal,Spatial EKF,35,50,48,0.96
+Translation only,Nominal,Spatial EKF,36,50,48,0.96
+Translation only,Nominal,Spatial EKF,37,50,48,0.96
+Translation only,Nominal,Spatial EKF,38,50,48,0.96
+Translation only,Nominal,Spatial EKF,39,50,48,0.96
+Translation only,Nominal,Spatial EKF,40,50,49,0.98
+Translation only,Nominal,Spatial EKF,41,50,49,0.98
+Translation only,Nominal,Spatial EKF,42,50,49,0.98
+Translation only,Nominal,Spatial EKF,43,50,48,0.96
+Translation only,Nominal,Spatial EKF,44,50,49,0.98
+Translation only,Nominal,Spatial EKF,45,50,50,1.0
+Translation only,Nominal,Spatial EKF,46,50,50,1.0
+Translation only,Nominal,Spatial EKF,47,50,50,1.0
+Translation only,Nominal,Spatial EKF,48,50,50,1.0
+Translation only,Nominal,Spatial EKF,49,50,49,0.98
+Translation only,Nominal,Spatial EKF,50,50,49,0.98

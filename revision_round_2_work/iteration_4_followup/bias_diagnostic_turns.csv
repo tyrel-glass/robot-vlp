@@ -1,0 +1,58 @@
+collection,run,interval,rows,nonzero,threshold,differences,min_nonzero_abs_deg
+Vive-guided runs,1,rows 1 onward,1684,504,504,0,21.142215309999997
+Vive-guided runs,2,rows 1 onward,1726,504,504,0,21.855637079999997
+Vive-guided runs,3,rows 1 onward,1521,461,461,0,21.097569840000002
+Vive-guided runs,4,rows 1 onward,1741,490,490,0,21.097569840000002
+Vive-guided runs,5,rows 1 onward,1059,302,302,0,21.287086650000003
+Vive-guided runs,6,rows 1 onward,1497,447,447,0,21.287086650000003
+Vive-guided runs,7,rows 1 onward,1158,356,356,0,21.47660346
+Vive-guided runs,8,rows 1 onward,1756,497,497,0,21.097569840000002
+Vive-guided runs,9,rows 1 onward,681,190,190,0,20.577733600000006
+Vive-guided runs,10,rows 1 onward,353,102,102,0,21.47660346
+Closed-loop trial recordings,Square / LSTM-controlled,rows 1 onward,402,148,148,0,20.24657249084508
+Closed-loop trial recordings,Square / LSTM-controlled,rows 20-319,300,103,103,0,20.24657249084508
+Closed-loop trial recordings,Square / LSTM-controlled,rows 21-319,299,103,103,0,20.24657249084508
+Closed-loop trial recordings,Square / VLP-controlled,rows 1 onward,494,424,424,0,20.352310829417263
+Closed-loop trial recordings,Square / VLP-controlled,rows 20-319,300,254,254,0,20.352310829417263
+Closed-loop trial recordings,Square / VLP-controlled,rows 21-319,299,253,253,0,20.352310829417263
+Closed-loop trial recordings,Square / Odometry-controlled,rows 1 onward,402,134,134,0,33.65153495355338
+Closed-loop trial recordings,Square / Odometry-controlled,rows 20-319,300,100,100,0,89.82922280034161
+Closed-loop trial recordings,Square / Odometry-controlled,rows 21-319,299,100,100,0,89.82922280034161
+Closed-loop trial recordings,Hourglass / LSTM-controlled,rows 1 onward,445,152,152,0,20.289493024954965
+Closed-loop trial recordings,Hourglass / LSTM-controlled,rows 20-319,300,101,101,0,20.289493024954965
+Closed-loop trial recordings,Hourglass / LSTM-controlled,rows 21-319,299,101,101,0,20.289493024954965
+Closed-loop trial recordings,Hourglass / VLP-controlled,rows 1 onward,415,321,321,0,20.981715731846407
+Closed-loop trial recordings,Hourglass / VLP-controlled,rows 20-319,300,232,232,0,20.981715731846407
+Closed-loop trial recordings,Hourglass / VLP-controlled,rows 21-319,299,232,232,0,20.981715731846407
+Closed-loop trial recordings,Hourglass / Odometry-controlled,rows 1 onward,401,117,117,0,29.01307392888777
+Closed-loop trial recordings,Hourglass / Odometry-controlled,rows 20-319,300,87,87,0,129.6678246392405
+Closed-loop trial recordings,Hourglass / Odometry-controlled,rows 21-319,299,87,87,0,129.6678246392405
+Closed-loop trial recordings,Random / LSTM-controlled,rows 1 onward,407,232,232,0,21.680607307582257
+Closed-loop trial recordings,Random / LSTM-controlled,rows 20-319,300,173,173,0,22.872995388872734
+Closed-loop trial recordings,Random / LSTM-controlled,rows 21-319,299,173,173,0,22.872995388872734
+Closed-loop trial recordings,Random / VLP-controlled,rows 1 onward,487,417,417,0,20.145798953543647
+Closed-loop trial recordings,Random / VLP-controlled,rows 20-319,300,261,261,0,20.145798953543647
+Closed-loop trial recordings,Random / VLP-controlled,rows 21-319,299,260,260,0,20.145798953543647
+Closed-loop trial recordings,Random / Odometry-controlled,rows 1 onward,427,245,245,0,20.53951710177344
+Closed-loop trial recordings,Random / Odometry-controlled,rows 20-319,300,174,174,0,20.53951710177344
+Closed-loop trial recordings,Random / Odometry-controlled,rows 21-319,299,174,174,0,20.53951710177344
+Vive-guided runs,1,"fold fit, rows 1 onward",9766,2845,2845,0,20.70876182265222
+Vive-guided runs,1,"fold test, rows 1 onward",1684,504,504,0,21.27247176000675
+Vive-guided runs,2,"fold fit, rows 1 onward",9929,2888,2888,0,20.715356582034836
+Vive-guided runs,2,"fold test, rows 1 onward",1726,504,504,0,21.935389235640777
+Vive-guided runs,3,"fold fit, rows 1 onward",9914,2902,2902,0,20.506476874008506
+Vive-guided runs,3,"fold test, rows 1 onward",1521,461,461,0,21.168897855715926
+Vive-guided runs,4,"fold fit, rows 1 onward",10376,3061,3061,0,20.466823987214386
+Vive-guided runs,4,"fold test, rows 1 onward",1741,490,490,0,21.031278285627923
+Vive-guided runs,5,"fold fit, rows 1 onward",10620,3104,3104,0,20.461139404582585
+Vive-guided runs,5,"fold test, rows 1 onward",1059,302,302,0,21.415734515028095
+Vive-guided runs,6,"fold fit, rows 1 onward",10521,3050,3050,0,20.459130530190084
+Vive-guided runs,6,"fold test, rows 1 onward",1497,447,447,0,21.211489503391604
+Vive-guided runs,7,"fold fit, rows 1 onward",10262,3000,3000,0,20.44897457165939
+Vive-guided runs,7,"fold test, rows 1 onward",1158,356,356,0,21.578143231687523
+Vive-guided runs,8,"fold fit, rows 1 onward",10739,3166,3166,0,21.044255263331642
+Vive-guided runs,8,"fold test, rows 1 onward",1756,497,497,0,21.044255263331642
+Vive-guided runs,9,"fold fit, rows 1 onward",12142,3561,3561,0,21.07082377444258
+Vive-guided runs,9,"fold test, rows 1 onward",681,190,190,0,20.50664400930991
+Vive-guided runs,10,"fold fit, rows 1 onward",11139,3247,3247,0,20.512470158146346
+Vive-guided runs,10,"fold test, rows 1 onward",353,102,102,0,21.602342785155127
